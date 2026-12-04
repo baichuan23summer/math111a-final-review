@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Math 111A Visualizations</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]']], macros: {
+  Z:'\\mathbb{Z}', R:'\\mathbb{R}', C:'\\mathbb{C}', Q:'\\mathbb{Q}', nsg:'\\trianglelefteq',
+  Stab:'\\operatorname{Stab}', Orb:'\\operatorname{Orb}', Aut:'\\operatorname{Aut}', Inn:'\\operatorname{Inn}',
+  Isom:'\\operatorname{Isom}', lcm:'\\operatorname{lcm}', ord:'\\operatorname{ord}', im:'\\operatorname{im}',
+  Sym:'\\operatorname{Sym}', GL:'\\mathrm{GL}', SL:'\\mathrm{SL}', SO:'\\mathrm{SO}', Or:'\\mathrm{O}' } },
+  svg: { fontCache: 'global' } };
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.min.js"></script>
+<link rel="stylesheet" href="site.css?v=01d56479">
+<link rel="stylesheet" href="viz/viz.css?v=4e2a2205">
+</head>
+<body>
+<nav class="bar" aria-label="Sections"><div class="in tabs"><a class="tab" href="index.html">Review guide</a><a class="tab" href="lastweeks.html">Last lectures</a><a class="tab" href="essentials.html">Question types</a><a class="tab" href="practice.html">Practice &amp; solutions</a><a class="tab" href="notes.html">Course notes</a><a class="tab on" href="viz.html">Visualizations</a></div><div class="in">
+<a href="#I">Isometries</a><a href="#A">Actions</a><a href="#C">Classes</a><a href="#S">Sylow</a><a href="#Q">Quotients</a></div></nav>
+
+<div class="wrap vz">
+<header class="top"><div class="rule" aria-hidden="true"></div><div class="titleline"><h1>MATH 111A<span class="sp"></span>Visualizations</h1><span class="term">Abstract Algebra · Fall 2026</span></div><p class="sub">Pictures and calculators for checking your own answers.</p><p class="src"><span id="vcount"></span> interactive tools. Every number shown is computed live from the formulas on the other tabs, so you can use them to check a Sylow table, a Burnside count or an isometry before you open a solution. Colours: <span class="sw a"></span> blue = the result (image, orbit, allowed value), <span class="sw b"></span> orange = a second object or a translation, <span class="sw c"></span> purple = the special thing (fixed points, the selected object, the identity class). Drag the round handles; sliders also work from the keyboard.</p></header>
+<section><h2 id="I">Isometries of the plane</h2><div class="vtoc" data-ch="I"></div><div class="vgrid" data-ch="I"></div></section>
+<section><h2 id="A">Group actions and Burnside</h2><div class="vtoc" data-ch="A"></div><div class="vgrid" data-ch="A"></div></section>
+<section><h2 id="C">Conjugacy classes</h2><div class="vtoc" data-ch="C"></div><div class="vgrid" data-ch="C"></div></section>
+<section><h2 id="S">Sylow theorems</h2><div class="vtoc" data-ch="S"></div><div class="vgrid" data-ch="S"></div></section>
+<section><h2 id="Q">Quotient groups</h2><div class="vtoc" data-ch="Q"></div><div class="vgrid" data-ch="Q"></div></section>
+<footer><p>The tools illustrate the statements; on the exam, show the argument. The Sylow calculator lists the values the Third Sylow Theorem allows, not the values that occur in a particular group.</p></footer>
+
+</div>
+
+<script src="viz/core.js?v=e640bd70"></script>
+<script src="viz/groups.js?v=41aecaac"></script>
+<script>V.build();</script>
+<script>
+/* after the math is typeset the page is taller: go to the #anchor again */
+(function () {
+  function go() { if (location.hash.length > 1) { var t = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t) t.scrollIntoView({ behavior: 'instant', block: 'start' }); } }
+  if (window.MathJax && MathJax.startup && MathJax.startup.promise) MathJax.startup.promise.then(function () { setTimeout(go, 60); setTimeout(go, 700); });
+  else window.addEventListener('load', go);
+})();
+</script>
+</body>
+</html>

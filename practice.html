@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Math 111A Practice and Solutions</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]']], macros: {
+  Z:'\\mathbb{Z}', R:'\\mathbb{R}', C:'\\mathbb{C}', Q:'\\mathbb{Q}', nsg:'\\trianglelefteq',
+  Stab:'\\operatorname{Stab}', Orb:'\\operatorname{Orb}', Aut:'\\operatorname{Aut}', Inn:'\\operatorname{Inn}',
+  Isom:'\\operatorname{Isom}', lcm:'\\operatorname{lcm}', ord:'\\operatorname{ord}', im:'\\operatorname{im}',
+  Sym:'\\operatorname{Sym}', GL:'\\mathrm{GL}', SL:'\\mathrm{SL}', SO:'\\mathrm{SO}', Or:'\\mathrm{O}' } },
+  svg: { fontCache: 'global' } };
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.min.js"></script>
+<link rel="stylesheet" href="site.css?v=01d56479">
+</head>
+<body>
+<nav class="bar" aria-label="Sections"><div class="in tabs"><a class="tab" href="index.html">Review guide</a><a class="tab" href="lastweeks.html">Last lectures</a><a class="tab" href="essentials.html">Question types</a><a class="tab on" href="practice.html">Practice &amp; solutions</a><a class="tab" href="notes.html">Course notes</a><a class="tab" href="viz.html">Visualizations</a></div><div class="in">
+<a href="#fp">Final practice 1-25</a><a href="#hw">HW 5-7</a><a href="#mt">Midterm</a><a href="#tf">True/false</a><a href="#mc">Multiple choice</a><a href="#mock">Mock final</a><a href="#check">Checklist</a></div></nav>
+
+<div class="wrap">
+<header class="top">
+  <div class="rule" aria-hidden="true"></div>
+  <div class="titleline"><h1>MATH 111A<span class="sp"></span>Practice &amp; Solutions</h1><span class="term">25 practice problems · HW 5–7 · midterm · quizzes · mock final</span></div>
+  <p class="sub">Work each problem on paper first. The solutions are written the way a full-credit answer reads.</p>
+  <p class="src">No official solutions to the Final Practice Problems had been posted when this was built (12/3), so the 25 solutions below are mine; each was checked by a second method where one exists. Two problems need a warning: <a href="#fp13">13</a> is false as printed and <a href="#fp25">25</a> can be read two ways. Each solution names its <a href="essentials.html">question type</a>.</p>
+</header>
+<div class="tools"><button type="button" id="openAll">Show all answers</button><button type="button" id="closeAll">Hide all answers</button></div>
+
+<!-- ================= FINAL PRACTICE ================= -->
+<h2 id="fp">Final Practice Problems 1–25, solved</h2>
+<p>Statements are from the sheet posted on Canvas (Files › Exams). Post-midterm: 1–2, 10–18, 21–25. Pre-midterm: 3–9, 19, 20.</p>
+
+<div class="prob" id="fp1"><p class="q"><span class="tag">1</span> Write \(s\) as \(t_a\rho_\theta\) or \(t_a\rho_\theta r\). (a) Rotation by \(\pi/4\) about \((4,3)^t\). (b) Reflection about \(y=x\). (c) Reflection about \(y=-\sqrt3x-2\). (d) Rotation by \(3\pi/4\) about \((0,1)^t\). <span class="pill info">I1</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p><b>Method.</b> With \(p\) a point on the center or mirror and \(L\) the linear part, \(s=t_pLt_{-p}=t_{\,p-L(p)}L\), using \(\rho_\theta t_a=t_{\rho_\theta(a)}\rho_\theta\) and \(rt_a=t_{r(a)}r\).</p>
+<p><b>(a)</b> \(L=\rho_{\pi/4}\), \(p=(4,3)\). \(\rho_{\pi/4}(4,3)=\frac{\sqrt2}2(4-3,\;4+3)=\big(\frac{\sqrt2}2,\frac{7\sqrt2}2\big)\). So \[s=t_a\rho_{\pi/4},\qquad a=\Big(4-\tfrac{\sqrt2}2,\;3-\tfrac{7\sqrt2}2\Big).\]</p>
+<p><b>(b)</b> The line passes through the origin at angle \(\alpha=\frac\pi4\), so \(s=\rho_{\pi/2}r\) (here \(a=0\)). Check: \(r(x,y)=(x,-y)\), then \(\rho_{\pi/2}\) gives \((y,x)\).</p>
+<p><b>(c)</b> Slope \(-\sqrt3\) means \(\alpha=\frac{2\pi}3\), so \(L=\rho_{4\pi/3}r=\begin{pmatrix}-\frac12&amp;-\frac{\sqrt3}2\\-\frac{\sqrt3}2&amp;\frac12\end{pmatrix}\). Take \(p=(0,-2)\) on the line. \(L(p)=(\sqrt3,-1)\), so \(a=p-L(p)=(-\sqrt3,-1)\): \[s=t_{(-\sqrt3,\,-1)}\,\rho_{4\pi/3}\,r.\] Check with another point of the line, \((-\tfrac2{\sqrt3},0)\): \(L\) sends it to \((\tfrac1{\sqrt3},1)\), and adding \(a\) gives \((\tfrac1{\sqrt3}-\sqrt3,\,0)=(-\tfrac2{\sqrt3},0)\). Also \(a\perp(1,-\sqrt3)\), as it must be for a reflection.</p>
+<p><b>(d)</b> \(L=\rho_{3\pi/4}\), \(p=(0,1)\). \(\rho_{3\pi/4}(0,1)=(-\sin\frac{3\pi}4,\cos\frac{3\pi}4)=\big(-\frac{\sqrt2}2,-\frac{\sqrt2}2\big)\). So \[s=t_a\rho_{3\pi/4},\qquad a=\Big(\tfrac{\sqrt2}2,\;1+\tfrac{\sqrt2}2\Big).\]</p></div></details></div>
+
+<div class="prob" id="fp2"><p class="q"><span class="tag">2</span> Find the fixed-point set of \(s=t_{(2,2)^t}\rho_{\pi/2}r\). <span class="pill info">I2</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p>\(r(x,y)=(x,-y)\), then \(\rho_{\pi/2}(u,v)=(-v,u)\) gives \((y,x)\), then translate: \(s(x,y)=(y+2,\;x+2)\).</p>
+<p>A fixed point needs \(x=y+2\) and \(y=x+2\), so \(x=x+4\), which is impossible. <b>The fixed-point set is empty.</b></p>
+<p>Why: \(\rho_{\pi/2}r\) is the reflection in the line \(y=x\), and the translation vector \((2,2)\) is parallel to that line. So \(s\) is a glide reflection (reflect in \(y=x\), then slide along it by \((2,2)\)), and a glide reflection has no fixed points.</p></div></details></div>
+
+<div class="prob" id="fp3"><p class="q"><span class="tag">3</span> Let \(H,K\nsg G\) with \(H\cap K=\{e\}\). Prove that \(hk=kh\) for all \(h\in H\), \(k\in K\). <span class="pill info">P2</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p>Let \(h\in H\), \(k\in K\), and consider \(c=hkh^{-1}k^{-1}\).</p>
+<p>Since \(K\nsg G\), \(hkh^{-1}\in K\), so \(c=(hkh^{-1})k^{-1}\in K\). Since \(H\nsg G\), \(kh^{-1}k^{-1}\in H\), so \(c=h(kh^{-1}k^{-1})\in H\).</p>
+<p>Hence \(c\in H\cap K=\{e\}\), so \(hkh^{-1}k^{-1}=e\). Multiplying on the right by \(k\) and then by \(h\) gives \(hk=kh\).</p></div></details></div>
+
+<div class="prob" id="fp4"><p class="q"><span class="tag">4</span> Prove that if \(G/Z(G)\) is cyclic, then \(G\) is abelian. <span class="pill info">P2</span> <span class="pill info">C1</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p>Write \(Z=Z(G)\) and let \(gZ\) be a generator of \(G/Z\). Let \(x,y\in G\). Their cosets are powers of \(gZ\): \(xZ=g^aZ\) and \(yZ=g^bZ\), so \(x=g^az\) and \(y=g^bz'\) for some \(z,z'\in Z\).</p>
+<p>Then, because \(z\) and \(z'\) commute with everything and powers of \(g\) commute with each other, \[xy=g^az\,g^bz'=g^ag^b\,zz'=g^bg^a\,z'z=g^bz'\,g^az=yx.\] So \(G\) is abelian.</p></div></details></div>
+
+<div class="prob" id="fp5"><p class="q"><span class="tag">5</span> (a) Let \(G'=[G,G]\) be the subgroup generated by all commutators \(xyx^{-1}y^{-1}\). Prove \(G'\nsg G\) and \(G/G'\) is abelian. (b) Let \(N\nsg G\). Prove \(G/N\) is abelian iff \(G'\subseteq N\). <span class="pill info">P2</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p>Write \([x,y]=xyx^{-1}y^{-1}\). Note \([x,y]^{-1}=yxy^{-1}x^{-1}=[y,x]\), so the inverse of a commutator is a commutator and every element of \(G'\) is a product of commutators \(c_1c_2\cdots c_n\).</p>
+<p><b>(a) Normal.</b> For \(g\in G\): \(g[x,y]g^{-1}=(gxg^{-1})(gyg^{-1})(gxg^{-1})^{-1}(gyg^{-1})^{-1}=[gxg^{-1},gyg^{-1}]\), a commutator. Hence \(g(c_1\cdots c_n)g^{-1}=(gc_1g^{-1})\cdots(gc_ng^{-1})\) is again a product of commutators, so it lies in \(G'\). Thus \(G'\nsg G\).</p>
+<p><b>Abelian quotient.</b> For \(x,y\in G\): \((yx)^{-1}(xy)=x^{-1}y^{-1}xy=[x^{-1},y^{-1}]\in G'\). So \(xyG'=yxG'\), i.e. \((xG')(yG')=(yG')(xG')\).</p>
+<p><b>(b)</b> \(G/N\) is abelian \(\iff xyN=yxN\) for all \(x,y\) \(\iff(yx)^{-1}(xy)=[x^{-1},y^{-1}]\in N\) for all \(x,y\) \(\iff\) every commutator lies in \(N\) (as \(x,y\) run over \(G\), so do \(x^{-1},y^{-1}\)) \(\iff G'\subseteq N\). The last step: if \(N\) contains all commutators then, being a subgroup, it contains the subgroup they generate; the converse is clear.</p></div></details></div>
+
+<div class="prob" id="fp6"><p class="q"><span class="tag">6</span> Let \(G=\GL_n(\R)\) and \(H=\{A\in\GL_n(\R):\det A\gt0\}\). Prove \(H\nsg G\) and determine \([G:H]\). <span class="pill info">P1</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p>Define \(\varphi:\GL_n(\R)\to\{1,-1\}\) (a group under multiplication) by \(\varphi(A)=\det A/|\det A|\), the sign of the determinant.</p>
+<p><b>Homomorphism:</b> \(\det(AB)=\det A\det B\), and the sign of a product is the product of the signs, so \(\varphi(AB)=\varphi(A)\varphi(B)\). <b>Surjective:</b> \(\varphi(I)=1\) and \(\varphi(\operatorname{diag}(-1,1,\dots,1))=-1\). <b>Kernel:</b> \(\{A:\det A\gt0\}=H\).</p>
+<p>So \(H=\ker\varphi\) is a normal subgroup, and by the First Isomorphism Theorem \(G/H\cong\{\pm1\}\). Therefore \([G:H]=|G/H|=2\). The two cosets are \(H\) and \(\{A:\det A\lt0\}\).</p></div></details></div>
+
+<div class="prob" id="fp7"><p class="q"><span class="tag">7</span> Find \(\Aut(\Z)\). <span class="pill info">P3</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p>Let \(\varphi\in\Aut(\Z)\) and put \(a=\varphi(1)\). Since \(\varphi\) is a homomorphism, \(\varphi(n)=n\varphi(1)=na\) for every \(n\in\Z\) (for \(n\gt0\) add \(1\) to itself \(n\) times; \(\varphi(0)=0\); \(\varphi(-n)=-\varphi(n)\)). So \(\im\varphi=a\Z\).</p>
+<p>\(\varphi\) is surjective, so \(a\Z=\Z\), which forces \(a=\pm1\). Conversely \(n\mapsto n\) and \(n\mapsto-n\) are both bijective homomorphisms.</p>
+<p>Hence \(\Aut(\Z)=\{\mathrm{id},\,-\mathrm{id}\}\cong\Z_2\).</p></div></details></div>
+
+<div class="prob" id="fp8"><p class="q"><span class="tag">8</span> Let \(\Inn(G)=\{\tau_g:g\in G\}\), \(\tau_g(x)=gxg^{-1}\). Prove \(\Inn(G)\nsg\Aut(G)\) and \(G/Z(G)\cong\Inn(G)\). <span class="pill info">P3</span> <span class="pill info">P1</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p><b>Each \(\tau_g\) is an automorphism.</b> \(\tau_g(xy)=gxyg^{-1}=(gxg^{-1})(gyg^{-1})=\tau_g(x)\tau_g(y)\), and \(\tau_{g^{-1}}\) is its inverse map. (This is midterm written 1.)</p>
+<p><b>The map \(\Phi:G\to\Aut(G)\), \(g\mapsto\tau_g\), is a homomorphism:</b> \(\tau_g\tau_h(x)=g(hxh^{-1})g^{-1}=(gh)x(gh)^{-1}=\tau_{gh}(x)\). Its image is \(\Inn(G)\), so \(\Inn(G)\le\Aut(G)\). Its kernel is \(\{g:gxg^{-1}=x\text{ for all }x\}=\{g:gx=xg\text{ for all }x\}=Z(G)\).</p>
+<p>By the First Isomorphism Theorem, \(G/Z(G)\cong\Inn(G)\).</p>
+<p><b>Normal in \(\Aut(G)\).</b> Let \(\sigma\in\Aut(G)\) and \(g\in G\). For any \(x\): \[\sigma\tau_g\sigma^{-1}(x)=\sigma\big(g\,\sigma^{-1}(x)\,g^{-1}\big)=\sigma(g)\,x\,\sigma(g)^{-1}=\tau_{\sigma(g)}(x).\] So \(\sigma\tau_g\sigma^{-1}=\tau_{\sigma(g)}\in\Inn(G)\), and \(\Inn(G)\nsg\Aut(G)\).</p></div></details></div>
+
+<div class="prob" id="fp9"><p class="q"><span class="tag">9</span> Determine \(\Aut(\Z_n)\) for an arbitrary positive integer \(n\). <span class="pill info">P3</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p><b>Claim.</b> \(\Aut(\Z_n)\cong(\Z/n\Z)^\times\), the group of units mod \(n\) under multiplication; it has \(\varphi(n)\) elements (Euler's function).</p>
+<p>Let \(\psi\in\Aut(\Z_n)\) and \(a=\psi(1)\). Then \(\psi(k)=ka\) for all \(k\), so \(\psi\) is the map \(\psi_a:k\mapsto ka\). Conversely each \(a\in\Z_n\) gives a homomorphism \(\psi_a\) (it is well defined mod \(n\), and \((k+l)a=ka+la\)).</p>
+<p>\(\im\psi_a=\langle a\rangle\) has order \(n/\gcd(a,n)\). So \(\psi_a\) is surjective, hence bijective since \(\Z_n\) is finite, exactly when \(\gcd(a,n)=1\).</p>
+<p>Finally \(\psi_a\circ\psi_b(k)=abk=\psi_{ab}(k)\). So \(a\mapsto\psi_a\) is an isomorphism from \((\Z/n\Z)^\times\) onto \(\Aut(\Z_n)\).</p>
+<p>Examples: \(\Aut(\Z_p)\) has order \(p-1\) for a prime \(p\); \(\Aut(\Z_8)\cong\{1,3,5,7\}\cong C_2\times C_2\); \(\Aut(\Z_6)\cong\{1,5\}\cong C_2\).</p></div></details></div>
+
+<div class="prob" id="fp10"><p class="q"><span class="tag">10</span> For \(x\in X\) and \(g\in G\), prove that \(\Stab_G(g\cdot x)=g\,\Stab_G(x)\,g^{-1}\). <span class="pill info">A3</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p>Let \(h\in G\). Then \[h\in\Stab(g\cdot x)\iff h\cdot(g\cdot x)=g\cdot x\iff(hg)\cdot x=g\cdot x\iff g^{-1}\cdot\big((hg)\cdot x\big)=x\iff(g^{-1}hg)\cdot x=x.\] The third step applies \(g^{-1}\) to both sides (and \(g\) to go back); the others are the axiom \(g_1\cdot(g_2\cdot x)=(g_1g_2)\cdot x\).</p>
+<p>So \(h\in\Stab(g\cdot x)\iff g^{-1}hg\in\Stab(x)\iff h\in g\,\Stab(x)\,g^{-1}\). The two sets have the same elements.</p></div></details></div>
+
+<div class="prob" id="fp11"><p class="q"><span class="tag">11</span> Let \(D_4\) act on the set of the 2 diagonals of a square. Find the kernel of this action. <span class="pill info">A1</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p>The kernel is the set of elements that send each diagonal to itself. Go through the eight elements of \(D_4\) by type:</p>
+<ul><li>\(e\) and the half turn \(r^2\): each diagonal goes to itself. In the kernel.</li>
+<li>The quarter turns \(r,r^3\): they swap the two diagonals. Not in the kernel.</li>
+<li>The two reflections whose mirror is a diagonal: the mirror diagonal is fixed pointwise and the other diagonal is flipped end over end, so as a set it stays put. In the kernel.</li>
+<li>The two reflections whose mirror joins midpoints of opposite edges: they swap the diagonals. Not in the kernel.</li></ul>
+<p><b>Kernel \(=\{e,\ r^2,\ \text{the two diagonal reflections}\}\)</b>, a subgroup of order 4 (isomorphic to \(C_2\times C_2\), since every element squares to \(e\)). In the labeling of Lecture 12 it is \(\{e,r^2,rs,r^3s\}\), the same set as \(\Stab(d_1)\).</p>
+<p>Check: the action is a homomorphism \(D_4\to S_2\) which is onto (\(r\) swaps the diagonals), so the kernel has order \(8/2=4\).</p></div></details></div>
+
+<div class="prob" id="fp12"><p class="q"><span class="tag">12</span> Let \(S_4\) act on the set of 2-element subsets of \(\{1,2,3,4\}\). Show the action is transitive and find the stabilizer of \(\{1,2\}\). <span class="pill info">A1</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p>The action is \(\sigma\cdot\{a,b\}=\{\sigma(a),\sigma(b)\}\); there are \(\binom42=6\) such subsets.</p>
+<p><b>Transitive.</b> Let \(\{a,b\}\) be any 2-element subset and let \(\{c,d\}\) be its complement. The assignment \(1\mapsto a,\ 2\mapsto b,\ 3\mapsto c,\ 4\mapsto d\) is a bijection, i.e. an element \(\sigma\in S_4\), and \(\sigma\cdot\{1,2\}=\{a,b\}\). So every subset is in the orbit of \(\{1,2\}\): one orbit.</p>
+<p><b>Stabilizer.</b> \(\sigma\) fixes \(\{1,2\}\) iff \(\sigma\) maps \(\{1,2\}\) to itself, and then it maps \(\{3,4\}\) to itself. So \[\Stab(\{1,2\})=\{e,\ (1\,2),\ (3\,4),\ (1\,2)(3\,4)\}.\]</p>
+<p>Check with Orbit–Stabilizer: \(24=6\cdot4\).</p></div></details></div>
+
+<div class="prob" id="fp13"><p class="q"><span class="tag">13</span> Let \(G\) be a group of order 35 acting on a set \(S\) of size 19. Prove that the action must have at least 4 fixed points. <span class="pill info">A2</span> <span class="pill warn">false as printed</span></p>
+<details open><summary>Solution and warning</summary><div class="sol">
+<div class="flag"><p><b>As printed, the statement is false.</b> Orbit sizes divide 35, so they are 1, 5, 7 or 35, and \(19=5+7+7\). That decomposition really occurs: let \(G=\Z_{35}\) act by translation on the disjoint union \(\Z_{35}/\langle5\rangle\ \sqcup\ \Z_{35}/\langle7\rangle\ \sqcup\ \Z_{35}/\langle7\rangle\), sets of sizes 5, 7, 7. No point is fixed. So with \(|G|=35\) there can be zero fixed points.</p>
+<p>The conclusion "at least 4" is exactly what the Fixed Point Theorem from Lecture 14 gives for a 5-group, so the intended order is very likely <b>25</b> (or another power of 5). Ask at the review session. Both versions are worked below so you can do whichever appears.</p></div>
+<p><b>If \(|G|=25\) (a \(p\)-group, \(p=5\)).</b> By the Orbit–Stabilizer Theorem every orbit size divides 25, so each orbit has size 1, 5 or 25; size 25 is impossible in a set of 19. Let \(f\) be the number of fixed points (orbits of size 1) and \(a\) the number of orbits of size 5. The orbits partition \(S\), so \(19=f+5a\). Hence \(f\equiv19\equiv4\pmod5\), and since \(f\ge0\), \(f\ge4\). (The possible values are \(f=4,9,14,19\).)</p>
+<p><b>If \(|G|\) really is 35.</b> The same set-up gives \(19=f+5a+7b\). The values of \(5a+7b\) not exceeding 19 are \(0,5,7,10,12,14,15,17,19\), so \(f\in\{19,14,12,9,7,5,4,2,0\}\). Nothing forces \(f\ge4\).</p></div></details></div>
+
+<div class="prob" id="fp14"><p class="q"><span class="tag">14</span> Let \(G\) be a non-abelian group of order 21. Determine the class equation of \(G\). <span class="pill info">C1</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p><b>The center is trivial.</b> \(|Z(G)|\) divides 21 and is not 21 (\(G\) is non-abelian). If \(|Z(G)|\) were 3 or 7, then \(G/Z(G)\) would have order 7 or 3, a prime, so it would be cyclic, and then \(G\) would be abelian (problem 4). So \(|Z(G)|=1\).</p>
+<p><b>Sizes of the other classes.</b> Each class size divides 21 and is bigger than 1 (the element is not central). It is not 21: that would give \(|C(x)|=1\), but \(e,x\in C(x)\). So each is 3 or 7.</p>
+<p><b>Solve.</b> \(21=1+3a+7b\), i.e. \(20=3a+7b\). Trying \(b=0,1,2\): \(20\), \(13\), \(6\) must be a multiple of 3; only \(b=2\), \(a=2\) works.</p>
+<p>\[21=1+3+3+7+7.\]</p>
+<p>Check: a class of size 3 has centralizer of order 7, so it consists of elements of order 7 (6 of them, in two classes); a class of size 7 has centralizer of order 3 (14 elements of order 3, in two classes). \(1+6+14=21\).</p></div></details></div>
+
+<div class="prob" id="fp15"><p class="q"><span class="tag">15</span> Let \(A\subseteq B\) be two subsets of a group \(G\). Show that \(C_G(B)\le C_G(A)\). <span class="pill info">C2</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p>Recall \(C_G(X)=\{g\in G:gx=xg\text{ for all }x\in X\}\).</p>
+<p><b>Containment.</b> Let \(g\in C_G(B)\). Then \(gb=bg\) for every \(b\in B\). Every \(a\in A\) is an element of \(B\) because \(A\subseteq B\), so \(ga=ag\) for every \(a\in A\). Hence \(g\in C_G(A)\), and \(C_G(B)\subseteq C_G(A)\).</p>
+<p><b>Subgroup.</b> \(C_G(B)\) is a subgroup of \(G\): \(e\) commutes with everything; if \(g,h\in C_G(B)\) then \((gh)b=g(bh)=b(gh)\); and \(gb=bg\) gives \(bg^{-1}=g^{-1}b\) after multiplying by \(g^{-1}\) on both sides. A subgroup of \(G\) that is contained in the subgroup \(C_G(A)\) is a subgroup of \(C_G(A)\). So \(C_G(B)\le C_G(A)\).</p></div></details></div>
+
+<div class="prob" id="fp16"><p class="q"><span class="tag">16</span> Let \(H\) be a subgroup of \(G\). Show that \(H\le C_G(H)\) if and only if \(H\) is abelian. <span class="pill info">C2</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p>(\(\Rightarrow\)) Suppose \(H\le C_G(H)\). Let \(h_1,h_2\in H\). Since \(h_1\in C_G(H)\), it commutes with every element of \(H\), in particular \(h_1h_2=h_2h_1\). So \(H\) is abelian.</p>
+<p>(\(\Leftarrow\)) Suppose \(H\) is abelian. Let \(h\in H\). For every \(h'\in H\), \(hh'=h'h\), so \(h\in C_G(H)\). Thus \(H\subseteq C_G(H)\), and since \(H\) is a subgroup of \(G\), \(H\le C_G(H)\).</p></div></details></div>
+
+<div class="prob" id="fp17"><p class="q"><span class="tag">17</span> Find the size of the centralizer of \(\sigma=(1\,2\,3)(4\,5)\) in \(S_6\). <span class="pill info">C3</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p>By the Orbit–Stabilizer Theorem for conjugation, \(|C(\sigma)|=|S_6|/|C_\sigma|\). The class \(C_\sigma\) is the set of permutations of cycle type \(3+2+1\).</p>
+<p><b>Count the class.</b> Choose the three entries of the 3-cycle: \(\binom63=20\); arrange them into a 3-cycle: \(2\) ways; choose the transposition from the remaining three numbers: \(\binom32=3\). So \(|C_\sigma|=20\cdot2\cdot3=120\).</p>
+<p>\[|C(\sigma)|=\frac{720}{120}=6.\]</p>
+<p>Check with the formula \(\prod k^{m_k}m_k!=3\cdot2\cdot1=6\). In fact \(C(\sigma)=\langle\sigma\rangle\): \(\sigma\) has order \(\lcm(3,2)=6\), and its six powers all commute with it.</p></div></details></div>
+
+<div class="prob" id="fp18"><p class="q"><span class="tag">18</span> How many ways can the 6 faces of a cube be colored with 2 colors, up to rotational symmetries of the cube (\(S_4\))? <span class="pill info">B1</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p>The rotation group has 24 elements (\(\cong S_4\)). A coloring is fixed by a rotation iff it is constant on each cycle of faces, so the number fixed is \(2^{\#\text{cycles}}\).</p>
+<div class="tablebox"><table><thead><tr><th>Rotation</th><th>How many</th><th>Cycles on the 6 faces</th><th>Fixed colorings</th><th>Total</th></tr></thead><tbody>
+<tr><td>identity</td><td class="num">1</td><td>6</td><td>\(2^6=64\)</td><td class="num">64</td></tr>
+<tr><td>\(\pm90^\circ\) about an axis through opposite faces</td><td class="num">6</td><td>2 fixed + one 4-cycle = 3</td><td>\(2^3=8\)</td><td class="num">48</td></tr>
+<tr><td>\(180^\circ\) about an axis through opposite faces</td><td class="num">3</td><td>2 fixed + two 2-cycles = 4</td><td>\(2^4=16\)</td><td class="num">48</td></tr>
+<tr><td>\(\pm120^\circ\) about an axis through opposite vertices</td><td class="num">8</td><td>two 3-cycles = 2</td><td>\(2^2=4\)</td><td class="num">32</td></tr>
+<tr><td>\(180^\circ\) about an axis through midpoints of opposite edges</td><td class="num">6</td><td>three 2-cycles = 3</td><td>\(2^3=8\)</td><td class="num">48</td></tr>
+</tbody></table></div>
+<p>\(1+6+3+8+6=24\). By Burnside's Lemma the number of colorings is \(\frac1{24}(64+48+48+32+48)=\frac{240}{24}=\mathbf{10}\).</p>
+<p>Check by hand, by number of red faces: 0 red (1), 1 red (1), 2 red (2: adjacent or opposite), 3 red (2: around a corner, or in a row), 4 red (2), 5 red (1), 6 red (1). Total 10.</p></div></details></div>
+
+<div class="prob" id="fp19"><p class="q"><span class="tag">19</span> Let \(m,n\) be coprime. Show that there is no nontrivial homomorphism from \(\Z_m\) to \(\Z_n\). <span class="pill info">P4</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p>Let \(\varphi:\Z_m\to\Z_n\) be a homomorphism. By the First Isomorphism Theorem \(\Z_m/\ker\varphi\cong\im\varphi\), so \(|\im\varphi|=m/|\ker\varphi|\) divides \(m\). Also \(\im\varphi\le\Z_n\), so by Lagrange's Theorem \(|\im\varphi|\) divides \(n\).</p>
+<p>So \(|\im\varphi|\) divides \(\gcd(m,n)=1\). Hence \(\im\varphi=\{0\}\) and \(\varphi\) is the trivial homomorphism.</p>
+<p><i>Element version:</i> let \(a=\varphi(1)\). Then \(m\cdot a=\varphi(m\cdot1)=\varphi(0)=0\), so the order of \(a\) divides \(m\); it also divides \(|\Z_n|=n\). So \(a\) has order 1, \(a=0\), and \(\varphi(k)=ka=0\) for all \(k\).</p></div></details></div>
+
+<div class="prob" id="fp20"><p class="q"><span class="tag">20</span> Show that \(\GL_2(\R)/\SL_2(\R)\cong\R^\times\). <span class="pill info">P1</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p>Consider \(\det:\GL_2(\R)\to\R^\times\). It is a homomorphism because \(\det(AB)=\det A\det B\). It is surjective: for \(c\ne0\), \(\det\begin{pmatrix}c&amp;0\\0&amp;1\end{pmatrix}=c\). Its kernel is \(\{A:\det A=1\}=\SL_2(\R)\).</p>
+<p>By the First Isomorphism Theorem, \(\GL_2(\R)/\SL_2(\R)=\GL_2(\R)/\ker(\det)\cong\im(\det)=\R^\times\). (In particular \(\SL_2(\R)\nsg\GL_2(\R)\).)</p></div></details></div>
+
+<div class="prob" id="fp21"><p class="q"><span class="tag">21</span> A group \(G\) of order 18 contains a conjugacy class \(C_x\) of order 6. What is the order of \(x\)? <span class="pill info">C2</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p>By the Orbit–Stabilizer Theorem applied to conjugation, \(|G|=|C_x|\cdot|C(x)|\), so \(|C(x)|=18/6=3\).</p>
+<p>\(x\) commutes with itself, so \(x\in C(x)\) and \(\langle x\rangle\le C(x)\). By Lagrange, \(|x|\) divides 3, so \(|x|\) is 1 or 3.</p>
+<p>\(x\ne e\), because the conjugacy class of \(e\) is \(\{e\}\), of size 1, not 6. Therefore \(|x|=3\).</p></div></details></div>
+
+<div class="prob" id="fp22"><p class="q"><span class="tag">22</span> Determine the size of the Sylow \(p\)-subgroups and the number of Sylow \(p\)-subgroups for groups of order (a) 10 (b) 32 (c) 90 (d) 84 (e) 17 (f) 50. <span class="pill info">S1</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p>Write \(|G|=p^km\), \(p\nmid m\). By Sylow I a Sylow \(p\)-subgroup (order \(p^k\)) exists; by Sylow III \(n_p\mid m\) and \(n_p\equiv1\pmod p\).</p>
+<div class="tablebox"><table><thead><tr><th>\(|G|\)</th><th>\(p\)</th><th>Sylow order</th><th>\(m\) and its divisors</th><th>Possible \(n_p\)</th></tr></thead><tbody>
+<tr><td>(a) \(10=2\cdot5\)</td><td>2</td><td>2</td><td>5: 1, 5</td><td>1 or 5</td></tr>
+<tr><td></td><td>5</td><td>5</td><td>2: 1, 2</td><td>1</td></tr>
+<tr><td>(b) \(32=2^5\)</td><td>2</td><td>32 (all of \(G\))</td><td>1</td><td>1</td></tr>
+<tr><td>(c) \(90=2\cdot3^2\cdot5\)</td><td>2</td><td>2</td><td>45: 1, 3, 5, 9, 15, 45</td><td>1, 3, 5, 9, 15 or 45</td></tr>
+<tr><td></td><td>3</td><td>9</td><td>10: 1, 2, 5, 10</td><td>1 or 10</td></tr>
+<tr><td></td><td>5</td><td>5</td><td>18: 1, 2, 3, 6, 9, 18</td><td>1 or 6</td></tr>
+<tr><td>(d) \(84=2^2\cdot3\cdot7\)</td><td>2</td><td>4</td><td>21: 1, 3, 7, 21</td><td>1, 3, 7 or 21</td></tr>
+<tr><td></td><td>3</td><td>3</td><td>28: 1, 2, 4, 7, 14, 28</td><td>1, 4, 7 or 28</td></tr>
+<tr><td></td><td>7</td><td>7</td><td>12: 1, 2, 3, 4, 6, 12</td><td>1</td></tr>
+<tr><td>(e) \(17\)</td><td>17</td><td>17 (all of \(G\))</td><td>1</td><td>1</td></tr>
+<tr><td>(f) \(50=2\cdot5^2\)</td><td>2</td><td>2</td><td>25: 1, 5, 25</td><td>1, 5 or 25</td></tr>
+<tr><td></td><td>5</td><td>25</td><td>2: 1, 2</td><td>1</td></tr>
+</tbody></table></div>
+<p>Where the last column has a single value, that Sylow subgroup is normal in every group of that order: order 5 in (a), order 7 in (d), order 25 in (f). Part (f) is the worked example at the end of Lecture 14.</p>
+<p>Checks of the congruences: mod 3, the divisors of 10 are \(1,2,2,1\), so 1 and 10; the divisors of 28 are \(1,2,1,1,2,1\), so 1, 4, 7, 28. Mod 5, the divisors of 18 are \(1,2,3,1,4,3\), so 1 and 6. Mod 7, the divisors of 12 are \(1,2,3,4,6,5\), so only 1.</p></div></details></div>
+
+<div class="prob" id="fp23"><p class="q"><span class="tag">23</span> Prove that no group of order 20 can be simple. <span class="pill info">S2</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p>Let \(|G|=20=2^2\cdot5\). For \(p=5\) we have \(m=4\). By the Third Sylow Theorem, \(n_5\) divides 4 and \(n_5\equiv1\pmod5\). The divisors of 4 are 1, 2, 4, and only 1 is congruent to 1 mod 5. So \(n_5=1\).</p>
+<p>Let \(P\) be the unique Sylow 5-subgroup (it exists by the First Sylow Theorem). For any \(g\in G\), \(gPg^{-1}\) is a subgroup of order 5, hence a Sylow 5-subgroup, hence \(gPg^{-1}=P\). So \(P\nsg G\).</p>
+<p>\(|P|=5\), so \(P\ne\{e\}\) and \(P\ne G\). Thus \(G\) has a proper nontrivial normal subgroup and is not simple.</p></div></details></div>
+
+<div class="prob" id="fp24"><p class="q"><span class="tag">24</span> Let \(G\) be a group of order 231. Prove that its Sylow 11-subgroup is contained in \(Z(G)\). <span class="pill info">S3</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p>\(231=3\cdot7\cdot11\).</p>
+<p><b>Step 1: the Sylow 11-subgroup is normal.</b> By the Third Sylow Theorem \(n_{11}\) divides \(21\) and \(n_{11}\equiv1\pmod{11}\). The divisors of 21 are 1, 3, 7, 21, which are \(1,3,7,10\) mod 11. So \(n_{11}=1\) and the Sylow 11-subgroup \(P\) is normal. \(|P|=11\) is prime, so \(P=\langle x\rangle\) is cyclic.</p>
+<p><b>Step 2: every \(g\) commutes with \(x\).</b> Fix \(g\in G\). Since \(P\nsg G\), \(gxg^{-1}\in P\), so \(gxg^{-1}=x^k\) for some integer \(k\) with \(1\le k\le10\) (it is not \(e\) because \(x\ne e\)). Conjugating repeatedly, \(g^jxg^{-j}=x^{k^j}\) for every \(j\ge1\) (induction: \(g\,x^{k^j}g^{-1}=(gxg^{-1})^{k^j}=x^{k^{j+1}}\)).</p>
+<p>Take \(j=d=|g|\). Then \(x=g^dxg^{-d}=x^{k^d}\), so \(k^d\equiv1\pmod{11}\). By Fermat's Little Theorem \(k^{10}\equiv1\pmod{11}\). Hence the multiplicative order of \(k\) mod 11 divides \(\gcd(d,10)\). But \(d\) divides \(231=3\cdot7\cdot11\), which shares no prime factor with \(10=2\cdot5\), so \(\gcd(d,10)=1\). Therefore \(k\equiv1\), i.e. \(gxg^{-1}=x\).</p>
+<p><b>Step 3.</b> So every \(g\in G\) commutes with \(x\), hence with every power of \(x\). That is, \(P\le Z(G)\).</p>
+<p><i>Same proof in the language of problem 9:</i> conjugation gives a homomorphism \(G\to\Aut(P)\cong(\Z/11)^\times\), a group of order 10. The order of its image divides \(\gcd(231,10)=1\), so the image is trivial, which says exactly that conjugation by any \(g\) is the identity on \(P\).</p></div></details></div>
+
+<div class="prob" id="fp25"><p class="q"><span class="tag">25</span> How many <i>possible</i> isomorphism classes are there for a group \(G\) of order (a) 40 (b) 90 (c) 17? <span class="pill info">S2</span> <span class="pill warn">two readings</span></p>
+<details open><summary>Solution and note</summary><div class="sol">
+<p><b>(c) is unambiguous: exactly 1.</b> 17 is prime, so by Lagrange any \(x\ne e\) has order 17 and \(G=\langle x\rangle\cong C_{17}\).</p>
+<div class="flag"><p><b>For (a) and (b) the question can be read two ways,</b> and the course tools only settle one of them. Lecture 14 ends with "What are possible combinations of Sylow \(p\)-subgroups for \(|G|=n\)? … then by cases check which combinations of \(n_2\) and \(n_5\) produce groups", and the word <i>possible</i> is italic on the sheet. So the expected work is almost certainly the Sylow case list. Ask at the review session which number she wants.</p></div>
+<p><b>Reading A: the Sylow case count (what the lecture does).</b></p>
+<p>(a) \(40=2^3\cdot5\). Sylow 2-subgroups have order 8, \(n_2\mid5\) and \(n_2\) odd: \(n_2\in\{1,5\}\). Sylow 5-subgroups have order 5, \(n_5\mid8\) and \(n_5\equiv1\ (5)\): \(n_5=1\). So there are <b>2 possible combinations</b>: \((n_2,n_5)=(1,1)\) or \((5,1)\). In every case the Sylow 5-subgroup is normal.</p>
+<p>(b) \(90=2\cdot3^2\cdot5\). From problem 22(c): \(n_2\in\{1,3,5,9,15,45\}\), \(n_3\in\{1,10\}\), \(n_5\in\{1,6\}\). That is \(6\cdot2\cdot2=\) <b>24 possible combinations</b>. (In fact every group of order 90 turns out to have \(n_3=n_5=1\), so only \(n_2\) varies; but showing that needs a tool the course did not cover, so on the exam list all 24 as "possible".)</p>
+<p><b>Reading B: the true number of groups (for reference; not provable with what the course covered).</b> Order 40: <b>14</b> groups. Order 90: <b>10</b> groups. Order 17: 1.</p>
+<p>What you <i>can</i> justify with course tools toward Reading B: when all Sylow subgroups are normal, \(G\) is the direct product of them. For order 40 with \(n_2=1\): \(G\cong P\times C_5\) with \(|P|=8\), and Lecture 11's table lists 5 groups of order 8 (\(C_8\), \(C_2\times C_4\), \(C_2^3\), \(D_4\), \(Q\)), giving 5 groups; the other 9 have \(n_2=5\). For order 90, the abelian ones are \(C_2\times C_9\times C_5\cong C_{90}\) and \(C_2\times C_3\times C_3\times C_5\).</p></div></details></div>
+
+<!-- ================= HW ================= -->
+<h2 id="hw">Homework 5–7, solved</h2>
+<p>Solutions to HW5 are posted on Canvas; HW6 and HW7 solutions were not posted as of 12/3, so these are mine. HW6 came back 12/12. HW7 has not been graded yet.</p>
+
+<h3>Homework 5 (isometries, orthogonal groups)</h3>
+<div class="prob"><p class="q"><span class="tag">HW5 #1</span> (a) Rotation by \(\pi/2\) about \((1,1)^t\) as \(t_a\rho_\theta\). (b) Reflection about the vertical line \(x=1\): find \(g\) with \(grg^{-1}=s\) and write \(s=t_a\rho_\theta r\).</p>
+<details><summary>Solution (matches the posted one)</summary><div class="sol">
+<p>(a) \(t_{(1,1)}\rho_{\pi/2}t_{-(1,1)}=t_{(1,1)-\rho_{\pi/2}(1,1)}\rho_{\pi/2}=t_{(1,1)-(-1,1)}\rho_{\pi/2}=t_{(2,0)}\rho_{\pi/2}\).</p>
+<p>(b) Take \(g=t_{(1,0)}\rho_{\pi/2}\): it carries the \(x\)-axis to the line \(x=1\). Then \(s=grg^{-1}=t_{(1,0)}\rho_{\pi/2}\,r\,\rho_{-\pi/2}t_{-(1,0)}=t_{(1,0)}\rho_\pi\,r\,t_{-(1,0)}=t_{(1,0)}\rho_\pi t_{-(1,0)}\,r=t_{(1,0)}t_{(1,0)}\rho_\pi r=t_{(2,0)}\rho_\pi r\), using \(r\rho_{-\theta}=\rho_\theta r\), \(rt_{(-1,0)}=t_{(-1,0)}r\) and \(\rho_\pi t_{(-1,0)}=t_{(1,0)}\rho_\pi\). Check: \((x,y)\mapsto(2-x,\,y)\).</p></div></details></div>
+<div class="prob"><p class="q"><span class="tag">HW5 #2</span> \(D_n\) with \(x=\rho_{2\pi/n}\), \(y=r\): \(x^n=e\), \(y^2=e\), \(yxy^{-1}=x^{-1}\). Normal form, rotations, reflections.</p>
+<details><summary>Key results</summary><div class="sol">
+<p>Every element is \(x^ay^b\) with \(0\le a\lt n\), \(0\le b\lt2\), uniquely (uniqueness: \(x^{a-c}=y^{d-b}\in\langle x\rangle\cap\langle y\rangle=\{e\}\)). \(\rho_{2\pi k/n}=x^k\). The reflection in the line at angle \(s\pi/n\) is \(x^sy\) (because \(\rho_\theta r\) reflects in the line at angle \(\theta/2\)). If \(X=x^m\) with \(\gcd(m,n)=1\) and \(Y=x^ay\) is any reflection, then \(X^n=e\), \(Y^2=e\), \(YXY^{-1}=X^{-1}\), so \(x\mapsto X\), \(y\mapsto Y\) is an automorphism of \(D_n\).</p></div></details></div>
+<div class="prob"><p class="q"><span class="tag">HW5 #4</span> (a) \(Z(\Or(n))\). (b) \(Z(\SO(n))\). (c) \(\Or(n)\cong\SO(n)\times\Z_2\) iff \(n\) is odd. <span class="pill warn">you lost 1 point here</span></p>
+<details><summary>Solution, with the grader's two points fixed</summary><div class="sol">
+<p><b>(a) \(Z(\Or(n))=\{\pm I\}\).</b> \(\pm I\) are orthogonal and commute with everything. Conversely let \(A\) commute with every orthogonal matrix. The sign-change matrix \(D_i=\operatorname{diag}(1,\dots,-1,\dots,1)\) is orthogonal; \(AD_i=D_iA\) forces the off-diagonal entries of row and column \(i\) to vanish, so \(A\) is diagonal. Permutation matrices are orthogonal; commuting with the one that swaps \(e_i\) and \(e_j\) forces \(a_{ii}=a_{jj}\). So \(A=cI\), and \(A^TA=I\) gives \(c=\pm1\). (The grader's comment: quoting \(Z(\GL_n)\) is not enough, because \(A\) is only known to commute with <i>orthogonal</i> matrices.)</p>
+<p><b>(b)</b> \(\SO(1)=\{1\}\). \(\SO(2)\) is abelian (\(\rho_\theta\rho_\phi=\rho_{\theta+\phi}\)), so it is its own center. For \(n\ge3\): \(\{I\}\) when \(n\) is odd and \(\{\pm I\}\) when \(n\) is even, since \(\det(-I)=(-1)^n\). (The posted solution writes "\(\mathrm{Id}\) otherwise"; for even \(n\ge4\) the matrix \(-I\) has determinant \(+1\) and is central, as the posted part (c) itself uses.)</p>
+<p><b>(c)</b> Use: \(G\cong H\times K\) when \(H,K\nsg G\), \(H\cap K=\{e\}\), \(HK=G\). Take \(H=\SO(n)=\ker(\det)\) and \(K=\{\pm I\}=Z(\Or(n))\); both are normal. <i>\(n\) odd:</i> \(\det(-I)=-1\), so \(H\cap K=\{I\}\); and any \(A\) with \(\det A=-1\) is \((-A)(-I)\) with \(\det(-A)=1\), so \(HK=\Or(n)\). Hence \(\Or(n)\cong\SO(n)\times\Z_2\). <i>\(n\) even:</i> \(-I\in\SO(n)\), so this pair fails; to rule out <i>any</i> isomorphism compare centers: \(Z(\Or(n))\) has order 2, while \(Z(\SO(n)\times\Z_2)=Z(\SO(n))\times\Z_2\) has order 4 for even \(n\ge4\), and for \(n=2\) the group \(\SO(2)\times\Z_2\) is abelian while \(\Or(2)\) is not.</p></div></details></div>
+
+<h3>Homework 6 (actions, counting, classes)</h3>
+<div class="prob"><p class="q"><span class="tag">HW6 #1</span> \(D_4\) acts on the vertices \(\{1,2,3,4\}\) of a square. (a) Orbit and stabilizer of vertex 1. (b) Verify Orbit–Stabilizer. (c) \(D_4\) acts on the six 2-element subsets (4 edges and 2 diagonals): orbits, sizes, stabilizers.</p>
+<details><summary>Solution</summary><div class="sol">
+<p>(a) \(\Orb(1)=\{1,2,3,4\}\) (the rotations already reach every vertex). \(\Stab(1)=\{e,\ \text{the reflection in the diagonal through 1 and 3}\}\). (b) \(8=4\cdot2\).</p>
+<p>(c) Two orbits. The four edges \(\{1,2\},\{2,3\},\{3,4\},\{4,1\}\): size 4, stabilizer of an edge = \(\{e,\) reflection in the line through its midpoint and the opposite edge's midpoint\(\}\), order 2. The two diagonals \(\{1,3\},\{2,4\}\): size 2, stabilizer = \(\{e,r^2,\) both diagonal reflections\(\}\), order 4. Checks: \(4\cdot2=8\), \(2\cdot4=8\), and \(4+2=6\).</p></div></details></div>
+<div class="prob"><p class="q"><span class="tag">HW6 #2</span> Use the counting formula to determine the order of the group of rotational symmetries of a cube.</p>
+<details><summary>Solution</summary><div class="sol">
+<p>Let \(G\) act on the 6 faces. Any face can be rotated to any other, so the orbit of a face has size 6. The rotations fixing a face are the rotations about the axis through its center by \(0^\circ,90^\circ,180^\circ,270^\circ\): 4 of them. By the counting formula \(|G|=|\Orb|\cdot|\Stab|=6\cdot4=24\). (Vertices: \(8\cdot3\). Edges: \(12\cdot2\).)</p></div></details></div>
+<div class="prob"><p class="q"><span class="tag">HW6 #3</span> A group \(G\) of order 12 contains a conjugacy class of order 4. Prove that the center of \(G\) is trivial.</p>
+<details><summary>Solution</summary><div class="sol">
+<p>Let \(x\) be in that class. \(|C(x)|=12/4=3\). \(Z(G)\le C(x)\), so \(|Z(G)|\in\{1,3\}\). If \(|Z(G)|=3\) then \(Z(G)=C(x)\ni x\), so \(x\) is central and its class has size 1, not 4. Hence \(|Z(G)|=1\).</p></div></details></div>
+<div class="prob"><p class="q"><span class="tag">HW6 #4</span> A group of order 21 contains a conjugacy class \(C_x\) of order 3. What is the order of \(x\)?</p>
+<details><summary>Solution</summary><div class="sol"><p>\(|C(x)|=21/3=7\); \(x\in C(x)\) so \(|x|\) divides 7; \(x\ne e\) since \(|C_e|=1\). So \(|x|=7\).</p></div></details></div>
+<div class="prob"><p class="q"><span class="tag">HW6 #5</span> Determine the conjugacy classes in the group \(\Isom(\R^2)\).</p>
+<details><summary>Solution</summary><div class="sol">
+<p>Conjugating an isometry \(f\) by \(g\) gives "the same motion seen after moving the plane by \(g\)": a rotation about \(p\) becomes a rotation about \(g(p)\), a reflection in \(\ell\) becomes a reflection in \(g(\ell)\), and so on. Using \(\varphi t_a\varphi^{-1}=t_{\varphi(a)}\) and \(r\rho_\theta r=\rho_{-\theta}\):</p>
+<ul><li>\(\{\mathrm{id}\}\).</li>
+<li><b>Translations:</b> \(t_a\) and \(t_b\) are conjugate iff \(|a|=|b|\). One class for each length \(\ell\gt0\).</li>
+<li><b>Rotations:</b> a rotation by \(\theta\) about any point is conjugate to \(\rho_\theta\) (conjugate by a translation), and \(\rho_\theta\) is conjugate to \(\rho_{-\theta}\) (by \(r\)). One class for each angle \(\theta\in(0,\pi]\).</li>
+<li><b>Reflections:</b> all conjugate (any line can be moved to any other). One class.</li>
+<li><b>Glide reflections:</b> conjugate iff the glide lengths are equal. One class for each length \(\ell\gt0\).</li></ul>
+<p>Orientation-preserving and orientation-reversing isometries are never conjugate to each other, and the number of fixed points is the same for conjugate isometries.</p></div></details></div>
+
+<h3>Homework 7 (class equation, Burnside, centralizers)</h3>
+<div class="prob"><p class="q"><span class="tag">HW7 #1</span> Using the class equation, determine the number of elements in \(S_6\). (No points for writing only the number.)</p>
+<details><summary>Solution</summary><div class="sol">
+<p>The classes of \(S_6\) are the 11 cycle types; the size of each is \(6!/\prod k^{m_k}m_k!\).</p>
+<div class="tablebox"><table><thead><tr><th>Cycle type</th><th>Size</th><th>Cycle type</th><th>Size</th></tr></thead><tbody>
+<tr><td>\(1^6\)</td><td class="num">1</td><td>\(3+2+1\)</td><td class="num">\(720/6=120\)</td></tr>
+<tr><td>\(2+1^4\)</td><td class="num">\(720/(2\cdot24)=15\)</td><td>\(3+3\)</td><td class="num">\(720/(9\cdot2)=40\)</td></tr>
+<tr><td>\(2+2+1^2\)</td><td class="num">\(720/(4\cdot2\cdot2)=45\)</td><td>\(4+1^2\)</td><td class="num">\(720/(4\cdot2)=90\)</td></tr>
+<tr><td>\(2+2+2\)</td><td class="num">\(720/(8\cdot6)=15\)</td><td>\(4+2\)</td><td class="num">\(720/8=90\)</td></tr>
+<tr><td>\(3+1^3\)</td><td class="num">\(720/(3\cdot6)=40\)</td><td>\(5+1\)</td><td class="num">\(720/5=144\)</td></tr>
+<tr><td></td><td></td><td>\(6\)</td><td class="num">\(720/6=120\)</td></tr>
+</tbody></table></div>
+<p>To avoid circularity on the exam, count each class directly (for example the \(\binom62=15\) transpositions, the \(\binom63\cdot2=40\) three-cycles, the \(5!=120\) six-cycles) and then add: \(|S_6|=1+15+45+15+40+120+40+90+90+144+120=720=6!\).</p></div></details></div>
+<div class="prob"><p class="q"><span class="tag">HW7 #2</span> Let \(\varphi(x)=x^n\) be the \(n\)th power map on a group \(G\). What can be said about how \(\varphi\) acts on conjugacy classes?</p>
+<details><summary>Solution</summary><div class="sol">
+<p>\((gxg^{-1})^n=gx^ng^{-1}\) (the inner \(g^{-1}g\) cancel). So conjugate elements have conjugate \(n\)th powers: \(\varphi(C_x)\subseteq C_{x^n}\). In fact \(\varphi(C_x)=C_{x^n}\), since any \(gx^ng^{-1}\) equals \(\varphi(gxg^{-1})\). So \(\varphi\) maps each conjugacy class <i>onto</i> a conjugacy class and induces a well-defined map on the set of classes, even though \(\varphi\) is usually not a homomorphism.</p></div></details></div>
+<div class="prob"><p class="q"><span class="tag">HW7 #3</span> How many ways to color the 6 vertices of a regular hexagon with 3 colors, up to rotations and reflections (\(D_6\))?</p>
+<details><summary>Solution</summary><div class="sol">
+<div class="tablebox"><table><thead><tr><th>Type</th><th>#</th><th>Cycles</th><th>Fixed</th><th>Total</th></tr></thead><tbody>
+<tr><td>identity</td><td class="num">1</td><td>6</td><td>\(3^6=729\)</td><td class="num">729</td></tr>
+<tr><td>rotations by \(\pm60^\circ\)</td><td class="num">2</td><td>1</td><td>3</td><td class="num">6</td></tr>
+<tr><td>rotations by \(\pm120^\circ\)</td><td class="num">2</td><td>2</td><td>9</td><td class="num">18</td></tr>
+<tr><td>rotation by \(180^\circ\)</td><td class="num">1</td><td>3</td><td>27</td><td class="num">27</td></tr>
+<tr><td>reflections through two opposite vertices</td><td class="num">3</td><td>\(2+2=4\)</td><td>81</td><td class="num">243</td></tr>
+<tr><td>reflections through two opposite edge midpoints</td><td class="num">3</td><td>3</td><td>27</td><td class="num">81</td></tr>
+</tbody></table></div>
+<p>\(\frac1{12}(729+6+18+27+243+81)=\frac{1104}{12}=\mathbf{92}\).</p></div></details></div>
+<div class="prob"><p class="q"><span class="tag">HW7 #4, #5</span> \(A\subseteq B\Rightarrow C_G(B)\le C_G(A)\); \(H\le C_G(H)\iff H\) abelian.</p>
+<details><summary>Solution</summary><div class="sol"><p>These are Final Practice <a href="#fp15">15</a> and <a href="#fp16">16</a>.</p></div></details></div>
+
+<!-- ================= MIDTERM ================= -->
+<h2 id="mt">The midterm, with what each answer needed</h2>
+<p>Your score: 37/56 (rewrite 39.5/51). Rubric per written part: 5 correct, 4 minor error, 3 errors, 2 reasonable attempt, 0 no credit.</p>
+<div class="prob"><p class="q"><span class="tag">W1 (10/10)</span> \(\sigma_g(x)=gxg^{-1}\). (a) Homomorphism. (b) Injective.</p>
+<details><summary>Solution</summary><div class="sol"><p>(a) \(\sigma_g(xy)=gxyg^{-1}=gx(g^{-1}g)yg^{-1}=\sigma_g(x)\sigma_g(y)\). (b) If \(\sigma_g(x)=e\) then \(x=g^{-1}eg=e\), so \(\ker\sigma_g=\{e\}\) and \(\sigma_g\) is injective.</p></div></details></div>
+<div class="prob"><p class="q"><span class="tag">W2 (10/15)</span> \(H=\{(x,y):y=-x/2\}\subseteq\R\times\R\). (a) Subgroup. (b) Normal. (c) Describe \(G/H\) and its operation geometrically. <span class="pill hot">(c) was blank</span></p>
+<details><summary>Solution</summary><div class="sol">
+<p>(a) \(H\ne\emptyset\) since \((0,0)\in H\). If \((x,-\frac x2),(x',-\frac{x'}2)\in H\) then \((x,-\frac x2)-(x',-\frac{x'}2)=(x-x',-\frac{x-x'}2)\in H\). (b) \(\R\times\R\) is abelian: \((a,b)+(x,y)-(a,b)=(x,y)\in H\). (c) The elements of \(G/H\) are the cosets \((a,b)+H\): the lines of slope \(-\frac12\), one through each point. Two points give the same coset iff they lie on the same such line. The operation is \([(a,b)]+[(a',b')]=[(a+a',b+b')]\): add a point of one line to a point of the other and take the parallel line through the sum; in terms of \(y\)-intercepts \(c=b+\frac a2\), the intercepts add. So \(G/H\cong\R\).</p></div></details></div>
+<div class="prob"><p class="q"><span class="tag">W3 (2/5)</span> \(\varphi:G\to H\), \(|G|=21\), \(|H|=15\), \(\varphi\) not trivial. Determine \(|\ker\varphi|\) with proof.</p>
+<details><summary>Solution</summary><div class="sol"><p>\(|\im\varphi|\) divides 21 (First Isomorphism Theorem: \(|G|=|\ker\varphi||\im\varphi|\)) and divides 15 (Lagrange in \(H\)), so it divides 3. It is not 1. So \(|\im\varphi|=3\) and \(|\ker\varphi|=7\).</p></div></details></div>
+<div class="prob"><p class="q"><span class="tag">W4 (2/5)</span> \(f(x)=x^2\) is a homomorphism iff \(G\) is abelian.</p>
+<details><summary>Solution</summary><div class="sol"><p>See the model answer in <a href="index.html#repair">Midterm repairs</a>: \((\Leftarrow)\) \((ab)^2=abab=aabb\) using \(ba=ab\). \((\Rightarrow)\) \(abab=aabb\), cancel \(a\) on the left and \(b\) on the right.</p></div></details></div>
+<div class="prob"><p class="q"><span class="tag">MC (4/6)</span> 5. \(|G|=35\): orders of proper nontrivial subgroups. 6. \(8\Z\cap6\Z\). 7. Order of \((3,(1\,2\,5)(3\,4))\) in \(\Z_6\times S_5\).</p>
+<details><summary>Answers</summary><div class="sol"><p>5. (b) 5, 7: divisors of 35 other than 1 and 35. 6. (c) \(24\Z\): \(\lcm(8,6)=24\). 7. (c) 6: \(|3|=2\) in \(\Z_6\), \(|(1\,2\,5)(3\,4)|=\lcm(3,2)=6\), and \(\lcm(2,6)=6\).</p></div></details></div>
+<div class="prob"><p class="q"><span class="tag">T/F (9/10)</span> (a) \(6\Z\subseteq4\Z\). (b) \(\varphi\) surjective and \(\ord(a)=5\) imply \(\ord(\varphi(a))=5\). (c) \(\sigma=(1\,6)(3\,5\,4)\), \(\tau=(1\,3\,6)\): \(\sigma\tau\sigma^{-1}=(1\,5\,6)\). (d) \(aH\cap bH\ne\emptyset\Rightarrow aH=bH\). (e) \(A\mapsto A^{-1}\) is a homomorphism on \(\SL_4(\R)\).</p>
+<details><summary>Answers with the one-line reasons</summary><div class="sol"><p>(a) F: \(6\in6\Z\) but \(6\notin4\Z\). (b) F: \(\ord(\varphi(a))\) divides 5, so it may be 1; e.g. \(G\to\{e\}\). (c) F: \(\sigma\tau\sigma^{-1}=(\sigma(1)\,\sigma(3)\,\sigma(6))=(6\,5\,1)=(1\,6\,5)\). (d) T: cosets partition \(G\). (e) F: \((AB)^{-1}=B^{-1}A^{-1}\), which differs from \(A^{-1}B^{-1}\) when \(A,B\) do not commute.</p></div></details></div>
+<div class="prob"><p class="q"><span class="tag">Extra credit (0/5)</span> Let \(a,b\) be non-identity elements of different orders in a group \(G\) of order 55. Prove that the only subgroup containing both is \(G\).</p>
+<details><summary>Solution</summary><div class="sol"><p>By Lagrange \(|a|,|b|\in\{5,11,55\}\) (not 1), and they differ. Let \(K\le G\) contain \(a\) and \(b\). Then \(\langle a\rangle,\langle b\rangle\le K\), so \(|a|\) and \(|b|\) divide \(|K|\), hence \(\lcm(|a|,|b|)\) divides \(|K|\). Two different numbers from \(\{5,11,55\}\) always have lcm 55. So \(55\) divides \(|K|\le55\), and \(K=G\).</p></div></details></div>
+
+<!-- ================= TF ================= -->
+<h2 id="tf">True/false, click to check</h2>
+<p>Same format as the exam. Decide, click, then read the one-line reason: that line is what you would have to write for a "false". <span class="score" data-score="T"></span> <button type="button" data-reset="T">Reset</button></p>
+
+<h3>Lectures 1–8</h3>
+<div class="tf" data-g="T" data-a="T"><p class="q"><span class="tag">T1</span> Every subgroup of an abelian group is normal.</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>\(gxg^{-1}=gg^{-1}x=x\). (On the midterm formula sheet.)</p></div>
+<div class="tf" data-g="T" data-a="F"><p class="q"><span class="tag">T2</span> If \(H\) and \(K\) are subgroups of \(G\), then \(H\cup K\) is a subgroup of \(G\).</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>\(2\Z\cup3\Z\) contains 2 and 3 but not \(2+3=5\). (The intersection is always a subgroup: HW2 #4.)</p></div>
+<div class="tf" data-g="T" data-a="F"><p class="q"><span class="tag">T3</span> If \(\varphi:G\to H\) is a homomorphism and \(|a|=6\), then \(|\varphi(a)|=6\).</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>\(|\varphi(a)|\) only divides 6; the trivial homomorphism gives 1.</p></div>
+<div class="tf" data-g="T" data-a="F"><p class="q"><span class="tag">T4</span> A group of order 21 can have a subgroup of order 6.</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>Lagrange: \(6\nmid21\).</p></div>
+<div class="tf" data-g="T" data-a="T"><p class="q"><span class="tag">T5</span> \(\Z_2\times\Z_3\cong\Z_6\).</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>\((1,1)\) has order \(\lcm(2,3)=6\), so the product is cyclic of order 6.</p></div>
+<div class="tf" data-g="T" data-a="F"><p class="q"><span class="tag">T6</span> \(\Z_2\times\Z_4\cong\Z_8\).</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>Every element of \(\Z_2\times\Z_4\) has order dividing 4, so there is no element of order 8.</p></div>
+<div class="tf" data-g="T" data-a="T"><p class="q"><span class="tag">T7</span> Every subgroup of index 2 is normal.</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>HW4 #2: the two left cosets are \(H\) and \(G\setminus H\), and so are the two right cosets.</p></div>
+<div class="tf" data-g="T" data-a="T"><p class="q"><span class="tag">T8</span> If \(G/Z(G)\) is cyclic, then \(G\) is abelian.</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>Final Practice 4.</p></div>
+
+<h3>Lectures 9–11: isometries</h3>
+<div class="tf" data-g="T" data-a="T"><p class="q"><span class="tag">T9</span> Every isometry of \(\R^n\) that fixes the origin is multiplication by an orthogonal matrix.</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>Lecture 10: isometry with \(\varphi(0)=0\) \(\iff\) preserves dot products \(\iff\) orthogonal linear map.</p></div>
+<div class="tf" data-g="T" data-a="F"><p class="q"><span class="tag">T10</span> The composition of two reflections of the plane is a reflection.</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>It preserves orientation: a rotation about the point where the mirrors meet, or a translation if they are parallel. E.g. \(r\cdot r=1\).</p></div>
+<div class="tf" data-g="T" data-a="F"><p class="q"><span class="tag">T11</span> \(t_a\rho_\theta=\rho_\theta t_a\) for all \(a\) and \(\theta\).</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>\(\rho_\theta t_a=t_{\rho_\theta(a)}\rho_\theta\). They agree only when \(\rho_\theta(a)=a\).</p></div>
+<div class="tf" data-g="T" data-a="F"><p class="q"><span class="tag">T12</span> The set of all reflections \(\{\rho_\theta r\}\) is a subgroup of \(\Or_2\).</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>Lecture 9: the identity is not in it, and the product of two matrices of determinant \(-1\) has determinant \(+1\).</p></div>
+<div class="tf" data-g="T" data-a="T"><p class="q"><span class="tag">T13</span> \(\rho_\theta\) has finite order if and only if \(\theta\) is a rational multiple of \(2\pi\).</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>\(\rho_\theta^n=\rho_{n\theta}=I\iff n\theta=2\pi k\) (Lecture 9).</p></div>
+<div class="tf" data-g="T" data-a="F"><p class="q"><span class="tag">T14</span> Every isometry of the plane has a fixed point.</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>Translations (\(a\ne0\)) and glide reflections have none.</p></div>
+
+<h3>Lectures 11–13: actions and classes</h3>
+<div class="tf" data-g="T" data-a="F"><p class="q"><span class="tag">T15</span> All orbits of a group action have the same size.</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>\(D_4\) on the six 2-element subsets of vertices: orbits of sizes 4 and 2. Or conjugation in \(S_3\): 1, 2, 3.</p></div>
+<div class="tf" data-g="T" data-a="T"><p class="q"><span class="tag">T16</span> If \(s\) and \(t\) are in the same orbit, then \(|\Stab(s)|=|\Stab(t)|\).</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>\(\Stab(g\cdot s)=g\Stab(s)g^{-1}\); conjugate subgroups have the same order.</p></div>
+<div class="tf" data-g="T" data-a="F"><p class="q"><span class="tag">T17</span> The stabilizer of a point is always a normal subgroup.</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>\(S_3\) on \(\{1,2,3\}\): \(\Stab(1)=\{e,(2\,3)\}\) is not normal.</p></div>
+<div class="tf" data-g="T" data-a="F"><p class="q"><span class="tag">T18</span> A group of order 15 can act transitively on a set with 6 elements.</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>A transitive action has one orbit of size \(|S|\), which must divide \(|G|\); \(6\nmid15\).</p></div>
+<div class="tf" data-g="T" data-a="F"><p class="q"><span class="tag">T19</span> A conjugacy class of \(G\) is a subgroup of \(G\).</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>It does not contain \(e\) unless it is \(\{e\}\). The <i>centralizer</i> is the subgroup.</p></div>
+<div class="tf" data-g="T" data-a="F"><p class="q"><span class="tag">T20</span> In \(S_5\), any two elements of order 2 are conjugate.</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>\((1\,2)\) and \((1\,2)(3\,4)\) both have order 2 but different cycle types.</p></div>
+<div class="tf" data-g="T" data-a="F"><p class="q"><span class="tag">T21</span> The center of a group of order 8 can be trivial.</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>\(8=2^3\): the center of a \(p\)-group is never trivial.</p></div>
+<div class="tf" data-g="T" data-a="T"><p class="q"><span class="tag">T22</span> If \(N\nsg G\) and \(x\in N\), then every conjugate of \(x\) is in \(N\).</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>That is the definition of normal; so \(N\) is a union of conjugacy classes (Lecture 13 lemma).</p></div>
+
+<h3>Lectures 13–14: \(p\)-groups and Sylow</h3>
+<div class="tf" data-g="T" data-a="T"><p class="q"><span class="tag">T23</span> Any two Sylow \(p\)-subgroups of a finite group are isomorphic.</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>They are conjugate (Sylow II), and \(x\mapsto gxg^{-1}\) is an isomorphism from \(H\) onto \(gHg^{-1}\).</p></div>
+<div class="tf" data-g="T" data-a="T"><p class="q"><span class="tag">T24</span> Every group of order 12 has a subgroup of order 4.</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>Sylow I with \(12=2^2\cdot3\). (It need not have a subgroup of order 6: \(A_4\).)</p></div>
+<div class="tf" data-g="T" data-a="F"><p class="q"><span class="tag">T25</span> If \(n_p=1\) for every prime \(p\) dividing \(|G|\), then \(G\) is abelian.</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>\(D_4\) has order 8, so \(n_2=1\) (it is its own Sylow 2-subgroup), and it is not abelian.</p></div>
+<div class="tf" data-g="T" data-a="F"><p class="q"><span class="tag">T26</span> A group of order 30 can have 6 Sylow 5-subgroups and 10 Sylow 3-subgroups at once.</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>That needs \(6\cdot4=24\) elements of order 5 and \(10\cdot2=20\) of order 3: 44 elements in a group of 30.</p></div>
+<div class="tf" data-g="T" data-a="T"><p class="q"><span class="tag">T27</span> An abelian simple group has prime order.</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>Every subgroup is normal, so there are no proper nontrivial subgroups; take \(x\ne e\), then \(G=\langle x\rangle\), and a cyclic group with no proper nontrivial subgroup has prime order.</p></div>
+<div class="tf" data-g="T" data-a="F"><p class="q"><span class="tag">T28</span> Every group of order \(p^2\) is cyclic.</p><div class="opts"><button type="button" data-v="T">True</button><button type="button" data-v="F">False</button></div><p class="fb" hidden>\(C_p\times C_p\). Order \(p^2\) gives <i>abelian</i>.</p></div>
+
+<!-- ================= MC ================= -->
+<h2 id="mc">Multiple choice, click to check</h2>
+<p>Midterm style: one line of work each. <span class="score" data-score="M"></span> <button type="button" data-reset="M">Reset</button></p>
+<div class="tf" data-g="M" data-a="B"><p class="q"><span class="tag">M1</span> \(|G|=24\) acts on \(S\), and \(|\Orb(s)|=8\). Then \(|\Stab(s)|=\)</p><div class="opts"><button type="button" data-v="A">(a) 2</button><button type="button" data-v="B">(b) 3</button><button type="button" data-v="C">(c) 8</button><button type="button" data-v="D">(d) 16</button></div><p class="fb" hidden>\(24/8=3\).</p></div>
+<div class="tf" data-g="M" data-a="C"><p class="q"><span class="tag">M2</span> The number of conjugacy classes of \(S_5\) is</p><div class="opts"><button type="button" data-v="A">(a) 5</button><button type="button" data-v="B">(b) 6</button><button type="button" data-v="C">(c) 7</button><button type="button" data-v="D">(d) 120</button></div><p class="fb" hidden>Partitions of 5: \(5;\ 4{+}1;\ 3{+}2;\ 3{+}1{+}1;\ 2{+}2{+}1;\ 2{+}1^3;\ 1^5\).</p></div>
+<div class="tf" data-g="M" data-a="A"><p class="q"><span class="tag">M3</span> The size of the conjugacy class of \((1\,2\,3)\) in \(S_5\) is</p><div class="opts"><button type="button" data-v="A">(a) 20</button><button type="button" data-v="B">(b) 10</button><button type="button" data-v="C">(c) 30</button><button type="button" data-v="D">(d) 60</button></div><p class="fb" hidden>\(\binom53\cdot2=20\), or \(120/(3\cdot1^2\cdot2!)=20\).</p></div>
+<div class="tf" data-g="M" data-a="D"><p class="q"><span class="tag">M4</span> \(|G|=20\) and \(|C_x|=4\). The order of \(x\) is</p><div class="opts"><button type="button" data-v="A">(a) 2</button><button type="button" data-v="B">(b) 4</button><button type="button" data-v="C">(c) 10</button><button type="button" data-v="D">(d) 5</button></div><p class="fb" hidden>\(|C(x)|=5\), \(x\in C(x)\), \(x\ne e\).</p></div>
+<div class="tf" data-g="M" data-a="B"><p class="q"><span class="tag">M5</span> The possible numbers of Sylow 3-subgroups of a group of order 24 are</p><div class="opts"><button type="button" data-v="A">(a) 1 only</button><button type="button" data-v="B">(b) 1 or 4</button><button type="button" data-v="C">(c) 1, 2, 4 or 8</button><button type="button" data-v="D">(d) 1 or 8</button></div><p class="fb" hidden>\(n_3\mid8\) and \(n_3\equiv1\pmod3\): of 1, 2, 4, 8 only 1 and 4.</p></div>
+<div class="tf" data-g="M" data-a="C"><p class="q"><span class="tag">M6</span> The order of a Sylow 2-subgroup of \(S_4\) is</p><div class="opts"><button type="button" data-v="A">(a) 2</button><button type="button" data-v="B">(b) 4</button><button type="button" data-v="C">(c) 8</button><button type="button" data-v="D">(d) 12</button></div><p class="fb" hidden>\(24=2^3\cdot3\), so order \(2^3=8\) (a copy of \(D_4\)).</p></div>
+<div class="tf" data-g="M" data-a="A"><p class="q"><span class="tag">M7</span> \(\rho_{\pi/2}\,t_{(1,0)}=\)</p><div class="opts"><button type="button" data-v="A">(a) \(t_{(0,1)}\rho_{\pi/2}\)</button><button type="button" data-v="B">(b) \(t_{(1,0)}\rho_{\pi/2}\)</button><button type="button" data-v="C">(c) \(t_{(0,-1)}\rho_{\pi/2}\)</button><button type="button" data-v="D">(d) \(t_{(-1,0)}\rho_{\pi/2}\)</button></div><p class="fb" hidden>\(\rho_\theta t_a=t_{\rho_\theta(a)}\rho_\theta\) and \(\rho_{\pi/2}(1,0)=(0,1)\).</p></div>
+<div class="tf" data-g="M" data-a="B"><p class="q"><span class="tag">M8</span> The number of colorings of the vertices of a square with 2 colors, up to \(D_4\), is</p><div class="opts"><button type="button" data-v="A">(a) 4</button><button type="button" data-v="B">(b) 6</button><button type="button" data-v="C">(c) 8</button><button type="button" data-v="D">(d) 16</button></div><p class="fb" hidden>\(\frac18(2^4+2\cdot2+3\cdot2^2+2\cdot2^3)=\frac{48}8=6\).</p></div>
+<div class="tf" data-g="M" data-a="D"><p class="q"><span class="tag">M9</span> Which of these could be the class equation of a group of order 12?</p><div class="opts"><button type="button" data-v="A">(a) \(1+1+5+5\)</button><button type="button" data-v="B">(b) \(1+1+1+9\)</button><button type="button" data-v="C">(c) \(2+2+4+4\)</button><button type="button" data-v="D">(d) \(1+3+4+4\)</button></div><p class="fb" hidden>Class sizes must divide 12 (rules out 5 and 9) and one class is \(\{e\}\) (rules out (c)). \(1+3+4+4\) is \(A_4\).</p></div>
+<div class="tf" data-g="M" data-a="C"><p class="q"><span class="tag">M10</span> \(|\Aut(\Z_{10})|=\)</p><div class="opts"><button type="button" data-v="A">(a) 2</button><button type="button" data-v="B">(b) 10</button><button type="button" data-v="C">(c) 4</button><button type="button" data-v="D">(d) 5</button></div><p class="fb" hidden>Units mod 10: \(\{1,3,7,9\}\).</p></div>
+<div class="tf" data-g="M" data-a="A"><p class="q"><span class="tag">M11</span> The isometry \(t_{(0,2)}\,r\) is</p><div class="opts"><button type="button" data-v="A">(a) the reflection in the line \(y=1\)</button><button type="button" data-v="B">(b) a glide reflection</button><button type="button" data-v="C">(c) a rotation about \((0,1)\)</button><button type="button" data-v="D">(d) a translation</button></div><p class="fb" hidden>\((x,y)\mapsto(x,-y+2)\) fixes exactly the points with \(y=1\). The translation \((0,2)\) is perpendicular to the mirror direction, so there is no glide.</p></div>
+<div class="tf" data-g="M" data-a="B"><p class="q"><span class="tag">M12</span> How many elements of order 7 does a group of order 28 have?</p><div class="opts"><button type="button" data-v="A">(a) 1</button><button type="button" data-v="B">(b) 6</button><button type="button" data-v="C">(c) 7</button><button type="button" data-v="D">(d) 24</button></div><p class="fb" hidden>\(n_7=1\) (\(n_7\mid4\), \(n_7\equiv1\) mod 7). Every element of order 7 generates a Sylow 7-subgroup, so all of them lie in the single one, which has 6 non-identity elements.</p></div>
+
+<!-- ================= MOCK ================= -->
+<h2 id="mock">Mock final (2 hours, 100 points + 5 extra credit)</h2>
+<p>All new problems, in the midterm's format scaled to two hours: 6 written (10 each), 8 true/false (2.5 each; a false needs a reason), 5 multiple choice (4 each), 1 extra credit. Closed book, no calculator. Start the timer, write on paper, then grade with the solutions and the 5/4/3/2/0 rubric.</p>
+<div class="timer"><button type="button" id="timerBtn">Start 2-hour timer</button><span id="timerOut" aria-live="polite"></span></div>
+
+<div class="prob"><p class="q"><span class="tag">W1 (10 pts)</span> (a) Let \(s\) be the reflection of the plane about the line \(y=x+2\). Write \(s\) in the form \(t_a\rho_\theta r\). (b) Let \(g=t_{(1,3)^t}\rho_{\pi/2}r\). Find the fixed-point set of \(g\) and describe \(g\) geometrically.</p>
+<details><summary>Solution</summary><div class="sol">
+<p>(a) The line has angle \(\alpha=\frac\pi4\), so the linear part is \(L=\rho_{\pi/2}r\), \((x,y)\mapsto(y,x)\). With \(p=(0,2)\) on the line: \(L(p)=(2,0)\), \(a=p-L(p)=(-2,2)\). So \(s=t_{(-2,2)}\rho_{\pi/2}r\), i.e. \(s(x,y)=(y-2,\,x+2)\). Check: \((1,3)\mapsto(1,3)\).</p>
+<p>(b) \(g(x,y)=(y+1,\,x+3)\). A fixed point needs \(x=y+1\) and \(y=x+3\), so \(x=x+4\): impossible. The fixed-point set is empty. \(g\) reverses orientation and fixes no point, so it is a glide reflection. Splitting \((1,3)=(2,2)+(-1,1)\) along and across the direction \((1,1)\): the mirror passes through \(\frac12(-1,1)\) with slope 1, i.e. the line \(y=x+1\), and the glide is \((2,2)\). Check: reflecting in \(y=x+1\) gives \((y-1,x+1)\); adding \((2,2)\) gives \((y+1,x+3)\).</p></div></details></div>
+
+<div class="prob"><p class="q"><span class="tag">W2 (10 pts)</span> \(S_4\) acts on the set \(X\) of the three ways to split \(\{1,2,3,4\}\) into two pairs: \(\Pi_1=\{12\mid34\}\), \(\Pi_2=\{13\mid24\}\), \(\Pi_3=\{14\mid23\}\). (a) Show the action is transitive. (b) Find the order of \(\Stab(\Pi_1)\) and list its elements. (c) Find the kernel of the action.</p>
+<details><summary>Solution</summary><div class="sol">
+<p>(a) \((2\,3)\cdot\Pi_1=\{13\mid24\}=\Pi_2\) and \((2\,4)\cdot\Pi_1=\{14\mid32\}=\Pi_3\). So the orbit of \(\Pi_1\) is all of \(X\).</p>
+<p>(b) By Orbit–Stabilizer \(|\Stab(\Pi_1)|=24/3=8\). \(\sigma\) fixes \(\Pi_1\) iff it maps each of the blocks \(\{1,2\},\{3,4\}\) to a block. Keeping the blocks: \(e,(1\,2),(3\,4),(1\,2)(3\,4)\). Swapping them: \((1\,3)(2\,4),(1\,4)(2\,3),(1\,3\,2\,4),(1\,4\,2\,3)\). That is 8 elements.</p>
+<p>(c) The kernel fixes all three. \((1\,2)(3\,4)\), \((1\,3)(2\,4)\), \((1\,4)(2\,3)\) each send every \(\Pi_i\) to itself (for example \((1\,2)(3\,4)\cdot\Pi_2=\{24\mid13\}=\Pi_2\)). From (b), the other non-identity elements of \(\Stab(\Pi_1)\) move \(\Pi_2\): \((1\,2)\cdot\Pi_2=\{23\mid14\}=\Pi_3\), likewise \((3\,4)\), and \((1\,3\,2\,4)\cdot\Pi_2=\{32\mid41\}=\Pi_3\), likewise \((1\,4\,2\,3)\). So the kernel is \(V=\{e,(1\,2)(3\,4),(1\,3)(2\,4),(1\,4)(2\,3)\}\). Check: the image in \(S_3\) has order \(24/4=6\), so the map is onto and \(S_4/V\cong S_3\).</p></div></details></div>
+
+<div class="prob"><p class="q"><span class="tag">W3 (10 pts)</span> Let \(G\) be a non-abelian group of order 27. (a) Prove that \(|Z(G)|=3\). (b) Find the class equation of \(G\) and the number of conjugacy classes.</p>
+<details><summary>Solution</summary><div class="sol">
+<p>(a) \(G\) is a 3-group, so \(Z(G)\ne\{e\}\); \(|Z(G)|\in\{3,9,27\}\). Not 27, as \(G\) is not abelian. Not 9: then \(|G/Z(G)|=3\), so \(G/Z(G)\) is cyclic and \(G\) would be abelian. So \(|Z(G)|=3\).</p>
+<p>(b) Let \(x\notin Z(G)\). \(C(x)\) contains \(Z(G)\) and \(x\), so \(|C(x)|\gt3\); and \(C(x)\ne G\) because \(x\) is not central. \(|C(x)|\) divides 27, so \(|C(x)|=9\) and \(|C_x|=27/9=3\). The \(27-3=24\) non-central elements therefore fall into \(24/3=8\) classes of size 3. \[27=1+1+1+\underbrace{3+\dots+3}_{8}.\] There are \(3+8=11\) conjugacy classes.</p></div></details></div>
+
+<div class="prob"><p class="q"><span class="tag">W4 (10 pts)</span> How many ways are there to color the 5 vertices of a regular pentagon using 3 colors, if two colorings are the same whenever one is obtained from the other by a rotation or a reflection?</p>
+<details><summary>Solution</summary><div class="sol">
+<p>\(G=D_5\), \(|G|=10\). Identity: 5 cycles, \(3^5=243\). Four non-trivial rotations: one 5-cycle each, \(3\) each, total 12. Five reflections: each fixes one vertex and swaps two pairs, 3 cycles, \(3^3=27\) each, total 135. By Burnside's Lemma: \(\frac1{10}(243+12+135)=\frac{390}{10}=39\).</p></div></details></div>
+
+<div class="prob"><p class="q"><span class="tag">W5 (10 pts)</span> Let \(G\) be a group of order 45. (a) Find \(n_3\) and \(n_5\). (b) Prove \(G\) is not simple. (c) Prove \(G\) is abelian.</p>
+<details><summary>Solution</summary><div class="sol">
+<p>(a) \(45=3^2\cdot5\). \(n_3\) divides 5 and \(n_3\equiv1\pmod3\): of 1, 5 only 1. \(n_5\) divides 9 and \(n_5\equiv1\pmod5\): of 1, 3, 9 only 1. So \(n_3=n_5=1\).</p>
+<p>(b) The unique Sylow 5-subgroup \(Q\) is normal (every conjugate of it is a Sylow 5-subgroup, hence equal to it), and \(1\lt|Q|=5\lt45\). So \(G\) is not simple.</p>
+<p>(c) Likewise the Sylow 3-subgroup \(P\) (order 9) is normal. \(P\cap Q\) is a subgroup of both, so its order divides \(\gcd(9,5)=1\): \(P\cap Q=\{e\}\). Then \(|PQ|=|P||Q|=45\), so \(PQ=G\). By the product theorem (\(P,Q\nsg G\), \(P\cap Q=\{e\}\), \(PQ=G\)), \(G\cong P\times Q\). \(P\) has order \(3^2\), so it is abelian; \(Q\) has prime order, so it is cyclic. A product of abelian groups is abelian.</p></div></details></div>
+
+<div class="prob"><p class="q"><span class="tag">W6 (10 pts)</span> For \(g\in G\) let \(\tau_g(x)=gxg^{-1}\). (a) Prove that \(g\mapsto\tau_g\) is a homomorphism \(G\to\Aut(G)\) and find its kernel. (b) Deduce that \(\Inn(G)\cong G/Z(G)\). (c) Prove that if \(\Inn(G)\) is cyclic then \(\Inn(G)\) is trivial.</p>
+<details><summary>Solution</summary><div class="sol">
+<p>(a) \(\tau_g\) is an automorphism (homomorphism: \(g xy g^{-1}=gxg^{-1}\,gyg^{-1}\); inverse \(\tau_{g^{-1}}\)). \(\tau_{gh}(x)=ghxh^{-1}g^{-1}=\tau_g(\tau_h(x))\), so \(g\mapsto\tau_g\) is a homomorphism. Kernel: \(\tau_g=\mathrm{id}\iff gxg^{-1}=x\) for all \(x\iff g\in Z(G)\).</p>
+<p>(b) The image is \(\Inn(G)\) by definition. First Isomorphism Theorem: \(G/Z(G)\cong\Inn(G)\).</p>
+<p>(c) If \(\Inn(G)\) is cyclic then \(G/Z(G)\) is cyclic, so \(G\) is abelian. Then \(Z(G)=G\) and \(\Inn(G)\cong G/G\) is trivial.</p></div></details></div>
+
+<div class="prob"><p class="q"><span class="tag">TF (20 pts)</span> True or false; justify each false. (a) Every group of order 49 is abelian. (b) If \(s\) and \(t\) lie in the same orbit, then \(\Stab(s)=\Stab(t)\). (c) A group of order 30 can have exactly 4 Sylow 5-subgroups. (d) \((1\,2\,3)(4\,5)\) and \((1\,2\,4)(3\,5)\) are conjugate in \(S_5\). (e) The composition of two reflections of the plane is a reflection. (f) If \(N\nsg G\) and \(x\in N\), then the conjugacy class of \(x\) is contained in \(N\). (g) Every \(p\)-group has trivial center. (h) Every group of order 15 is cyclic.</p>
+<details><summary>Solutions</summary><div class="sol"><p>(a) T (\(49=7^2\)). (b) F: they are conjugate, \(\Stab(g\cdot s)=g\Stab(s)g^{-1}\), not equal; in \(S_3\) on \(\{1,2,3\}\), \(\Stab(1)=\{e,(2\,3)\}\ne\Stab(2)=\{e,(1\,3)\}\). (c) F: \(n_5\equiv1\pmod5\) and \(4\not\equiv1\); the options are 1 or 6. (d) T: same cycle type \(3+2\). (e) F: it preserves orientation, so it is a rotation or a translation. (f) T. (g) F: the center of a nontrivial \(p\)-group is never trivial. (h) T: \(n_3=n_5=1\), so \(G\cong C_3\times C_5\cong C_{15}\).</p></div></details></div>
+
+<div class="prob"><p class="q"><span class="tag">MC (20 pts)</span> 1. The number of conjugacy classes of \(S_4\): (a) 4 (b) 5 (c) 6 (d) 24. 2. \(|G|=28\), \(|C_x|=4\); the order of \(x\): (a) 2 (b) 4 (c) 7 (d) 14. 3. The size of the conjugacy class of \((1\,2)(3\,4)\) in \(S_5\): (a) 10 (b) 15 (c) 20 (d) 30. 4. The order of the group of rotations of a regular tetrahedron: (a) 4 (b) 6 (c) 12 (d) 24. 5. \(r\,t_{(1,2)}=\): (a) \(t_{(1,2)}r\) (b) \(t_{(-1,2)}r\) (c) \(t_{(1,-2)}r\) (d) \(t_{(-1,-2)}r\).</p>
+<details><summary>Solutions</summary><div class="sol"><p>1. (b): partitions of 4. 2. (c): \(|C(x)|=7\), \(x\in C(x)\), \(x\ne e\). 3. (b): \(120/(2^2\cdot2!\cdot1)=15\). 4. (c): \(4\cdot3\). 5. (c): \(rt_a=t_{r(a)}r\) and \(r(1,2)=(1,-2)\).</p></div></details></div>
+
+<div class="prob"><p class="q"><span class="tag">Extra credit (5 pts)</span> Let \(p\lt q\) be primes with \(p\nmid q-1\). Prove that every group of order \(pq\) is cyclic.</p>
+<details><summary>Solution</summary><div class="sol">
+<p>\(n_q\) divides \(p\) and \(n_q\equiv1\pmod q\). The divisors of \(p\) are 1 and \(p\), and \(1\lt p\lt q\) means \(p\not\equiv1\pmod q\). So \(n_q=1\). \(n_p\) divides \(q\) and \(n_p\equiv1\pmod p\): it is 1 or \(q\), and \(q\equiv1\pmod p\) would mean \(p\mid q-1\), which is excluded. So \(n_p=1\).</p>
+<p>Both Sylow subgroups \(P\cong C_p\), \(Q\cong C_q\) are normal, \(P\cap Q=\{e\}\) by Lagrange, and \(|PQ|=pq\). So \(G\cong C_p\times C_q\cong C_{pq}\), since \(\gcd(p,q)=1\).</p></div></details></div>
+
+<!-- ================= CHECK ================= -->
+<h2 id="check">Last checklist</h2>
+<p>Tick what you can do from memory, on blank paper. <span class="score">Ticked: <span data-tally="ck"></span></span></p>
+<div class="tablebox"><table class="plan">
+<thead><tr><th>✓</th><th>I can…</th><th>Where</th></tr></thead>
+<tbody>
+<tr><td><input type="checkbox" data-keep="ck01" aria-label="check 1"></td><td>write the six relations among \(t_a,\rho_\theta,r\) and turn a rotation about a point or a reflection in a line into \(t_a\rho_\theta(r)\)</td><td><a href="essentials.html#I1">I1</a></td></tr>
+<tr><td><input type="checkbox" data-keep="ck02" aria-label="check 2"></td><td>find the fixed points of \(t_a\rho_\theta(r)\) and name the isometry</td><td><a href="essentials.html#I2">I2</a></td></tr>
+<tr><td><input type="checkbox" data-keep="ck03" aria-label="check 3"></td><td>state and prove the Orbit–Stabilizer Theorem</td><td><a href="lastweeks.html#L12a">lesson</a></td></tr>
+<tr><td><input type="checkbox" data-keep="ck04" aria-label="check 4"></td><td>find orbits, stabilizers and the kernel for \(D_4\) on vertices, edges, diagonals</td><td><a href="essentials.html#A1">A1</a></td></tr>
+<tr><td><input type="checkbox" data-keep="ck05" aria-label="check 5"></td><td>state Burnside's Lemma and build the table for a square, hexagon and cube</td><td><a href="essentials.html#B1">B1</a></td></tr>
+<tr><td><input type="checkbox" data-keep="ck06" aria-label="check 6"></td><td>state the class equation and say what each term is</td><td><a href="lastweeks.html#L12c">lesson</a></td></tr>
+<tr><td><input type="checkbox" data-keep="ck07" aria-label="check 7"></td><td>go from a class size to the centralizer to the order of the element, with the "\(x\ne e\)" line</td><td><a href="essentials.html#C2">C2</a></td></tr>
+<tr><td><input type="checkbox" data-keep="ck08" aria-label="check 8"></td><td>compute class and centralizer sizes in \(S_n\) and conjugate by relabeling</td><td><a href="essentials.html#C3">C3</a></td></tr>
+<tr><td><input type="checkbox" data-keep="ck09" aria-label="check 9"></td><td>prove: center of a \(p\)-group is nontrivial; groups of order \(p^2\) are abelian; \(G/Z\) cyclic implies abelian</td><td><a href="lastweeks.html#L13c">lesson</a></td></tr>
+<tr><td><input type="checkbox" data-keep="ck10" aria-label="check 10"></td><td>state the three Sylow theorems and list the possible \(n_p\) for any order under 100</td><td><a href="essentials.html#S1">S1</a></td></tr>
+<tr><td><input type="checkbox" data-keep="ck11" aria-label="check 11"></td><td>prove a group of a given order is not simple, including the "unique implies normal" sentence</td><td><a href="essentials.html#S2">S2</a></td></tr>
+<tr><td><input type="checkbox" data-keep="ck12" aria-label="check 12"></td><td>reproduce the classification of groups of order 6</td><td><a href="lastweeks.html#L14c">lesson</a></td></tr>
+<tr><td><input type="checkbox" data-keep="ck13" aria-label="check 13"></td><td>prove \(N\nsg G\) and identify \(G/N\) with the First Isomorphism Theorem</td><td><a href="essentials.html#P1">P1</a></td></tr>
+<tr><td><input type="checkbox" data-keep="ck14" aria-label="check 14"></td><td>write midterm W3 and W4 for full credit</td><td><a href="index.html#repair">repairs</a></td></tr>
+<tr><td><input type="checkbox" data-keep="ck15" aria-label="check 15"></td><td>describe a quotient group geometrically (elements, equality, operation, name)</td><td><a href="index.html#repair">repairs</a></td></tr>
+<tr><td><input type="checkbox" data-keep="ck16" aria-label="check 16"></td><td>find \(\Aut(\Z)\), \(\Aut(\Z_n)\) and prove \(\Inn(G)\cong G/Z(G)\)</td><td><a href="essentials.html#P3">P3</a></td></tr>
+</tbody></table></div>
+<footer><p>Problem statements: Final Practice Problems, Homework 5–7 and the Midterm, MATH 111A Fall 2026 (Canvas and Gradescope). Solutions are mine except HW5 #1–2, which follow the posted solutions. The counts 14 and 10 in problem 25 are the standard values for the number of groups of orders 40 and 90.</p></footer>
+
+</div>
+
+<script src="site.js?v=8ee6e4f7"></script>
+<script>
+/* after the math is typeset the page is taller: go to the #anchor again */
+(function () {
+  function go() { if (location.hash.length > 1) { var t = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t) t.scrollIntoView({ behavior: 'instant', block: 'start' }); } }
+  if (window.MathJax && MathJax.startup && MathJax.startup.promise) MathJax.startup.promise.then(function () { setTimeout(go, 60); setTimeout(go, 700); });
+  else window.addEventListener('load', go);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<header class="top">
+  <div class="rule" aria-hidden="true"></div>
+  <div class="titleline"><h1>MATH 111A<span class="sp"></span>Final Review</h1><span class="term">Abstract Algebra · Scroggin · Fall 2026</span></div>
+  <p class="sub">The whole course, weighted toward the last three lectures and built around the posted Final Practice Problems.</p>
+  <div class="facts">
+    <span class="fact"><b>Final</b><span>Thu 12/10, 12:00–2:00 PM (2 hours)</span></span>
+    <span class="fact"><b>Review session</b><span>Sat 12/5, 10:00 AM–12:00 PM, South Hall 1607</span></span>
+    <span class="fact"><b>Counts</b><span>35% of the course grade</span></span>
+    <span class="fact"><b>Not allowed</b><span>calculators, phones, any electronics</span></span>
+    <span class="fact"><b>Bring</b><span>pencils, eraser, student ID (midterm rules)</span></span>
+  </div>
+  <p class="src">Built from Canvas (Lectures 1–14, Homework 1–7 and the posted solutions to 1–5, the Midterm Formula Sheet, Midterm Practice Problems with solutions, and the <b>Final Practice Problems</b> posted 12/2), every announcement, your graded midterm and the grader comments on Gradescope, and Artin's <i>Algebra</i>. Six tabs: this <b>Review guide</b> (what to expect, plan, tools, formulas); <a href="lastweeks.html">Last lectures</a> (Lectures 11–14 taught again from the start); <a href="essentials.html">Question types</a> (the 17 kinds of question the final can ask, each with a method); <a href="practice.html">Practice &amp; solutions</a> (all 25 Final Practice Problems solved, HW 5–7, the midterm, click-to-check true/false and multiple choice, a 2-hour mock final); <a href="notes.html">Course notes</a> (every definition and theorem, organized); <a href="viz.html">Visualizations</a> (calculators and pictures to check your work). Answers stay hidden until you open them.</p>
+</header>
+<div class="tools"><button type="button" id="openAll">Show all answers</button><button type="button" id="closeAll">Hide all answers</button></div>
+
+<!-- ================= WHAT ================= -->
+<h2 id="what">What the final will look like</h2>
+<p>Nothing official has been posted about the final's format beyond the date and the practice sheet, so this section reasons from the midterm. The midterm announcement listed <b>4 written problems, 5 true/false, 3 multiple choice and 1 extra credit</b> for 75 minutes, with the formula sheet included with the exam. Expect the same four kinds of item, scaled to two hours.</p>
+<div class="tablebox"><table>
+<thead><tr><th>Midterm item</th><th>What it asked</th><th>Where it came from</th></tr></thead>
+<tbody>
+<tr><td>Written 1</td><td>\(\sigma_g(x)=gxg^{-1}\) is a homomorphism, and injective</td><td>HW3 #4–5 (conjugation), HW4 #8 (automorphisms)</td></tr>
+<tr><td>Written 2</td><td>\(H=\{y=-x/2\}\) is a normal subgroup of \(\R\times\R\); describe \(G/H\) geometrically</td><td>Midterm Practice #20, with \(y=-x\) changed to \(y=-x/2\)</td></tr>
+<tr><td>Written 3</td><td>\(|G|=21\), \(|H|=15\), \(\varphi\) nontrivial: find \(|\ker\varphi|\)</td><td>HW3 #6, with 18 changed to 21</td></tr>
+<tr><td>Written 4</td><td>\(x\mapsto x^2\) is a homomorphism iff \(G\) is abelian</td><td>HW2 #3 and HW3 #9</td></tr>
+<tr><td>Multiple choice</td><td>subgroup orders when \(|G|=35\); \(8\Z\cap6\Z\); order of an element of \(\Z_6\times S_5\)</td><td>HW3 #7, Midterm Practice #10, formula sheet</td></tr>
+<tr><td>True/false</td><td>\(6\Z\subseteq4\Z\); order of \(\varphi(a)\); \(\sigma\tau\sigma^{-1}\); cosets overlap; \(A\mapsto A^{-1}\)</td><td>one-line facts; "false" needs a written reason</td></tr>
+<tr><td>Extra credit</td><td>order 55: a subgroup containing elements of two different orders is \(G\)</td><td>new, but Lagrange only</td></tr>
+</tbody></table></div>
+<div class="callout"><p><b>What this tells you.</b> All four written midterm problems were homework or practice problems with the numbers changed. The Final Practice Problems sheet is therefore the best guide you have: 16 of its 25 problems are post-midterm material and 9 are pre-midterm, so the final is cumulative. Every one of the 25 is solved on the <a href="practice.html#fp">Practice tab</a>, because no official solutions are posted yet.</p></div>
+<div class="callout"><p><b>Three things to ask at the Saturday review session.</b> (1) Will a formula sheet be attached again, and does it cover the post-midterm material? (2) Practice problem 13 is false as printed (see <a href="practice.html#fp13">the solution</a>); is the group meant to have order 25? (3) For problem 25, does "how many possible isomorphism classes" mean the Sylow case count or the true number of groups?</p></div>
+
+<!-- ================= WEIGHTS ================= -->
+<h2 id="weights">The six blocks, and where your time should go</h2>
+<p>The first number is a fact (the share of the practice sheet). The time share is my suggestion: it moves time toward Sylow theory, which was never on a homework, and toward the last lectures you said you are least sure of.</p>
+<div class="tablebox"><table>
+<thead><tr><th>Block</th><th>Topics</th><th>Lectures</th><th>Practice sheet</th><th>Your record</th><th>Time share</th><th>Go to</th></tr></thead>
+<tbody>
+<tr><td><b>S</b></td><td>\(p\)-groups, normalizers, Sylow theorems, "not simple", classifying small orders</td><td>13–14</td><td class="num"><span class="wbar" style="width:32px"></span>4 of 25 (#22–25)</td><td>No homework ever covered it; Sylow II and III were "not stated in class but valid on final"</td><td class="num">25%</td><td><a href="lastweeks.html#L13c">lessons</a> · <a href="essentials.html#S">types S1–S3</a></td></tr>
+<tr><td><b>C</b></td><td>Class equation, centralizers, center, conjugacy classes of \(S_n\)</td><td>12–13</td><td class="num"><span class="wbar" style="width:40px"></span>5 of 25 (#14–17, 21)</td><td>HW6 12/12; HW7 not graded yet</td><td class="num">20%</td><td><a href="lastweeks.html#L12c">lessons</a> · <a href="essentials.html#C">types C1–C3</a></td></tr>
+<tr><td><b>A</b></td><td>Group actions, orbits, stabilizers, counting formula, kernels, transitivity</td><td>11–12</td><td class="num"><span class="wbar" style="width:32px"></span>4 of 25 (#10–13)</td><td>HW6 12/12</td><td class="num">15%</td><td><a href="lastweeks.html#L11">lessons</a> · <a href="essentials.html#A">types A1–A3</a></td></tr>
+<tr><td><b>B</b></td><td>Burnside's Lemma: counting colorings up to symmetry</td><td>12</td><td class="num"><span class="wbar" style="width:8px"></span>1 of 25 (#18)</td><td>HW7 #3, not graded yet</td><td class="num">8%</td><td><a href="lastweeks.html#L12b">lesson</a> · <a href="essentials.html#B">type B1</a></td></tr>
+<tr><td><b>I</b></td><td>Orthogonal matrices, isometries of the plane, \(t_a\rho_\theta r\)</td><td>9–11</td><td class="num"><span class="wbar" style="width:16px"></span>2 of 25 (#1–2, six parts)</td><td>HW5 7/8 (the lost point was on \(Z(\Or(n))\) and the product decomposition, not on isometries)</td><td class="num">10%</td><td><a href="essentials.html#I">types I1–I2</a> · <a href="notes.html#n6">notes</a></td></tr>
+<tr><td><b>P</b></td><td>Pre-midterm: subgroups, homomorphisms, Lagrange, normal subgroups, quotients, First Isomorphism Theorem, automorphisms</td><td>1–8</td><td class="num"><span class="wbar" style="width:72px"></span>9 of 25 (#3–9, 19, 20)</td><td>Midterm 37/56: lost points on written 2(c), 3 and 4</td><td class="num">22%</td><td><a href="#repair">repairs</a> · <a href="essentials.html#P">types P1–P4</a></td></tr>
+</tbody></table></div>
+
+<!-- ================= PLAN ================= -->
+<h2 id="plan">A plan from now to Thursday</h2>
+<p>Six sittings of about two hours. The dates are suggestions that leave Sunday and Monday morning for the 6B final; move them around your other exams. Tick each one off (the page remembers).</p>
+<div class="tablebox"><table class="plan">
+<thead><tr><th>✓</th><th>When</th><th>Do</th><th>Done means</th></tr></thead>
+<tbody>
+<tr><td><input type="checkbox" data-keep="pl1" aria-label="sitting 1"></td><td>Fri 12/4</td><td><a href="lastweeks.html#diag">Diagnostic</a>, then <a href="lastweeks.html#L11">Last lectures</a> lessons on actions, orbit–stabilizer, Burnside and the class equation.</td><td>You can state orbit–stabilizer, Burnside and the class equation from memory and redo the \(D_4\)-on-a-square examples.</td></tr>
+<tr><td><input type="checkbox" data-keep="pl2" aria-label="sitting 2"></td><td>Sat 12/5 AM</td><td>Review session, 10–12, South Hall 1607. Bring the three questions above. Before it: lessons on \(p\)-groups, normalizers and Sylow.</td><td>You have answers about the formula sheet and problems 13 and 25.</td></tr>
+<tr><td><input type="checkbox" data-keep="pl3" aria-label="sitting 3"></td><td>Sat 12/5 PM</td><td>Final Practice Problems 10–25 on paper, <i>then</i> open the <a href="practice.html#fp">solutions</a>. Mark each one right, shaky or wrong.</td><td>Every shaky or wrong one has been rewritten once with the solution closed.</td></tr>
+<tr><td><input type="checkbox" data-keep="pl4" aria-label="sitting 4"></td><td>Tue 12/8</td><td>Final Practice Problems 1–9, 19, 20, then the <a href="#repair">midterm repairs</a> and the midterm itself, cold.</td><td>You can write the midterm's written 2(c), 3 and 4 in full sentences in under 20 minutes.</td></tr>
+<tr><td><input type="checkbox" data-keep="pl5" aria-label="sitting 5"></td><td>Wed 12/9</td><td><a href="practice.html#mock">Mock final</a>, timed, on paper. Grade it with the solutions. Then the <a href="practice.html#tf">true/false</a> and <a href="practice.html#mc">multiple choice</a> sets.</td><td>Mock score in hand; the two weakest question types reread on the <a href="essentials.html">Question types</a> tab.</td></tr>
+<tr><td><input type="checkbox" data-keep="pl6" aria-label="sitting 6"></td><td>Thu 12/10 AM</td><td>Read the <a href="#sheet">formula sheet</a> and <a href="#write">proof phrases</a> once. Redo three problems you got wrong. Stop an hour before the exam.</td><td>Nothing new learned today.</td></tr>
+</tbody></table></div>
+
+<!-- ================= REPAIR ================= -->
+<h2 id="repair">What your graded work says to fix</h2>
+<p>From your midterm (37/56) and the grader's comments on HW3–5. The pattern is consistent: you know the definitions and you get the computations right; the points go missing where an argument has to be carried from the definition to the conclusion in sentences.</p>
+
+<div class="box hot"><h4>1. Writing definitions is not yet a proof (Written 3: 2/5)</h4>
+<p>You wrote the definitions of homomorphism, kernel, order and Lagrange's Theorem, then the number 6. The answer is 7, and the credit is in the chain between the definitions and the number.</p>
+<div class="model"><p><b>Model answer.</b> By the First Isomorphism Theorem, \(G/\ker\varphi\cong\im\varphi\), so \(|G|=|\ker\varphi|\cdot|\im\varphi|\) and \(|\im\varphi|\) divides \(|G|=21\). Also \(\im\varphi\le H\), so by Lagrange's Theorem \(|\im\varphi|\) divides \(|H|=15\). Hence \(|\im\varphi|\) divides \(\gcd(21,15)=3\), so it is 1 or 3. It is not 1 because \(\varphi\) is not trivial. Therefore \(|\im\varphi|=3\) and \(|\ker\varphi|=21/3=7\).</p></div></div>
+
+<div class="box hot"><h4>2. "If and only if" is two proofs, and each must use its hypothesis (Written 4: 2/5)</h4>
+<p>You wrote \(f(ab)=a^2b^2=f(a)f(b)\) without saying where abelian was used, and the other direction was missing.</p>
+<div class="model"><p><b>Model answer.</b> (\(\Leftarrow\)) Suppose \(G\) is abelian. Then \(f(ab)=(ab)^2=abab\) \(=a(ba)b=a(ab)b\) \(=a^2b^2=f(a)f(b)\), where \(ba=ab\) because \(G\) is abelian. (\(\Rightarrow\)) Suppose \(f\) is a homomorphism. Then for all \(a,b\): \(abab=(ab)^2=f(ab)=f(a)f(b)=aabb\). Multiply on the left by \(a^{-1}\) and on the right by \(b^{-1}\): \(ba=ab\). So \(G\) is abelian.</p></div></div>
+
+<div class="box hot"><h4>3. Describing a quotient group (Written 2(c): blank, 0/5)</h4>
+<p>This type has a fixed recipe. Use it for any "describe \(G/H\)" question.</p>
+<ol class="steps">
+<li><b>Elements:</b> the cosets \(g+H\) (or \(gH\)). Say what each one looks like. For \(H=\{y=-x/2\}\) in \(\R^2\): \((a,b)+H\) is the line of slope \(-\frac12\) through \((a,b)\). So \(G/H\) is the set of all lines parallel to \(H\).</li>
+<li><b>When are two equal?</b> \((a,b)+H=(a',b')+H\) iff \((a-a',b-b')\in H\). Each line is named by one number, for example its \(y\)-intercept \(b+\frac a2\).</li>
+<li><b>Operation:</b> \([(a,b)]+[(a',b')]=[(a+a',b+b')]\): add any point of one line to any point of the other and take the parallel line through the sum. In terms of intercepts, the intercepts add.</li>
+<li><b>Name it:</b> \((x,y)\mapsto y+\frac x2\) is a surjective homomorphism \(\R^2\to\R\) with kernel \(H\), so \(G/H\cong\R\) by the First Isomorphism Theorem.</li>
+</ol>
+<p><a class="see" href="viz.html#v-coset">cosets of a line</a></p></div>
+
+<div class="box"><h4>4. A "false" needs a reason (T/F (c): 1/2, and again on the rewrite's (b))</h4>
+<p>The exam says: if the answer is false, give a brief justification. One line is enough, but it has to be there: a counterexample, or the correct value. For (c): \(\sigma\tau\sigma^{-1}=(\sigma(1)\,\sigma(3)\,\sigma(6))=(6\,5\,1)=(1\,6\,5)\ne(1\,5\,6)\). For (b): the trivial homomorphism sends \(a\) to \(e\), which has order 1; in general \(\ord(\varphi(a))\) only <i>divides</i> 5.</p></div>
+
+<div class="box"><h4>5. Multiple choice 1 (0/2): read the adjectives</h4>
+<p>"Proper, non-trivial subgroups" of a group of order 35 excludes orders 1 and 35. By Lagrange the order divides 35, which leaves 5 and 7: answer (b).</p></div>
+
+<div class="box"><h4>6. Three comments from the homework grader</h4>
+<ul class="tight">
+<li><b>HW4 #1.</b> "\(h^p=e\) shows only that the order of \(h\) divides \(p\); \(h\) might be the identity." To get an element of order \(p\) in a \(p\)-group: take \(g\ne e\), write \(|g|=p^k\) with \(k\ge1\), and use \(h=g^{p^{k-1}}\). Then \(h\ne e\) and \(h^p=e\), so \(|h|=p\).</li>
+<li><b>HW3 #8 and HW5 #4(a).</b> To find a center you need both inclusions: the candidates are central, <i>and</i> nothing else is. And the center of a subgroup is not inherited from the bigger group: knowing \(Z(\GL_n)\) does not give \(Z(\Or(n))\), because commuting with every orthogonal matrix is a weaker condition than commuting with every invertible one.</li>
+<li><b>HW5 #4(c).</b> To show \(G\cong H\times K\) you must check all of: \(H,K\nsg G\), \(H\cap K=\{e\}\), \(HK=G\). To show two groups are <i>not</i> isomorphic, compare an invariant (centers, number of elements of order 2), not one particular map.</li>
+</ul></div>
+
+<!-- ================= CHOOSE ================= -->
+<h2 id="choose">Which tool? Keywords to methods</h2>
+<p>Most problems on the practice sheet announce their method in a few words. Read the left column as "if the problem says…".</p>
+<div class="tablebox"><table>
+<thead><tr><th>The problem says…</th><th>Reach for</th><th>First line to write</th><th>Type</th></tr></thead>
+<tbody>
+<tr><td>"write \(s\) as \(t_a\rho_\theta\) or \(t_a\rho_\theta r\)"</td><td>conjugate by a translation; the relations \(\rho_\theta t_a=t_{\rho_\theta(a)}\rho_\theta\), \(rt_a=t_{r(a)}r\)</td><td>\(s=t_p\,(\text{linear part})\,t_{-p}\) for a point \(p\) on the center or mirror</td><td><a href="essentials.html#I1">I1</a></td></tr>
+<tr><td>"fixed points of \(t_a\rho_\theta r\)", "what is this isometry"</td><td>write \(s(x,y)\) in coordinates and solve \(s(v)=v\)</td><td>"\(s(x,y)=\dots\); a fixed point satisfies…"</td><td><a href="essentials.html#I2">I2</a></td></tr>
+<tr><td>"orbit", "stabilizer", "acts on", "how many symmetries"</td><td>orbit–stabilizer: \(|G|=|\Orb(s)|\cdot|\Stab(s)|\)</td><td>"By the Orbit–Stabilizer Theorem…"</td><td><a href="essentials.html#A1">A1</a></td></tr>
+<tr><td>"kernel of the action", "faithful"</td><td>kernel = intersection of all stabilizers</td><td>"\(g\) is in the kernel iff \(g\cdot s=s\) for every \(s\)"</td><td><a href="essentials.html#A1">A1</a></td></tr>
+<tr><td>"must have a fixed point", "at least … fixed points"</td><td>orbit sizes divide \(|G|\) and add up to \(|S|\)</td><td>"\(|S|=\#\text{fixed}+\sum(\text{sizes of the other orbits})\)"</td><td><a href="essentials.html#A2">A2</a></td></tr>
+<tr><td>"up to rotation", "considered the same", "how many colorings"</td><td>Burnside's Lemma</td><td>table: each type of symmetry, how many, cycles, \(k^{\text{cycles}}\)</td><td><a href="essentials.html#B1">B1</a></td></tr>
+<tr><td>"conjugacy class of order/size \(k\)", "order of \(x\)"</td><td>\(|G|=|C_x|\cdot|C(x)|\) and \(\langle x\rangle\le C(x)\)</td><td>"\(|C(x)|=|G|/|C_x|\)"</td><td><a href="essentials.html#C2">C2</a></td></tr>
+<tr><td>"class equation", "center is trivial"</td><td>\(|G|=|Z(G)|+\sum|C_g|\); class sizes divide \(|G|\); \(G/Z\) cyclic \(\Rightarrow\) abelian</td><td>"First find \(|Z(G)|\)."</td><td><a href="essentials.html#C1">C1</a></td></tr>
+<tr><td>"in \(S_n\)": centralizer, class size, conjugate?</td><td>cycle type; \(|C(\sigma)|=\prod k^{m_k}m_k!\)</td><td>"\(\sigma\) has cycle type…"</td><td><a href="essentials.html#C3">C3</a></td></tr>
+<tr><td>"Sylow", "group of order \(n\)", "simple"</td><td>factor \(n=p^km\); \(n_p\mid m\), \(n_p\equiv1\pmod p\); \(n_p=1\Leftrightarrow\) normal</td><td>"\(n=p^k m\) with \(p\nmid m\). By the Third Sylow Theorem…"</td><td><a href="essentials.html#S1">S1</a>, <a href="essentials.html#S2">S2</a></td></tr>
+<tr><td>"\(G/N\cong\) (something)", "prove \(N\nsg G\) and find the index"</td><td>build a surjective homomorphism with kernel \(N\)</td><td>"Define \(\varphi:G\to\dots\). It is a homomorphism because…"</td><td><a href="essentials.html#P1">P1</a></td></tr>
+<tr><td>"prove \(hk=kh\)", "prove \(G\) is abelian", "\(G'\)"</td><td>the commutator \(hkh^{-1}k^{-1}\); write elements as \(g^az\)</td><td>"Consider \(hkh^{-1}k^{-1}\)."</td><td><a href="essentials.html#P2">P2</a></td></tr>
+<tr><td>"find \(\Aut(\dots)\)", "\(\Inn(G)\)"</td><td>a homomorphism from a cyclic group is determined by the image of a generator</td><td>"Let \(\varphi\in\Aut(G)\) and put \(a=\varphi(1)\)."</td><td><a href="essentials.html#P3">P3</a></td></tr>
+<tr><td>"homomorphism", with orders given</td><td>\(|\im\varphi|\) divides both \(|G|\) and \(|H|\)</td><td>"By the First Isomorphism Theorem, \(|G|=|\ker\varphi|\,|\im\varphi|\)."</td><td><a href="essentials.html#P4">P4</a></td></tr>
+</tbody></table></div>
+
+<!-- ================= SHEET ================= -->
+<h2 id="sheet">Formula sheet for the second half</h2>
+<p>The midterm's formula sheet covered Lectures 1–8 (it is reproduced in the <a href="notes.html">Course notes</a>). This is the same kind of sheet for Lectures 9–14. Learn it as if none will be handed out.</p>
+
+<h3>Isometries of the plane</h3>
+<div class="thm"><div class="n">I.1</div><div class="b">\(t_a(x)=x+a\), \(\;\rho_\theta=\begin{pmatrix}\cos\theta&amp;-\sin\theta\\\sin\theta&amp;\cos\theta\end{pmatrix}\), \(\;r=\begin{pmatrix}1&amp;0\\0&amp;-1\end{pmatrix}\). Every isometry of \(\R^2\) is \(t_a\rho_\theta\) (orientation-preserving) or \(t_a\rho_\theta r\) (orientation-reversing), in exactly one way.</div></div>
+<div class="thm"><div class="n">I.2</div><div class="b"><b>Relations.</b> \(t_at_b=t_{a+b}\), \(\;\rho_\theta\rho_\phi=\rho_{\theta+\phi}\), \(\;r^2=1\), \(\;\rho_\theta t_a=t_{\rho_\theta(a)}\rho_\theta\), \(\;rt_a=t_{r(a)}r\), \(\;r\rho_\theta=\rho_{-\theta}r\).</div></div>
+<div class="thm"><div class="n">I.3</div><div class="b">\(\rho_\theta r=\begin{pmatrix}\cos\theta&amp;\sin\theta\\\sin\theta&amp;-\cos\theta\end{pmatrix}\) is the reflection about the line through the origin at angle \(\theta/2\). So a mirror at angle \(\alpha\) has linear part \(\rho_{2\alpha}r\).</div></div>
+<div class="thm"><div class="n">I.4</div><div class="b"><b>Rotation by \(\theta\) about \(p\):</b> \(t_p\rho_\theta t_{-p}=t_{\,p-\rho_\theta(p)}\,\rho_\theta\). <b>Reflection about the line through \(p\) at angle \(\alpha\):</b> \(t_{\,p-\rho_{2\alpha}r(p)}\,\rho_{2\alpha}r\).</div></div>
+<div class="thm"><div class="n">I.5</div><div class="b"><b>Reading \(t_a\rho_\theta\):</b> a translation if \(\theta=0\); otherwise a rotation by \(\theta\) about the one point \(c\) with \(c-\rho_\theta(c)=a\). <b>Reading \(t_a\rho_\theta r\):</b> let \(u=(\cos\frac\theta2,\sin\frac\theta2)\) and split \(a=a_\parallel+a_\perp\) along and across \(u\). It is the reflection about the line through \(\frac12a_\perp\) with direction \(u\), followed by the translation \(a_\parallel\). Fixed points: that whole line if \(a_\parallel=0\); none if \(a_\parallel\ne0\) (a glide reflection).</div></div>
+<div class="thm"><div class="n">I.6</div><div class="b">\(A\) orthogonal \(\iff A^TA=I\iff\) columns orthonormal \(\iff\) \(A\) preserves dot products. \(\det A=\pm1\). \(\Or_2=\{\rho_\theta\}\cup\{\rho_\theta r\}\), \(\SO_2=\{\rho_\theta\}=\ker(\det)\nsg\Or_2\). \(\Isom(\R^n)/T\cong\Or_n\) where \(T\) = translations (kernel of \(t_a\varphi\mapsto\varphi\)).</div></div>
+
+<h3>Group actions</h3>
+<div class="thm"><div class="n">A.1</div><div class="b">Action: \(e\cdot s=s\) and \(g_1\cdot(g_2\cdot s)=(g_1g_2)\cdot s\). \(\Orb(s)=\{g\cdot s\}\subseteq S\). \(\Stab(s)=\{g:g\cdot s=s\}\le G\). Orbits partition \(S\).</div></div>
+<div class="thm"><div class="n">A.2</div><div class="b"><b>Orbit–Stabilizer.</b> \(|G|=|\Orb(s)|\cdot|\Stab(s)|\), so every orbit size divides \(|G|\). \(\;\Stab(g\cdot s)=g\Stab(s)g^{-1}\).</div></div>
+<div class="thm"><div class="n">A.3</div><div class="b"><b>Burnside.</b> \(\#\text{orbits}=\dfrac1{|G|}\displaystyle\sum_{g\in G}|S^g|\), where \(S^g=\{s:g\cdot s=s\}\). For colorings with \(k\) colors, \(|S^g|=k^{\#\text{cycles of }g}\).</div></div>
+<div class="thm"><div class="n">A.4</div><div class="b"><b>Fixed points.</b> \(|S|=|S^G|+\sum(\text{sizes of orbits bigger than 1})\). If \(G\) is a \(p\)-group, \(|S|\equiv|S^G|\pmod p\); so \(p\nmid|S|\) forces a fixed point.</div></div>
+<div class="thm"><div class="n">A.5</div><div class="b"><b>Cycle counts for Burnside.</b> \(n\)-gon, rotation by \(j\) steps: \(\gcd(n,j)\) cycles of vertices. Reflections of an \(n\)-gon: \(n\) odd, all \(n\) have \(\frac{n+1}2\) cycles; \(n\) even, \(\frac n2\) through two vertices with \(\frac n2+1\) cycles and \(\frac n2\) through edge midpoints with \(\frac n2\) cycles. <b>Cube, 24 rotations, on the 6 faces:</b> identity (6 cycles); 6 quarter turns about face axes (3); 3 half turns about face axes (4); 8 rotations about vertex axes (2); 6 half turns about edge axes (3).</div></div>
+
+<h3>Conjugation, classes, the center</h3>
+<div class="thm"><div class="n">C.1</div><div class="b">\(G\) acts on itself by \(g\cdot x=gxg^{-1}\). Orbit of \(x\) = conjugacy class \(C_x\). Stabilizer = centralizer \(C(x)=\{g:gx=xg\}\). So \(|G|=|C_x|\cdot|C(x)|\). Always \(\langle x\rangle\le C(x)\) and \(Z(G)\le C(x)\).</div></div>
+<div class="thm"><div class="n">C.2</div><div class="b"><b>Class equation.</b> \(|G|=|Z(G)|+\sum|C_g|\), the sum over the classes of size \(\gt1\); every term divides \(|G|\). \(\;x\in Z(G)\iff|C_x|=1\iff C(x)=G\).</div></div>
+<div class="thm"><div class="n">C.3</div><div class="b"><b>In \(S_n\).</b> \(\sigma(i_1\,i_2\cdots i_k)\sigma^{-1}=(\sigma(i_1)\,\sigma(i_2)\cdots\sigma(i_k))\). Conjugate \(\iff\) same cycle type. Classes \(\leftrightarrow\) partitions of \(n\). If \(\sigma\) has \(m_k\) cycles of length \(k\) (count the 1-cycles): \(|C(\sigma)|=\prod_kk^{m_k}m_k!\) and \(|C_\sigma|=n!/|C(\sigma)|\).</div></div>
+<div class="thm"><div class="n">C.4</div><div class="b">\(G/Z(G)\) cyclic \(\Rightarrow\) \(G\) abelian. \(N\nsg G\iff N\) is a union of conjugacy classes. \(\Inn(G)\cong G/Z(G)\).</div></div>
+
+<h3>\(p\)-groups and Sylow</h3>
+<div class="thm"><div class="n">S.1</div><div class="b">\(|G|=p^k\), \(k\ge1\) \(\Rightarrow\) \(Z(G)\ne\{e\}\). \(|G|=p^2\Rightarrow\) abelian, and \(G\cong C_{p^2}\) or \(C_p\times C_p\). \(|G|=p\Rightarrow\) cyclic.</div></div>
+<div class="thm"><div class="n">S.2</div><div class="b"><b>Normalizer.</b> \(N_G(H)=\{g:gHg^{-1}=H\}\). \(H\nsg N_G(H)\); \(H\nsg G\iff N_G(H)=G\); number of conjugates of \(H\) is \([G:N_G(H)]\); \(C_G(H)\le N_G(H)\).</div></div>
+<div class="thm"><div class="n">S.3</div><div class="b"><b>Sylow.</b> Write \(|G|=p^km\), \(p\nmid m\). A Sylow \(p\)-subgroup is a subgroup of order \(p^k\). <b>I:</b> one exists. <b>II:</b> any two are conjugate, and every \(p\)-subgroup lies inside one. <b>III:</b> \(n_p\mid m\) and \(n_p\equiv1\pmod p\).</div></div>
+<div class="thm"><div class="n">S.4</div><div class="b">\(n_p=1\iff\) the Sylow \(p\)-subgroup is normal. \(\;p\mid|G|\Rightarrow\) \(G\) has an element of order \(p\). \(\;n_p=[G:N_G(P)]\). If \(H,K\nsg G\), \(H\cap K=\{e\}\), \(HK=G\), then \(G\cong H\times K\).</div></div>
+<div class="thm"><div class="n">S.5</div><div class="b"><b>Simple</b> = no normal subgroups other than \(\{e\}\) and \(G\) (and \(G\ne\{e\}\)). \(C_p\) is simple; \(A_n\) is simple for \(n\ge5\); \(A_5\cong\) the icosahedral group.</div></div>
+
+<!-- ================= WRITE ================= -->
+<h2 id="write">Sentences that earn the "Logical Soundness &amp; Communication" points</h2>
+<p>The midterm rubric's top line was "Correct: Logical Soundness &amp; Communication", and the announcement afterwards said points were lost for not citing which theorem was used. These are the citations, ready to copy.</p>
+<ul class="tight">
+<li>"<b>By Lagrange's Theorem</b>, the order of a subgroup (or of an element) divides \(|G|\)."</li>
+<li>"<b>By the First Isomorphism Theorem</b>, \(G/\ker\varphi\cong\im\varphi\); in particular \(|G|=|\ker\varphi|\cdot|\im\varphi|\)."</li>
+<li>"<b>Since \(\ker\varphi\) is a normal subgroup</b>, …" (the fast way to prove a subgroup is normal: exhibit it as a kernel).</li>
+<li>"<b>By the Orbit–Stabilizer Theorem</b>, \(|G|=|\Orb(s)|\,|\Stab(s)|\)."</li>
+<li>"<b>Applying Orbit–Stabilizer to the conjugation action</b>, \(|G|=|C_x|\,|C(x)|\)."</li>
+<li>"<b>By the class equation</b>, \(|G|=|Z(G)|+\sum|C_g|\), where each \(|C_g|\gt1\) divides \(|G|\)."</li>
+<li>"<b>By Burnside's Lemma</b>, the number of orbits is the average number of fixed points."</li>
+<li>"<b>By the Third Sylow Theorem</b>, \(n_p\) divides \(m\) and \(n_p\equiv1\pmod p\). The divisors of \(m\) are …; the only one congruent to 1 mod \(p\) is …"</li>
+<li>"<b>Since \(n_p=1\), the Sylow \(p\)-subgroup is normal</b> (all Sylow \(p\)-subgroups are conjugate by the Second Sylow Theorem, and there is only one)."</li>
+<li>"<b>Let \(x\in\dots\) be arbitrary.</b>" before a set inclusion, and "<b>Conversely,</b>" before the other inclusion or direction.</li>
+</ul>
+<div class="callout"><p><b>Shape of a full-credit written answer.</b> (1) One line saying what you will show. (2) The setup: "Let … be arbitrary." (3) Each step with its reason: a definition, a hypothesis, or a named theorem. (4) A last line that restates the conclusion. A correct computation with no words was marked down on the midterm.</p></div>
+
+<!-- ================= DAY ================= -->
+<h2 id="day">Exam day</h2>
+<ul class="tight">
+<li><b>Arrive ten minutes early.</b> The midterm announcement asked for this so that you get the whole period, and all belongings went to the front or back of the room.</li>
+<li><b>First pass (about 25 minutes):</b> multiple choice and true/false. Write the one-line reason next to every "false" as you go.</li>
+<li><b>Second pass:</b> the written problems you recognise from the practice sheet, in the order you find easiest. Roughly ten minutes each.</li>
+<li><b>Third pass:</b> whatever is left, then the extra credit. On the midterm the extra credit needed only Lagrange.</li>
+<li><b>If you are stuck on a proof:</b> write the definitions of the objects in the statement, then the one theorem that connects them. On the midterm that alone earned "Reasonable attempt" (2/5); one more correct sentence usually moves it up.</li>
+<li><b>Never leave a part blank.</b> Written 2(c) was the only zero on your midterm, and it was a blank page.</li>
+<li><b>Check each number:</b> a subgroup order must divide \(|G|\); a class size must divide \(|G|\); \(n_p\) must divide \(m\) and be \(1\) mod \(p\); a Burnside answer must be a whole number.</li>
+</ul>
+<footer><p>Sources: Canvas course files and announcements for MATH 111A (section 200), Fall 2026; your Gradescope submissions; M. Artin, <i>Algebra</i>, chapters 2, 6 and 7. The section "What the final will look like" is inference from the midterm, not an announcement.</p></footer>

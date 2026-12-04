@@ -1,0 +1,62 @@
+/* Visualizations page. Series hues validated (light + dark) for color-vision deficiency: blue / orange / purple. */
+:root{--va:#1d4ed8;--vb:#c2410c;--vc:#7e22ce}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--va:#5b8def;--vb:#e0703a;--vc:#a970e8}}
+:root[data-theme="dark"]{--va:#5b8def;--vb:#e0703a;--vc:#a970e8}
+
+.wrap.vz{columns:auto;max-width:1560px}
+h2::before{content:none}
+.vtoc{display:flex;flex-wrap:wrap;gap:.15rem 1rem;font-size:.84rem;margin:.1rem 0 .6rem}
+.vtoc a{color:var(--navy);text-decoration:none}
+.vtoc a:hover{text-decoration:underline}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,410px),1fr));gap:1.1rem 1.5rem;margin:.3rem 0 1.4rem}
+.viz{border-top:1.5px solid var(--navy);padding-top:.35rem;display:flex;flex-direction:column;min-width:0;scroll-margin-top:3.2rem}
+.viz .vh{display:flex;gap:.55rem;align-items:baseline;flex-wrap:wrap}
+.viz .vn{color:var(--c-num);font-weight:600;font-size:.84em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.viz h3{margin:0;padding:0;border:0;font-size:1.02rem;color:var(--fg);column-span:none}
+.viz .vs{font-size:.9rem;margin:.15rem 0 .35rem;text-align:left}
+.viz .fig svg{width:100%;height:auto;display:block;overflow:visible}
+.viz .ctl{display:flex;flex-wrap:wrap;gap:.35rem .9rem;align-items:center;font-size:.84rem;margin:.35rem 0 .15rem}
+.viz .ctl label.sl{display:inline-flex;align-items:center;gap:.35rem}
+.viz .ctl input[type=range]{width:118px;accent-color:var(--navy)}
+.viz .ctl output{font-variant-numeric:tabular-nums;min-width:2.8em}
+.viz .ctl label.ck{display:inline-flex;align-items:center;gap:.3rem}
+.viz .ctl input[type=checkbox]{accent-color:var(--navy)}
+.viz .seg{display:inline-flex;flex-wrap:wrap;gap:0;align-items:center}
+.viz .seg .segl{margin-right:.35rem;color:var(--c-soft)}
+.viz .seg button,.viz .btn{font-family:var(--serif);font-size:.82rem;background:var(--bg);color:var(--navy);border:1px solid var(--navy);padding:.1rem .5rem;cursor:pointer;border-radius:0;margin:0 -1px 0 0}
+.viz .btn{border-radius:2px;margin:0}
+.viz .seg button.on{background:var(--navy);color:var(--bg)}
+.viz .seg button:hover,.viz .btn:hover{background:var(--navy);color:var(--bg)}
+.viz .vout{font-size:.86rem;min-height:1.3em;margin:.15rem 0 0;font-variant-numeric:tabular-nums}
+.viz .vnote{font-size:.84rem;color:var(--muted);margin:.25rem 0 0}
+.viz .ok{font-weight:600}
+.viz .bad{font-weight:600}
+.sw{display:inline-block;width:.7em;height:.7em;border-radius:50%;vertical-align:-.05em;margin-right:.2em}
+.sw.a{background:var(--va)} .sw.b{background:var(--vb)} .sw.c{background:var(--vc)}
+.sw.h{background:var(--bg);border:2px solid var(--vb);box-sizing:border-box}
+
+/* svg vocabulary */
+.viz svg text{font-family:var(--serif)}
+.viz .ax{stroke:var(--c-soft);stroke-width:1;fill:none}
+.viz .gr{stroke:var(--hair);stroke-width:1;fill:none}
+.viz .tk{fill:var(--c-soft);font-size:10px}
+.viz .lb{fill:var(--fg);font-size:11.5px}
+.viz .lbs{fill:var(--c-soft);font-size:10.5px}
+.viz .lbb{fill:var(--fg);font-size:12px;font-weight:600}
+.viz .fa{fill:var(--va)} .viz .fb{fill:var(--vb)} .viz .fc{fill:var(--vc)} .viz .fi{fill:var(--fg)} .viz .fn{fill:var(--navy)} .viz .fs{fill:var(--c-soft)} .viz .fh{fill:var(--hair)}
+.viz .f0{fill:none}
+.viz .sa{stroke:var(--va)} .viz .sb{stroke:var(--vb)} .viz .sc{stroke:var(--vc)} .viz .si{stroke:var(--fg)} .viz .sn{stroke:var(--navy)} .viz .ss{stroke:var(--c-soft)}
+.viz .w1{stroke-width:1} .viz .w15{stroke-width:1.5} .viz .w2{stroke-width:2} .viz .w3{stroke-width:3} .viz .w4{stroke-width:4} .viz .w6{stroke-width:6}
+.viz .dash{stroke-dasharray:4 3} .viz .dot2{stroke-dasharray:1.5 2.5}
+.viz .o1{fill-opacity:.1} .viz .o15{fill-opacity:.15} .viz .o2{fill-opacity:.2} .viz .o3{fill-opacity:.3} .viz .o5{fill-opacity:.5}
+.viz .hollow{fill:var(--bg)}
+.viz .ring{stroke:var(--bg);stroke-width:1.5}
+.viz .hdl{cursor:grab;touch-action:none}
+.viz .hdl:active{cursor:grabbing}
+.viz .hdl:focus{outline:none}
+.viz .hdl:focus-visible{stroke:var(--fg);stroke-width:2.5}
+.viz .click{cursor:pointer}
+@media print{.viz .ctl{display:none}}
+
+/* 111A: the tab bar here is two rows tall */
+.viz{scroll-margin-top:4.8rem}
