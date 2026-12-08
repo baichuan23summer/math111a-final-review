@@ -181,7 +181,7 @@ def({ ch: 'C', id: 'cls', n: 'C3', t: 'Class equation of Sₙ',
 /* ---------- S: Sylow calculator ---------- */
 def({ ch: 'S', id: 'syl', n: 'S1 · S2', t: 'Sylow calculator',
   s: 'For \\(|G|=n=p^km\\): each row lists the divisors of \\(m\\). Filled blue circles are the divisors \\(\\equiv1\\pmod p\\), the only possible values of \\(n_p\\) by the Third Sylow Theorem.',
-  note: 'Try 20, 40, 84, 50 and 231: one row has a single blue circle, so that Sylow subgroup is normal. Try 12, 30 and 56: no row is forced, and you need the element-counting argument. These are candidates only: which values really occur depends on the group.',
+  note: 'Try 20, 40, 84, 50 and 231: at least one row has a single blue circle, so that Sylow subgroup is normal. Try 12, 30 and 56: no row is forced, and you need the element-counting argument. These are candidates only: which values really occur depends on the group.',
   f(c) {
     const st = { n: 90 };
     function draw() {

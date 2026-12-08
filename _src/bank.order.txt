@@ -45,7 +45,7 @@ hw5-2 | Normal form \(x^ay^b\) in \(D_n\); rotations and reflections | HW5 #2 | 
 pf-sylow | State the Sylow theorems; prove \(n_p=1\) iff normal, and that an element of order \(p\) exists | Lecture 14 | proof | 8 | The statements themselves are likely short-answer material.
 pf-burnside | State and prove Burnside's Lemma | Lecture 12 | proof | 7 | A double-counting proof worth being able to reproduce.
 pf-lagrange | State and prove Lagrange's Theorem | Lecture 6 | proof | 7 | The most quoted theorem of the course.
-pf-fit | State and prove the First Isomorphism Theorem | Lecture 8 | proof | 8 | Nine practice problems quote it.
+pf-fit | State and prove the First Isomorphism Theorem | Lecture 8 | proof | 8 | The most quoted theorem in the solutions: every "identify the quotient" problem is one application of it.
 pf-quot | Why coset multiplication is well defined exactly when \(N\) is normal | Lecture 7 | proof | 6 | The point of the definition of normal.
 pf-cayley | Prove Cayley's Theorem | Lecture 13 | proof | 5 | Short, and the lecture's sketch needs correcting.
 pf-conjsn | Prove the relabeling rule for conjugation in \(S_n\) | Lecture 13 | proof | 5 | The reason cycle type decides conjugacy.
