@@ -2,11 +2,12 @@
 (function () {
   'use strict';
   var KEY = 'm111a-';
-  var all = function (open) { document.querySelectorAll('details').forEach(function (d) { d.open = open; }); };
+  /* the show/hide buttons leave the practice sets inside the course notes alone; printing opens everything */
+  var all = function (open, every) { document.querySelectorAll('details').forEach(function (d) { if (every || !d.closest('.ptest')) d.open = open; }); };
   var o = document.getElementById('openAll'), c = document.getElementById('closeAll');
   if (o) o.addEventListener('click', function () { all(true); });
   if (c) c.addEventListener('click', function () { all(false); });
-  window.addEventListener('beforeprint', function () { all(true); });
+  window.addEventListener('beforeprint', function () { all(true, true); });
 
   /* remembered checkboxes: plan days, diagnostic items, "done" marks */
   document.querySelectorAll('input[type=checkbox][data-keep]').forEach(function (b) {
@@ -17,7 +18,7 @@
   function tally() {
     document.querySelectorAll('[data-tally]').forEach(function (out) {
       var grp = out.getAttribute('data-tally');
-      var bs = document.querySelectorAll('input[data-keep^="' + grp + '"]');
+      var bs = (out.closest('[data-tally-root]') || document).querySelectorAll('input[data-keep^="' + grp + '"]');
       var n = 0; bs.forEach(function (b) { if (b.checked) n++; });
       out.textContent = n + ' / ' + bs.length;
     });

@@ -32,7 +32,7 @@ PAGES = {
         ("mc", "Multiple choice"), ("mock", "Mock final"), ("check", "Checklist")]),
     "bank.html": dict(title="Math 111A Question Bank", wrap="wrap", anchors=[
         ("how", "How it is ranked"), ("list", "Ranked list"), ("t1", "Tier 1"), ("t2", "Tier 2"), ("t3", "Tier 3")]),
-    "notes.html": dict(title="Math 111A Course Notes", wrap="wrap", anchors=[
+    "notes.html": dict(title="Math 111A Course Notes with Practice", wrap="wrap", anchors=[
         ("n0", "Start here"), ("n1", "Warm-up"), ("n2", "Groups"), ("n3", "ℤ and cyclic"), ("n4", "Homomorphisms"),
         ("n5", "Cosets, Lagrange"), ("n6", "Quotients"), ("n7", "Isometries"), ("n8", "Actions"),
         ("n9", "Class equation"), ("n10", "Sylow"), ("n11", "Zoo")]),
@@ -159,10 +159,123 @@ def type_link(t):
             else f'<span class="pill">{t}</span>')
 
 
-def bank_body():
-    """Ranked question bank: order and blurbs from bank.order.txt, problems from the practice tab and bank.new.html."""
+def tf_blocks(html):
+    """tag (T1, M3, N2, ...) -> the whole <div class="tf"> quick-check block."""
+    out = {}
+    for m in re.finditer(r'<div class="tf"[^>]*>', html):
+        block = html[m.start():div_block(html, m.start())]
+        out[re.search(r'<span class="tag">([^<]+)</span>', block).group(1)] = block
+    return out
+
+
+def slug(text):
+    return "p-" + re.sub(r"[^a-z0-9]+", "-", re.sub(r"\\[()]|\\", "", text).lower()).strip("-")
+
+
+def practice_sets():
+    """Practice sets for the course notes, from notes.practice.txt:
+    list of dicts(key, title, pids, quick, id)."""
+    sets = []
+    for line in (SRC / "notes.practice.txt").read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        f = [x.strip() for x in line.split("|")]
+        if f[0].startswith("end:"):
+            key, title, pids, quick = f[0], f[1], f[2], (f[3] if len(f) > 3 else "")
+        else:
+            key, title, pids, quick = f[0], f[0], f[1], (f[2] if len(f) > 2 else "")
+        sets.append(dict(key=key, title=title, pids=pids.split(), quick=quick.split(), id=slug(title.split(":")[0])))
+    return sets
+
+
+def bank_meta():
+    """pid -> dict(rank, tier, title, src, typ, mins, why), in ranked order."""
+    meta, rank, tier = {}, 0, 0
+    for line in (SRC / "bank.order.txt").read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        if line.startswith("#"):
+            tier += 1
+            continue
+        pid, title, src, typ, mins, why = [x.strip() for x in line.split(" | ")]
+        rank += 1
+        meta[pid] = dict(rank=rank, tier=tier, title=title, src=src, typ=typ, mins=int(mins), why=why)
+    return meta
+
+
+def clean_prob(inner):
+    """A problem block without its own tag and pills (the entry header shows source and type)."""
+    inner = re.sub(r'<span class="tag">.*?</span>\s*', "", inner, count=1)
+    inner = re.sub(r'\s*<span class="pill (?:info|hot)">.*?</span>', "", inner)
+    inner = re.sub(r'\s*<span class="pill warn">[^<]*lost[^<]*</span>', "", inner)
+    return inner.strip()
+
+
+def all_probs():
     probs = prob_blocks((SRC / "practice.body.html").read_text(encoding="utf-8"))
     probs.update(prob_blocks((SRC / "bank.new.html").read_text(encoding="utf-8")))
+    return probs
+
+
+def notes_body():
+    """Course notes with a practice set after each subsection (questions from the bank plus quick checks)."""
+    html = "\n".join((SRC / f"notes.{i}.part.html").read_text(encoding="utf-8") for i in (1, 2, 3, 4))
+    probs, meta = all_probs(), bank_meta()
+    quick = tf_blocks((SRC / "practice.body.html").read_text(encoding="utf-8"))
+    quick.update(tf_blocks((SRC / "notes.quick.html").read_text(encoding="utf-8")))
+    heads = [(m.start(), m.group(1), m.group(2), m.group(3)) for m in
+             re.finditer(r'<h([23])\b([^>]*)>(.*?)</h\1>', html, flags=re.S)]
+    foot = html.rindex("<footer")
+    used_p, used_q, inserts = set(), set(), {}
+    for n, st in enumerate(practice_sets()):
+        if st["key"].startswith("end:"):
+            want = 'id="%s"' % st["key"][4:]
+            i = next(k for k, h in enumerate(heads) if h[1] == "2" and want in h[2])
+            pos = next((h[0] for h in heads[i + 1:] if h[1] == "2"), foot)
+        else:
+            hit = [k for k, h in enumerate(heads) if h[1] == "3" and h[3].strip() == st["key"]]
+            assert len(hit) == 1, "notes subsection not found exactly once: " + st["key"]
+            pos = heads[hit[0] + 1][0] if hit[0] + 1 < len(heads) else foot
+        items, mins = [], 0
+        for t in st["quick"]:
+            assert t in quick, "no quick check " + t
+            assert t not in used_q, "quick check used twice: " + t
+            used_q.add(t)
+            items.append(quick[t])
+        for pid in st["pids"]:
+            assert pid in probs and pid in meta, "unknown problem " + pid
+            assert pid not in used_p, "problem placed twice: " + pid
+            used_p.add(pid)
+            m = meta[pid]
+            mins += m["mins"]
+            tier1 = '<span class="pill hot">Tier 1</span>' if m["tier"] == 1 else ""
+            items.append(
+                f'<div class="bq" id="{pid}"><div class="bqh"><a class="rk" href="bank.html#{pid}" '
+                f'title="rank in the question bank">#{m["rank"]}</a><span class="bsrc">{m["src"]}</span>{tier1}'
+                f'{type_link(m["typ"])}<span class="meta">≈ {m["mins"]} min</span>'
+                f'<label class="can"><input type="checkbox" data-keep="bk-{pid}">done</label></div>'
+                f'<span class="why">{m["why"]}</span>\n{clean_prob(probs[pid]).replace("<details open>", "<details>")}\n</div>')
+        nq, npb = len(st["quick"]), len(st["pids"])
+        count = " · ".join(x for x in [
+            f'{nq} quick check{"s" if nq != 1 else ""}' if nq else "",
+            f'{npb} problem{"s" if npb != 1 else ""}, about {mins} min' if npb else ""] if x)
+        prog = '<span class="progress">done <b data-tally="bk-"></b></span>' if npb else ""
+        block = (f'<div class="ptest" id="{st["id"]}" data-tally-root><div class="pth"><h4>Practice · {st["title"]}</h4>'
+                 f'<span class="meta">{count}</span>{prog}</div>\n<div class="pbody">\n' + "\n".join(items) +
+                 '\n</div></div>\n\n')
+        inserts.setdefault(pos, []).append(block)
+    missing = [p for p in meta if p not in used_p]
+    assert not missing, "bank questions with no place in the notes: %s" % missing
+    spare = sorted(set(quick) - used_q)
+    for pos in sorted(inserts, reverse=True):
+        html = html[:pos] + "".join(inserts[pos]) + html[pos:]
+    return html, len(used_p), len(used_q), spare
+
+
+def bank_body():
+    """Ranked question bank: order and blurbs from bank.order.txt, problems from the practice tab and bank.new.html."""
+    probs = all_probs()
+    where = {pid: st for st in practice_sets() for pid in st["pids"]}
     rows, entries, rank, tier, used = [], [], 0, 0, set()
     tiers = []
     for line in (SRC / "bank.order.txt").read_text(encoding="utf-8").splitlines():
@@ -182,17 +295,16 @@ def bank_body():
         rank += 1
         tiers[-1][2] += 1
         tiers[-1][3] += int(mins)
-        inner = probs[pid]
-        inner = re.sub(r'<span class="tag">.*?</span>\s*', "", inner, count=1)
-        inner = re.sub(r'\s*<span class="pill (?:info|hot)">.*?</span>', "", inner)
-        inner = re.sub(r'\s*<span class="pill warn">[^<]*lost[^<]*</span>', "", inner)
+        inner = clean_prob(probs[pid])
+        st = where[pid]
+        nl = f'<a class="nl" href="notes.html#{st["id"]}">notes: {st["title"].split(":")[0]}</a>'
         rows.append(f'<tr><td class="num"><a href="#{pid}">{rank}</a></td><td>{title}</td><td>{src}</td>'
                     f'<td>{type_link(typ)}</td><td class="num">{mins}</td></tr>')
         entries.append(
             f'<div class="bq" id="{pid}"><div class="bqh"><a class="rk" href="#list">#{rank}</a>'
-            f'<span class="bsrc">{src}</span>{type_link(typ)}<span class="meta">≈ {mins} min</span>'
+            f'<span class="bsrc">{src}</span>{type_link(typ)}<span class="meta">≈ {mins} min</span>{nl}'
             f'<label class="can"><input type="checkbox" data-keep="bk-{pid}">done</label></div>'
-            f'<span class="why">{why}</span>\n{inner.strip()}\n</div>')
+            f'<span class="why">{why}</span>\n{inner}\n</div>')
     body = "\n".join(entries)
     for i, (name, desc, n, mins) in enumerate(tiers, 1):
         body = body.replace(f"@@T{i}@@", f"{n} questions, about {mins / 60:.1f} hours.")
@@ -207,7 +319,9 @@ def bank_body():
 
 def body_for(fname):
     if fname == "notes.html":
-        return "\n".join((SRC / f"notes.{i}.part.html").read_text(encoding="utf-8") for i in (1, 2, 3, 4))
+        body, np_, nq, spare = notes_body()
+        print("  notes:", np_, "bank questions and", nq, "quick checks placed; quick checks not placed:", spare)
+        return body
     if fname == "bank.html":
         body, n, unused = bank_body()
         print("  bank:", n, "ranked questions; solved problems not in the bank:", unused)

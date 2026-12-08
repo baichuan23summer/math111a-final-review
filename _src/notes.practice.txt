@@ -1,0 +1,41 @@
+# Practice sets shown inside the Course notes, one after each subsection.
+# heading of the notes subsection | problems (bank ids, in the order shown) | quick checks (T.., M.., N.. tags)
+# "end:nK | title | ..." puts a set at the very end of Part K.
+Vector spaces and linear maps | hw1-1 |
+Permutations and cycle notation | hw1-3 hw1-2 hw1-4 |
+Transpositions, even and odd | | N1 N2
+Permutation matrices and the sign | | N3 N4
+Laws of composition and tables | hw2-1 |
+The definition | hw2-2 mp-1 |
+First consequences of the axioms | hw1-5 hw2-3 |
+Subgroups | hw1-6 hw2-4 hw2-5 hw2-7 hw2-6 hw3-8 | T2
+Subgroups of the integers | hw3-2 hw4-9 |
+Cyclic groups and the order of an element | hw3-1 hw2-8 |
+Groups described by generators and relations | | N5 N6
+Homomorphisms | mt-w4 | T3
+Kernel and image | hw2-9 hw2-10 hw3-3 |
+Conjugation, commutators, automorphisms | hw3-4 mt-w1 hw4-8 hw3-9 fp7 fp9 | M10
+Equivalence relations and partitions | hw3-5 |
+Cosets | hw4-10 | N7 N8
+Counting: Lagrange's Theorem | hw3-7 hw3-6 mt-w3 mp-4 hw4-1 mp-16 mt-ec pf-lagrange | T4
+Normal subgroups | hw4-2 fp3 | T1 T7
+Quotient groups | hw4-6 mt-w2 fp4 fp5 pf-quot | T8
+Modular arithmetic | hw4-3 |
+The First Isomorphism Theorem | fp20 fp6 fp19 hw4-7 fp8 pf-fit |
+Restriction, inverse images, the Correspondence Theorem | | N9 N10
+Product groups | hw4-5 hw4-4 | T5 T6
+end:n6 | Midterm checkpoint: mixed questions on Parts 1–6 | mt-tf mt-mc |
+Orthogonal matrices | hw5-4 | N13 N14
+Isometries of \(\R^n\) | hw5-5 | T9
+Isometries of the plane | hw5-1 fp1 fp2 hw5-2 | T10 T11 T12 T13 T14 M7 M11
+Actions, orbits, stabilizers | hw6-1 fp11 fp12 fp10 | T15 T17
+The Orbit–Stabilizer Theorem | hw6-2 fp13 pf-os | T16 T18 M1
+Burnside's Lemma | hw7-3 fp18 pf-burnside | M8
+Center, centralizer, conjugacy class | hw6-4 fp21 hw6-3 fp14 hw7-2 hw6-5 | T19 M4 M9
+Conjugacy classes of \(S_n\) | fp17 hw7-1 pf-conjsn | T20 M2 M3
+Cayley's Theorem | pf-cayley |
+Simple groups | | T22 T27
+\(p\)-groups | pf-pcenter | T21 T28
+Normalizers | fp15 fp16 | N11 N12
+The Sylow theorems | fp22 pf-sylow | T23 T24 M5 M6
+Using the Sylow theorems | fp23 fp24 fp25 pf-ord6 | T25 T26 M12
