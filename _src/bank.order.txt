@@ -1,0 +1,95 @@
+# Tier 1 · Do these first | On the Final Practice sheet and from the last lectures, or the exact problems that lost points on the midterm. If time is short, stop after this tier.
+fp22 | Sylow orders and the possible number of Sylow subgroups, six orders | Final Practice 22 | S1 | 12 | Six parts on the practice sheet, never on a homework, and every other Sylow problem starts with this table.
+fp23 | No group of order 20 is simple | Final Practice 23 | S2 | 5 | The shortest complete Sylow proof. Its three sentences (count, unique so normal, proper) are reused in every "not simple" problem.
+fp14 | Class equation of a non-abelian group of order 21 | Final Practice 14 | C1 | 8 | Combines the center, \(G/Z\) cyclic and class sizes in one problem.
+fp21 | Order 18, a class of size 6: find the order of \(x\) | Final Practice 21 | C2 | 4 | HW6 #4 with new numbers; the midterm reused homework this way four times out of four.
+fp18 | Colorings of a cube's faces with 2 colors | Final Practice 18 | B1 | 10 | The one Burnside problem on the sheet; the table of cube rotations must be known in advance.
+hw7-3 | Colorings of a hexagon with 3 colors under the dihedral group | HW7 #3 | B1 | 8 | The other Burnside setting (a polygon); together with the cube it covers both.
+fp1 | Write four isometries as \(t_a\rho_\theta\) or \(t_a\rho_\theta r\) | Final Practice 1 | I1 | 14 | Four parts, pure method; easy points once the formula \(a=p-L(p)\) is automatic.
+fp2 | Fixed points of \(t_{(2,2)}\rho_{\pi/2}r\) | Final Practice 2 | I2 | 5 | Tests whether you can tell a reflection from a glide reflection.
+fp11 | Kernel of the action of \(D_{4}\) on the two diagonals | Final Practice 11 | A1 | 6 | Kernel of an action is the idea most often confused with a stabilizer.
+fp12 | \(S_{4}\) acting on 2-element subsets: transitive, stabilizer | Final Practice 12 | A1 | 6 | Orbit, stabilizer and the check \(24=6\cdot4\) in one go.
+fp17 | Centralizer of (123)(45) in \(S_{6}\) | Final Practice 17 | C3 | 5 | Class size and centralizer size in \(S_n\), the standard computation.
+hw6-3 | Order 12 with a class of size 4: the center is trivial | HW6 #3 | C2 | 5 | The model three-line argument with \(Z(G)\le C(x)\).
+fp10 | \(\Stab(g\cdot x)=g\Stab(x)g^{-1}\) | Final Practice 10 | A3 | 5 | The one pure proof about actions on the sheet.
+fp13 | Order 35 acting on 19 points (false as printed) | Final Practice 13 | A2 | 8 | Know the orbit-size argument and why the printed version fails; the order-25 version is the real problem.
+fp4 | \(G/Z(G)\) cyclic implies \(G\) abelian | Final Practice 4 | P2 | 6 | Used as a lemma in the class-equation and p-group problems, so it pays twice.
+fp20 | \(\GL_2(\R)/\SL_2(\R)\cong\R^\times\) | Final Practice 20 | P1 | 4 | The cleanest First Isomorphism Theorem problem; the template for all the others.
+fp6 | Matrices with positive determinant: normal, index 2 | Final Practice 6 | P1 | 5 | Same template with a different map.
+fp19 | No nontrivial homomorphism \(\Z_m\to\Z_n\) when \(\gcd(m,n)=1\) | Final Practice 19 | P4 | 4 | The order argument that midterm written 3 needed.
+mt-w3 | Midterm written 3: \(|G|=21\), \(|H|=15\), order of the kernel | Midterm | P4 | 5 | Lost points on the midterm; the answer is a five-line chain, not a number.
+mt-w4 | Midterm written 4: \(x\mapsto x^2\) is a homomorphism iff \(G\) is abelian | Midterm | P2 | 6 | Lost points on the midterm; an "iff" needs both directions.
+mt-w2 | Midterm written 2: a line in \(\R\times\R\) is a normal subgroup; describe the quotient | Midterm | P1 | 10 | Part (c) was left blank on the midterm; the recipe is short.
+fp24 | Order 231: the Sylow 11-subgroup is central | Final Practice 24 | S3 | 10 | The hardest problem on the sheet; worth knowing the outline even if you cannot finish it.
+fp25 | How many possible isomorphism classes for orders 40, 90, 17 | Final Practice 25 | S2 | 8 | Ambiguous as worded; be ready with the Sylow case list.
+pf-os | Prove the Orbit-Stabilizer Theorem | Lecture 12 | proof | 8 | Proved twice in lecture, and everything after it depends on it.
+pf-pcenter | Prove: center of a \(p\)-group is nontrivial; order \(p^2\) is abelian | Lectures 13-14 | proof | 8 | Short proofs from the last two lectures; natural exam questions.
+pf-ord6 | Prove: a group of order 6 is \(C_6\) or \(S_3\) | Lecture 14 | proof | 10 | The only complete classification proved in class; it uses all three Sylow theorems.
+# Tier 2 · Then these | The rest of the practice sheet, all of Homework 5-7, the remaining lecture proofs, the rest of the midterm, and the first-half homework problems closest to it.
+fp3 | Normal subgroups with trivial intersection commute elementwise | Final Practice 3 | P2 | 5 | The commutator trick; it is also the key step of the product theorem.
+fp5 | The commutator subgroup \(G'\) is normal and \(G/G'\) is abelian | Final Practice 5 | P2 | 10 | Longer; do it after fp3 and fp4.
+fp7 | Find \(\Aut(\Z)\) | Final Practice 7 | P3 | 4 | "Where does the generator go?" in its simplest form.
+fp9 | Determine \(\Aut(\Z_n)\) | Final Practice 9 | P3 | 7 | Needed again in fp24.
+fp8 | \(\Inn(G)\nsg\Aut(G)\) and \(G/Z(G)\cong\Inn(G)\) | Final Practice 8 | P3 | 9 | First Isomorphism Theorem with the conjugation map; extends midterm written 1.
+fp15 | \(A\subseteq B\) implies \(C_G(B)\le C_G(A)\) | Final Practice 15 | C2 | 4 | Same as HW7 #4. Pure definition chasing.
+fp16 | \(H\le C_G(H)\) iff \(H\) is abelian | Final Practice 16 | C2 | 4 | Same as HW7 #5.
+hw5-1 | Rotation about \((1,1)\) and reflection in \(x=1\) as \(t_a\rho_\theta\) or \(t_a\rho_\theta r\) | HW5 #1 | I1 | 8 | The homework version of fp1, with the instructor's posted solution to compare.
+hw6-1 | \(D_{4}\) on the vertices and on the 2-element subsets of a square | HW6 #1 | A1 | 8 | The lecture's own running example.
+hw6-2 | Order of the rotation group of a cube by the counting formula | HW6 #2 (= HW5 #3) | A2 | 3 | Assigned twice; one line once you see it.
+hw6-4 | Order 21 with a class of size 3: order of \(x\) | HW6 #4 | C2 | 3 | The original of fp21.
+hw6-5 | Conjugacy classes of \(\Isom(\R^2)\) | HW6 #5 | I2 | 8 | Ties the classification of plane isometries to conjugacy.
+hw7-1 | The class equation of \(S_{6}\) | HW7 #1 | C3 | 10 | Eleven class sizes; good drill for the formula.
+hw7-2 | The n-th power map and conjugacy classes | HW7 #2 | C2 | 4 | One identity: \((gxg^{-1})^n=gx^ng^{-1}\).
+hw5-4 | Centers of \(\Or(n)\) and \(\SO(n)\); \(\Or(n)\cong\SO(n)\times\Z_2\) iff \(n\) is odd | HW5 #4 | P1 | 12 | The grader's comments here are about proving both inclusions.
+hw5-2 | Normal form \(x^ay^b\) in \(D_n\); rotations and reflections | HW5 #2 | I1 | 10 | Background for every dihedral problem.
+pf-sylow | State the Sylow theorems; prove \(n_p=1\) iff normal, and that an element of order \(p\) exists | Lecture 14 | proof | 8 | The statements themselves are likely short-answer material.
+pf-burnside | State and prove Burnside's Lemma | Lecture 12 | proof | 7 | A double-counting proof worth being able to reproduce.
+pf-lagrange | State and prove Lagrange's Theorem | Lecture 6 | proof | 7 | The most quoted theorem of the course.
+pf-fit | State and prove the First Isomorphism Theorem | Lecture 8 | proof | 8 | Nine practice problems quote it.
+pf-quot | Why coset multiplication is well defined exactly when \(N\) is normal | Lecture 7 | proof | 6 | The point of the definition of normal.
+pf-cayley | Prove Cayley's Theorem | Lecture 13 | proof | 5 | Short, and the lecture's sketch needs correcting.
+pf-conjsn | Prove the relabeling rule for conjugation in \(S_n\) | Lecture 13 | proof | 5 | The reason cycle type decides conjugacy.
+mt-ec | Midterm extra credit: order 55, a subgroup containing two elements of different orders | Midterm | P4 | 5 | Needed only Lagrange.
+mt-tf | Midterm true/false, with the one-line reasons | Midterm | F1 | 6 | Format practice: a "false" without a reason lost half its credit.
+mt-mc | Midterm multiple choice | Midterm | F1 | 4 | Three one-line facts.
+mt-w1 | Midterm written 1: conjugation is an injective homomorphism | Midterm | P3 | 5 | The first half of fp8.
+hw4-1 | A group of order \(p^k\) has an element of order \(p\) | HW4 #1 | S2 | 4 | The grader's comment: "\(h^p=e\)" is not yet "order \(p\)".
+hw4-2 | Index 2 implies normal; index 3 does not | HW4 #2 | P1 | 5 | Used constantly without comment.
+hw3-6 | \(|G|=18\), \(|H|=15\): order of the kernel | HW3 #6 | P4 | 4 | The original of midterm written 3.
+hw3-7 | A group of order 35 has elements of order 5 and 7 | HW3 #7 | S2 | 6 | A counting argument that foreshadows Sylow.
+hw4-4 | \(D_{10}/\{e,x^5\}\cong D_5\); is \(D_{10}\cong D_5\times H\)? | HW4 #4 | P1 | 12 | Cosets, quotient and product theorem in one problem.
+hw4-7 | Upper triangular matrices: three subsets, subgroup? normal? quotient? | HW4 #7 | P1 | 10 | Finding the right homomorphism for each part.
+hw4-6 | Cosets of \(\{\pm1,\pm i\}\) in \(\C^\times\) and the quotient | HW4 #6 | P1 | 6 | "Describe the cosets" practice, like midterm 2(c).
+hw3-8 | The center of \(\GL_n(\R)\) | HW3 #8 | C1 | 10 | Both inclusions; lost a point on the homework.
+hw3-9 | When is \(x\mapsto x^2\) an automorphism? | HW3 #9 | P3 | 6 | Extends midterm written 4.
+hw2-3 | \(G\) abelian iff \((ab)^2=a^2b^2\) | HW2 #3 | P2 | 4 | The original of midterm written 4.
+# Tier 3 · For completeness | The remaining first-half homework and practice problems, and the bonus problems. Quick to redo; useful if a definition feels shaky.
+hw4-5 | Center of a product group | HW4 #5 | P2 | 4 | Two inclusions.
+hw4-8 | \(\Aut(G)\) is a subgroup of \(\Sym(G)\) | HW4 #8 | P3 | 5 | A subgroup check with maps.
+hw4-3 | Squares modulo 4 and modulo 8 | HW4 #3 | basics | 3 | Modular arithmetic.
+hw3-1 | Elements of order 2 in \(S_{4}\) | HW3 #1 | C3 | 3 | Order = lcm of cycle lengths.
+hw3-2 | \(\gcd(123,321)\) and the subgroups it gives | HW3 #2 | basics | 8 | Euclid's algorithm with back-substitution.
+hw3-3 | \(A\mapsto a^2\) on upper triangular matrices: kernel and image | HW3 #3 | P1 | 5 | Kernel and image of a homomorphism.
+hw3-4 | \(ab\) and \(ba\) are conjugate | HW3 #4 | C2 | 2 | One line.
+hw3-5 | Conjugacy is an equivalence relation | HW3 #5 | C2 | 4 | Three checks.
+hw2-8 | Every subgroup of a cyclic group is cyclic | HW2 #8 | basics | 7 | Division algorithm argument.
+hw2-9 | The kernel is a subgroup | HW2 #9 | P1 | 3 | One-step subgroup test.
+hw2-10 | \(x\mapsto e^{ix}\): homomorphism, kernel, image | HW2 #10 | P1 | 4 | A standard example.
+hw2-4 | The intersection of two subgroups is a subgroup | HW2 #4 | basics | 3 | One-step test.
+hw2-5 | A union of subgroups that is not a subgroup | HW2 #5 | basics | 2 | The standard counterexample.
+hw2-6 | Abelian subgroup of a non-abelian group | HW2 #6 | basics | 2 | Counterexample.
+hw2-7 | A subgroup of a subgroup is a subgroup | HW2 #7 | basics | 3 | Definition check.
+hw2-1 | A Cayley table on four elements | HW2 #1 | basics | 6 | Reading a table.
+hw2-2 | \((\Z,\#)\) with \(a\#b=a+b+1\) is a group | HW2 #2 | basics | 5 | Checking the axioms.
+hw1-1 | \(AB\) symmetric iff \(A\) and \(B\) commute | HW1 #1 | basics | 3 | Transpose of a product.
+hw1-2 | Products of cycles in \(S_{9}\) | HW1 #2 | C3 | 8 | Right-to-left composition.
+hw1-3 | Two-row notation to disjoint cycles | HW1 #3 | C3 | 4 | Cycle decomposition.
+hw1-4 | Multiplication table of \(S_{3}\) | HW1 #4 | basics | 10 | Thirty-six small products.
+hw1-5 | Solving equations in a group | HW1 #5 | basics | 4 | Left and right multiplication.
+hw1-6 | Subgroup or not, three examples | HW1 #6 | basics | 4 | Subgroup test.
+mp-1 | Is \((\R,*)\) a group? Three operations | Midterm practice 1 | basics | 8 | Checking and breaking the axioms.
+mp-4 | Even order implies an element of order 2 | Midterm practice 4 | basics | 4 | A pairing argument.
+mp-16 | Elements of orders \(k\) and \(m\): \(\lcm(k,m)\) divides \(|G|\) | Midterm practice 16 | P4 | 3 | Lagrange twice.
+hw4-9 | Bonus: the game \((a,b)\to(a+b,b)\) or \((a,a+b)\) | HW4 bonus | basics | 8 | Euclid's algorithm backwards.
+hw4-10 | Bonus: do double cosets partition \(G\)? | HW4 bonus | basics | 5 | An equivalence relation.
+hw5-5 | Bonus: \(\Isom(\R^n)\cong\R^n\rtimes\Or(n)\) | HW5 bonus | I1 | 12 | The structure behind \(t_a\rho_\theta\).

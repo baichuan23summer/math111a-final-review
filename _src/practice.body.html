@@ -2,7 +2,7 @@
   <div class="rule" aria-hidden="true"></div>
   <div class="titleline"><h1>MATH 111A<span class="sp"></span>Practice &amp; Solutions</h1><span class="term">25 practice problems · HW 5–7 · midterm · quizzes · mock final</span></div>
   <p class="sub">Work each problem on paper first. The solutions are written the way a full-credit answer reads.</p>
-  <p class="src">No official solutions to the Final Practice Problems had been posted when this was built (12/3), so the 25 solutions below are mine; each was checked by a second method where one exists. Two problems need a warning: <a href="#fp13">13</a> is false as printed and <a href="#fp25">25</a> can be read two ways. Each solution names its <a href="essentials.html">question type</a>.</p>
+  <p class="src">No official solutions to the Final Practice Problems had been posted when this was built (12/3), so the 25 solutions below are mine; each was checked by a second method where one exists. Two problems need a warning: <a href="#fp13">13</a> is false as printed and <a href="#fp25">25</a> can be read two ways. Each solution names its <a href="essentials.html">question type</a>. This tab keeps the problems in sheet order, with the quizzes and the mock final; for the same problems in priority order, together with every homework problem, use the <a href="bank.html">Question bank</a>.</p>
 </header>
 <div class="tools"><button type="button" id="openAll">Show all answers</button><button type="button" id="closeAll">Hide all answers</button></div>
 
@@ -71,7 +71,7 @@
 
 <div class="prob" id="fp10"><p class="q"><span class="tag">10</span> For \(x\in X\) and \(g\in G\), prove that \(\Stab_G(g\cdot x)=g\,\Stab_G(x)\,g^{-1}\). <span class="pill info">A3</span></p>
 <details><summary>Solution</summary><div class="sol">
-<p>Let \(h\in G\). Then \[h\in\Stab(g\cdot x)\iff h\cdot(g\cdot x)=g\cdot x\iff(hg)\cdot x=g\cdot x\iff g^{-1}\cdot\big((hg)\cdot x\big)=x\iff(g^{-1}hg)\cdot x=x.\] The third step applies \(g^{-1}\) to both sides (and \(g\) to go back); the others are the axiom \(g_1\cdot(g_2\cdot x)=(g_1g_2)\cdot x\).</p>
+<p>Let \(h\in G\). Then \[\begin{aligned}h\in\Stab(g\cdot x)&\iff h\cdot(g\cdot x)=g\cdot x\iff(hg)\cdot x=g\cdot x\\&\iff g^{-1}\cdot\big((hg)\cdot x\big)=x\iff(g^{-1}hg)\cdot x=x.\end{aligned}\] The third step applies \(g^{-1}\) to both sides (and \(g\) to go back); the others are the axiom \(g_1\cdot(g_2\cdot x)=(g_1g_2)\cdot x\).</p>
 <p>So \(h\in\Stab(g\cdot x)\iff g^{-1}hg\in\Stab(x)\iff h\in g\,\Stab(x)\,g^{-1}\). The two sets have the same elements.</p></div></details></div>
 
 <div class="prob" id="fp11"><p class="q"><span class="tag">11</span> Let \(D_4\) act on the set of the 2 diagonals of a square. Find the kernel of this action. <span class="pill info">A1</span></p>
@@ -204,33 +204,33 @@
 <p>Solutions to HW5 are posted on Canvas; HW6 and HW7 solutions were not posted as of 12/3, so these are mine. HW6 came back 12/12. HW7 has not been graded yet.</p>
 
 <h3>Homework 5 (isometries, orthogonal groups)</h3>
-<div class="prob"><p class="q"><span class="tag">HW5 #1</span> (a) Rotation by \(\pi/2\) about \((1,1)^t\) as \(t_a\rho_\theta\). (b) Reflection about the vertical line \(x=1\): find \(g\) with \(grg^{-1}=s\) and write \(s=t_a\rho_\theta r\).</p>
+<div class="prob" id="hw5-1"><p class="q"><span class="tag">HW5 #1</span> (a) Rotation by \(\pi/2\) about \((1,1)^t\) as \(t_a\rho_\theta\). (b) Reflection about the vertical line \(x=1\): find \(g\) with \(grg^{-1}=s\) and write \(s=t_a\rho_\theta r\).</p>
 <details><summary>Solution (matches the posted one)</summary><div class="sol">
 <p>(a) \(t_{(1,1)}\rho_{\pi/2}t_{-(1,1)}=t_{(1,1)-\rho_{\pi/2}(1,1)}\rho_{\pi/2}=t_{(1,1)-(-1,1)}\rho_{\pi/2}=t_{(2,0)}\rho_{\pi/2}\).</p>
 <p>(b) Take \(g=t_{(1,0)}\rho_{\pi/2}\): it carries the \(x\)-axis to the line \(x=1\). Then \(s=grg^{-1}=t_{(1,0)}\rho_{\pi/2}\,r\,\rho_{-\pi/2}t_{-(1,0)}=t_{(1,0)}\rho_\pi\,r\,t_{-(1,0)}=t_{(1,0)}\rho_\pi t_{-(1,0)}\,r=t_{(1,0)}t_{(1,0)}\rho_\pi r=t_{(2,0)}\rho_\pi r\), using \(r\rho_{-\theta}=\rho_\theta r\), \(rt_{(-1,0)}=t_{(-1,0)}r\) and \(\rho_\pi t_{(-1,0)}=t_{(1,0)}\rho_\pi\). Check: \((x,y)\mapsto(2-x,\,y)\).</p></div></details></div>
-<div class="prob"><p class="q"><span class="tag">HW5 #2</span> \(D_n\) with \(x=\rho_{2\pi/n}\), \(y=r\): \(x^n=e\), \(y^2=e\), \(yxy^{-1}=x^{-1}\). Normal form, rotations, reflections.</p>
+<div class="prob" id="hw5-2"><p class="q"><span class="tag">HW5 #2</span> \(D_n\) with \(x=\rho_{2\pi/n}\), \(y=r\): \(x^n=e\), \(y^2=e\), \(yxy^{-1}=x^{-1}\). Normal form, rotations, reflections.</p>
 <details><summary>Key results</summary><div class="sol">
 <p>Every element is \(x^ay^b\) with \(0\le a\lt n\), \(0\le b\lt2\), uniquely (uniqueness: \(x^{a-c}=y^{d-b}\in\langle x\rangle\cap\langle y\rangle=\{e\}\)). \(\rho_{2\pi k/n}=x^k\). The reflection in the line at angle \(s\pi/n\) is \(x^sy\) (because \(\rho_\theta r\) reflects in the line at angle \(\theta/2\)). If \(X=x^m\) with \(\gcd(m,n)=1\) and \(Y=x^ay\) is any reflection, then \(X^n=e\), \(Y^2=e\), \(YXY^{-1}=X^{-1}\), so \(x\mapsto X\), \(y\mapsto Y\) is an automorphism of \(D_n\).</p></div></details></div>
-<div class="prob"><p class="q"><span class="tag">HW5 #4</span> (a) \(Z(\Or(n))\). (b) \(Z(\SO(n))\). (c) \(\Or(n)\cong\SO(n)\times\Z_2\) iff \(n\) is odd. <span class="pill warn">you lost 1 point here</span></p>
+<div class="prob" id="hw5-4"><p class="q"><span class="tag">HW5 #4</span> (a) \(Z(\Or(n))\). (b) \(Z(\SO(n))\). (c) \(\Or(n)\cong\SO(n)\times\Z_2\) iff \(n\) is odd. <span class="pill warn">you lost 1 point here</span></p>
 <details><summary>Solution, with the grader's two points fixed</summary><div class="sol">
 <p><b>(a) \(Z(\Or(n))=\{\pm I\}\).</b> \(\pm I\) are orthogonal and commute with everything. Conversely let \(A\) commute with every orthogonal matrix. The sign-change matrix \(D_i=\operatorname{diag}(1,\dots,-1,\dots,1)\) is orthogonal; \(AD_i=D_iA\) forces the off-diagonal entries of row and column \(i\) to vanish, so \(A\) is diagonal. Permutation matrices are orthogonal; commuting with the one that swaps \(e_i\) and \(e_j\) forces \(a_{ii}=a_{jj}\). So \(A=cI\), and \(A^TA=I\) gives \(c=\pm1\). (The grader's comment: quoting \(Z(\GL_n)\) is not enough, because \(A\) is only known to commute with <i>orthogonal</i> matrices.)</p>
 <p><b>(b)</b> \(\SO(1)=\{1\}\). \(\SO(2)\) is abelian (\(\rho_\theta\rho_\phi=\rho_{\theta+\phi}\)), so it is its own center. For \(n\ge3\): \(\{I\}\) when \(n\) is odd and \(\{\pm I\}\) when \(n\) is even, since \(\det(-I)=(-1)^n\). (The posted solution writes "\(\mathrm{Id}\) otherwise"; for even \(n\ge4\) the matrix \(-I\) has determinant \(+1\) and is central, as the posted part (c) itself uses.)</p>
 <p><b>(c)</b> Use: \(G\cong H\times K\) when \(H,K\nsg G\), \(H\cap K=\{e\}\), \(HK=G\). Take \(H=\SO(n)=\ker(\det)\) and \(K=\{\pm I\}=Z(\Or(n))\); both are normal. <i>\(n\) odd:</i> \(\det(-I)=-1\), so \(H\cap K=\{I\}\); and any \(A\) with \(\det A=-1\) is \((-A)(-I)\) with \(\det(-A)=1\), so \(HK=\Or(n)\). Hence \(\Or(n)\cong\SO(n)\times\Z_2\). <i>\(n\) even:</i> \(-I\in\SO(n)\), so this pair fails; to rule out <i>any</i> isomorphism compare centers: \(Z(\Or(n))\) has order 2, while \(Z(\SO(n)\times\Z_2)=Z(\SO(n))\times\Z_2\) has order 4 for even \(n\ge4\), and for \(n=2\) the group \(\SO(2)\times\Z_2\) is abelian while \(\Or(2)\) is not.</p></div></details></div>
 
 <h3>Homework 6 (actions, counting, classes)</h3>
-<div class="prob"><p class="q"><span class="tag">HW6 #1</span> \(D_4\) acts on the vertices \(\{1,2,3,4\}\) of a square. (a) Orbit and stabilizer of vertex 1. (b) Verify Orbit–Stabilizer. (c) \(D_4\) acts on the six 2-element subsets (4 edges and 2 diagonals): orbits, sizes, stabilizers.</p>
+<div class="prob" id="hw6-1"><p class="q"><span class="tag">HW6 #1</span> \(D_4\) acts on the vertices \(\{1,2,3,4\}\) of a square. (a) Orbit and stabilizer of vertex 1. (b) Verify Orbit–Stabilizer. (c) \(D_4\) acts on the six 2-element subsets (4 edges and 2 diagonals): orbits, sizes, stabilizers.</p>
 <details><summary>Solution</summary><div class="sol">
-<p>(a) \(\Orb(1)=\{1,2,3,4\}\) (the rotations already reach every vertex). \(\Stab(1)=\{e,\ \text{the reflection in the diagonal through 1 and 3}\}\). (b) \(8=4\cdot2\).</p>
+<p>(a) \(\Orb(1)=\{1,2,3,4\}\) (the rotations already reach every vertex). \(\Stab(1)=\{e,d\}\), where \(d\) is the reflection in the diagonal through vertices 1 and 3. (b) \(8=4\cdot2\).</p>
 <p>(c) Two orbits. The four edges \(\{1,2\},\{2,3\},\{3,4\},\{4,1\}\): size 4, stabilizer of an edge = \(\{e,\) reflection in the line through its midpoint and the opposite edge's midpoint\(\}\), order 2. The two diagonals \(\{1,3\},\{2,4\}\): size 2, stabilizer = \(\{e,r^2,\) both diagonal reflections\(\}\), order 4. Checks: \(4\cdot2=8\), \(2\cdot4=8\), and \(4+2=6\).</p></div></details></div>
-<div class="prob"><p class="q"><span class="tag">HW6 #2</span> Use the counting formula to determine the order of the group of rotational symmetries of a cube.</p>
+<div class="prob" id="hw6-2"><p class="q"><span class="tag">HW6 #2</span> Use the counting formula to determine the order of the group of rotational symmetries of a cube.</p>
 <details><summary>Solution</summary><div class="sol">
 <p>Let \(G\) act on the 6 faces. Any face can be rotated to any other, so the orbit of a face has size 6. The rotations fixing a face are the rotations about the axis through its center by \(0^\circ,90^\circ,180^\circ,270^\circ\): 4 of them. By the counting formula \(|G|=|\Orb|\cdot|\Stab|=6\cdot4=24\). (Vertices: \(8\cdot3\). Edges: \(12\cdot2\).)</p></div></details></div>
-<div class="prob"><p class="q"><span class="tag">HW6 #3</span> A group \(G\) of order 12 contains a conjugacy class of order 4. Prove that the center of \(G\) is trivial.</p>
+<div class="prob" id="hw6-3"><p class="q"><span class="tag">HW6 #3</span> A group \(G\) of order 12 contains a conjugacy class of order 4. Prove that the center of \(G\) is trivial.</p>
 <details><summary>Solution</summary><div class="sol">
 <p>Let \(x\) be in that class. \(|C(x)|=12/4=3\). \(Z(G)\le C(x)\), so \(|Z(G)|\in\{1,3\}\). If \(|Z(G)|=3\) then \(Z(G)=C(x)\ni x\), so \(x\) is central and its class has size 1, not 4. Hence \(|Z(G)|=1\).</p></div></details></div>
-<div class="prob"><p class="q"><span class="tag">HW6 #4</span> A group of order 21 contains a conjugacy class \(C_x\) of order 3. What is the order of \(x\)?</p>
+<div class="prob" id="hw6-4"><p class="q"><span class="tag">HW6 #4</span> A group of order 21 contains a conjugacy class \(C_x\) of order 3. What is the order of \(x\)?</p>
 <details><summary>Solution</summary><div class="sol"><p>\(|C(x)|=21/3=7\); \(x\in C(x)\) so \(|x|\) divides 7; \(x\ne e\) since \(|C_e|=1\). So \(|x|=7\).</p></div></details></div>
-<div class="prob"><p class="q"><span class="tag">HW6 #5</span> Determine the conjugacy classes in the group \(\Isom(\R^2)\).</p>
+<div class="prob" id="hw6-5"><p class="q"><span class="tag">HW6 #5</span> Determine the conjugacy classes in the group \(\Isom(\R^2)\).</p>
 <details><summary>Solution</summary><div class="sol">
 <p>Conjugating an isometry \(f\) by \(g\) gives "the same motion seen after moving the plane by \(g\)": a rotation about \(p\) becomes a rotation about \(g(p)\), a reflection in \(\ell\) becomes a reflection in \(g(\ell)\), and so on. Using \(\varphi t_a\varphi^{-1}=t_{\varphi(a)}\) and \(r\rho_\theta r=\rho_{-\theta}\):</p>
 <ul><li>\(\{\mathrm{id}\}\).</li>
@@ -241,7 +241,7 @@
 <p>Orientation-preserving and orientation-reversing isometries are never conjugate to each other, and the number of fixed points is the same for conjugate isometries.</p></div></details></div>
 
 <h3>Homework 7 (class equation, Burnside, centralizers)</h3>
-<div class="prob"><p class="q"><span class="tag">HW7 #1</span> Using the class equation, determine the number of elements in \(S_6\). (No points for writing only the number.)</p>
+<div class="prob" id="hw7-1"><p class="q"><span class="tag">HW7 #1</span> Using the class equation, determine the number of elements in \(S_6\). (No points for writing only the number.)</p>
 <details><summary>Solution</summary><div class="sol">
 <p>The classes of \(S_6\) are the 11 cycle types; the size of each is \(6!/\prod k^{m_k}m_k!\).</p>
 <div class="tablebox"><table><thead><tr><th>Cycle type</th><th>Size</th><th>Cycle type</th><th>Size</th></tr></thead><tbody>
@@ -253,10 +253,10 @@
 <tr><td></td><td></td><td>\(6\)</td><td class="num">\(720/6=120\)</td></tr>
 </tbody></table></div>
 <p>To avoid circularity on the exam, count each class directly (for example the \(\binom62=15\) transpositions, the \(\binom63\cdot2=40\) three-cycles, the \(5!=120\) six-cycles) and then add: \(|S_6|=1+15+45+15+40+120+40+90+90+144+120=720=6!\).</p></div></details></div>
-<div class="prob"><p class="q"><span class="tag">HW7 #2</span> Let \(\varphi(x)=x^n\) be the \(n\)th power map on a group \(G\). What can be said about how \(\varphi\) acts on conjugacy classes?</p>
+<div class="prob" id="hw7-2"><p class="q"><span class="tag">HW7 #2</span> Let \(\varphi(x)=x^n\) be the \(n\)th power map on a group \(G\). What can be said about how \(\varphi\) acts on conjugacy classes?</p>
 <details><summary>Solution</summary><div class="sol">
 <p>\((gxg^{-1})^n=gx^ng^{-1}\) (the inner \(g^{-1}g\) cancel). So conjugate elements have conjugate \(n\)th powers: \(\varphi(C_x)\subseteq C_{x^n}\). In fact \(\varphi(C_x)=C_{x^n}\), since any \(gx^ng^{-1}\) equals \(\varphi(gxg^{-1})\). So \(\varphi\) maps each conjugacy class <i>onto</i> a conjugacy class and induces a well-defined map on the set of classes, even though \(\varphi\) is usually not a homomorphism.</p></div></details></div>
-<div class="prob"><p class="q"><span class="tag">HW7 #3</span> How many ways to color the 6 vertices of a regular hexagon with 3 colors, up to rotations and reflections (\(D_6\))?</p>
+<div class="prob" id="hw7-3"><p class="q"><span class="tag">HW7 #3</span> How many ways to color the 6 vertices of a regular hexagon with 3 colors, up to rotations and reflections (\(D_6\))?</p>
 <details><summary>Solution</summary><div class="sol">
 <div class="tablebox"><table><thead><tr><th>Type</th><th>#</th><th>Cycles</th><th>Fixed</th><th>Total</th></tr></thead><tbody>
 <tr><td>identity</td><td class="num">1</td><td>6</td><td>\(3^6=729\)</td><td class="num">729</td></tr>
@@ -267,26 +267,26 @@
 <tr><td>reflections through two opposite edge midpoints</td><td class="num">3</td><td>3</td><td>27</td><td class="num">81</td></tr>
 </tbody></table></div>
 <p>\(\frac1{12}(729+6+18+27+243+81)=\frac{1104}{12}=\mathbf{92}\).</p></div></details></div>
-<div class="prob"><p class="q"><span class="tag">HW7 #4, #5</span> \(A\subseteq B\Rightarrow C_G(B)\le C_G(A)\); \(H\le C_G(H)\iff H\) abelian.</p>
+<div class="prob" id="hw7-45"><p class="q"><span class="tag">HW7 #4, #5</span> \(A\subseteq B\Rightarrow C_G(B)\le C_G(A)\); \(H\le C_G(H)\iff H\) abelian.</p>
 <details><summary>Solution</summary><div class="sol"><p>These are Final Practice <a href="#fp15">15</a> and <a href="#fp16">16</a>.</p></div></details></div>
 
 <!-- ================= MIDTERM ================= -->
 <h2 id="mt">The midterm, with what each answer needed</h2>
 <p>Your score: 37/56 (rewrite 39.5/51). Rubric per written part: 5 correct, 4 minor error, 3 errors, 2 reasonable attempt, 0 no credit.</p>
-<div class="prob"><p class="q"><span class="tag">W1 (10/10)</span> \(\sigma_g(x)=gxg^{-1}\). (a) Homomorphism. (b) Injective.</p>
+<div class="prob" id="mt-w1"><p class="q"><span class="tag">W1 (10/10)</span> \(\sigma_g(x)=gxg^{-1}\). (a) Homomorphism. (b) Injective.</p>
 <details><summary>Solution</summary><div class="sol"><p>(a) \(\sigma_g(xy)=gxyg^{-1}=gx(g^{-1}g)yg^{-1}=\sigma_g(x)\sigma_g(y)\). (b) If \(\sigma_g(x)=e\) then \(x=g^{-1}eg=e\), so \(\ker\sigma_g=\{e\}\) and \(\sigma_g\) is injective.</p></div></details></div>
-<div class="prob"><p class="q"><span class="tag">W2 (10/15)</span> \(H=\{(x,y):y=-x/2\}\subseteq\R\times\R\). (a) Subgroup. (b) Normal. (c) Describe \(G/H\) and its operation geometrically. <span class="pill hot">(c) was blank</span></p>
+<div class="prob" id="mt-w2"><p class="q"><span class="tag">W2 (10/15)</span> \(H=\{(x,y):y=-x/2\}\subseteq\R\times\R\). (a) Subgroup. (b) Normal. (c) Describe \(G/H\) and its operation geometrically. <span class="pill hot">(c) was blank</span></p>
 <details><summary>Solution</summary><div class="sol">
 <p>(a) \(H\ne\emptyset\) since \((0,0)\in H\). If \((x,-\frac x2),(x',-\frac{x'}2)\in H\) then \((x,-\frac x2)-(x',-\frac{x'}2)=(x-x',-\frac{x-x'}2)\in H\). (b) \(\R\times\R\) is abelian: \((a,b)+(x,y)-(a,b)=(x,y)\in H\). (c) The elements of \(G/H\) are the cosets \((a,b)+H\): the lines of slope \(-\frac12\), one through each point. Two points give the same coset iff they lie on the same such line. The operation is \([(a,b)]+[(a',b')]=[(a+a',b+b')]\): add a point of one line to a point of the other and take the parallel line through the sum; in terms of \(y\)-intercepts \(c=b+\frac a2\), the intercepts add. So \(G/H\cong\R\).</p></div></details></div>
-<div class="prob"><p class="q"><span class="tag">W3 (2/5)</span> \(\varphi:G\to H\), \(|G|=21\), \(|H|=15\), \(\varphi\) not trivial. Determine \(|\ker\varphi|\) with proof.</p>
+<div class="prob" id="mt-w3"><p class="q"><span class="tag">W3 (2/5)</span> \(\varphi:G\to H\), \(|G|=21\), \(|H|=15\), \(\varphi\) not trivial. Determine \(|\ker\varphi|\) with proof.</p>
 <details><summary>Solution</summary><div class="sol"><p>\(|\im\varphi|\) divides 21 (First Isomorphism Theorem: \(|G|=|\ker\varphi||\im\varphi|\)) and divides 15 (Lagrange in \(H\)), so it divides 3. It is not 1. So \(|\im\varphi|=3\) and \(|\ker\varphi|=7\).</p></div></details></div>
-<div class="prob"><p class="q"><span class="tag">W4 (2/5)</span> \(f(x)=x^2\) is a homomorphism iff \(G\) is abelian.</p>
+<div class="prob" id="mt-w4"><p class="q"><span class="tag">W4 (2/5)</span> \(f(x)=x^2\) is a homomorphism iff \(G\) is abelian.</p>
 <details><summary>Solution</summary><div class="sol"><p>See the model answer in <a href="index.html#repair">Midterm repairs</a>: \((\Leftarrow)\) \((ab)^2=abab=aabb\) using \(ba=ab\). \((\Rightarrow)\) \(abab=aabb\), cancel \(a\) on the left and \(b\) on the right.</p></div></details></div>
-<div class="prob"><p class="q"><span class="tag">MC (4/6)</span> 5. \(|G|=35\): orders of proper nontrivial subgroups. 6. \(8\Z\cap6\Z\). 7. Order of \((3,(1\,2\,5)(3\,4))\) in \(\Z_6\times S_5\).</p>
+<div class="prob" id="mt-mc"><p class="q"><span class="tag">MC (4/6)</span> 5. \(|G|=35\): orders of proper nontrivial subgroups. 6. \(8\Z\cap6\Z\). 7. Order of \((3,(1\,2\,5)(3\,4))\) in \(\Z_6\times S_5\).</p>
 <details><summary>Answers</summary><div class="sol"><p>5. (b) 5, 7: divisors of 35 other than 1 and 35. 6. (c) \(24\Z\): \(\lcm(8,6)=24\). 7. (c) 6: \(|3|=2\) in \(\Z_6\), \(|(1\,2\,5)(3\,4)|=\lcm(3,2)=6\), and \(\lcm(2,6)=6\).</p></div></details></div>
-<div class="prob"><p class="q"><span class="tag">T/F (9/10)</span> (a) \(6\Z\subseteq4\Z\). (b) \(\varphi\) surjective and \(\ord(a)=5\) imply \(\ord(\varphi(a))=5\). (c) \(\sigma=(1\,6)(3\,5\,4)\), \(\tau=(1\,3\,6)\): \(\sigma\tau\sigma^{-1}=(1\,5\,6)\). (d) \(aH\cap bH\ne\emptyset\Rightarrow aH=bH\). (e) \(A\mapsto A^{-1}\) is a homomorphism on \(\SL_4(\R)\).</p>
+<div class="prob" id="mt-tf"><p class="q"><span class="tag">T/F (9/10)</span> (a) \(6\Z\subseteq4\Z\). (b) \(\varphi\) surjective and \(\ord(a)=5\) imply \(\ord(\varphi(a))=5\). (c) \(\sigma=(1\,6)(3\,5\,4)\), \(\tau=(1\,3\,6)\): \(\sigma\tau\sigma^{-1}=(1\,5\,6)\). (d) \(aH\cap bH\ne\emptyset\Rightarrow aH=bH\). (e) \(A\mapsto A^{-1}\) is a homomorphism on \(\SL_4(\R)\).</p>
 <details><summary>Answers with the one-line reasons</summary><div class="sol"><p>(a) F: \(6\in6\Z\) but \(6\notin4\Z\). (b) F: \(\ord(\varphi(a))\) divides 5, so it may be 1; e.g. \(G\to\{e\}\). (c) F: \(\sigma\tau\sigma^{-1}=(\sigma(1)\,\sigma(3)\,\sigma(6))=(6\,5\,1)=(1\,6\,5)\). (d) T: cosets partition \(G\). (e) F: \((AB)^{-1}=B^{-1}A^{-1}\), which differs from \(A^{-1}B^{-1}\) when \(A,B\) do not commute.</p></div></details></div>
-<div class="prob"><p class="q"><span class="tag">Extra credit (0/5)</span> Let \(a,b\) be non-identity elements of different orders in a group \(G\) of order 55. Prove that the only subgroup containing both is \(G\).</p>
+<div class="prob" id="mt-ec"><p class="q"><span class="tag">Extra credit (0/5)</span> Let \(a,b\) be non-identity elements of different orders in a group \(G\) of order 55. Prove that the only subgroup containing both is \(G\).</p>
 <details><summary>Solution</summary><div class="sol"><p>By Lagrange \(|a|,|b|\in\{5,11,55\}\) (not 1), and they differ. Let \(K\le G\) contain \(a\) and \(b\). Then \(\langle a\rangle,\langle b\rangle\le K\), so \(|a|\) and \(|b|\) divide \(|K|\), hence \(\lcm(|a|,|b|)\) divides \(|K|\). Two different numbers from \(\{5,11,55\}\) always have lcm 55. So \(55\) divides \(|K|\le55\), and \(K=G\).</p></div></details></div>
 
 <!-- ================= TF ================= -->

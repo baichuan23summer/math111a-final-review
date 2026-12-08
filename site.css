@@ -232,3 +232,27 @@ table.mini td,table.mini th{padding:.1rem .5rem}
 .sol ol,.sol ul{margin:.15rem 0 .2rem;padding-left:1.2rem}
 .prob[id],.box[id]{scroll-margin-top:4.6rem}
 h2{scroll-margin-top:4.4rem}
+
+/* notes: plain-words gloss under a definition or theorem */
+.pw{display:block;margin:.14rem 0 .06rem;padding-left:.5rem;border-left:2px solid var(--hair);color:var(--muted);font-size:.95em}
+.pw::before{content:"In plain words. ";font-variant:small-caps;letter-spacing:.03em;color:var(--c-note);font-weight:600}
+.thm .b details{margin-top:.15rem}
+.thm .b table.mini{margin:.25rem 0}
+
+/* question bank */
+.bq{margin:.2rem 0 .65rem;padding-bottom:.45rem;border-bottom:1px dotted var(--hair);scroll-margin-top:4.6rem}
+.bqh{display:flex;flex-wrap:wrap;align-items:baseline;gap:.1rem .6rem;break-after:avoid}
+.bqh .rk{font-weight:700;color:var(--navy);font-size:1.05rem;text-decoration:none;font-variant-numeric:tabular-nums}
+.bqh .bsrc{font-weight:600}
+.bqh .meta{font-size:.82rem;color:var(--c-soft)}
+.bqh .can{margin-left:auto;font-size:.82rem;color:var(--c-note);cursor:pointer;white-space:nowrap;user-select:none}
+.bqh .can input{width:.9rem;height:.9rem;accent-color:var(--navy);vertical-align:-.12em;margin:0 .3rem 0 0}
+.bq .q{margin:.15rem 0}
+a.pill{text-decoration:none}
+.tierp{font-size:.92rem;color:var(--muted)}
+.tierp .meta{color:var(--c-note);font-style:italic}
+.wrap>.tierp{column-span:all;margin:.1rem 0 .4rem}
+.covmap td.num a{font-weight:600;color:var(--navy);text-decoration:none}
+.covmap tr.catrow a{color:inherit;text-decoration:none}
+/* narrow screens: a table outside a .tablebox scrolls sideways on its own instead of widening the page */
+@media (max-width:720px){ :not(.tablebox)>table{display:block;overflow-x:auto;max-width:100%} }

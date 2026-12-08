@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Math 111A Question Bank</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]']], macros: {
+  Z:'\\mathbb{Z}', R:'\\mathbb{R}', C:'\\mathbb{C}', Q:'\\mathbb{Q}', nsg:'\\trianglelefteq',
+  Stab:'\\operatorname{Stab}', Orb:'\\operatorname{Orb}', Aut:'\\operatorname{Aut}', Inn:'\\operatorname{Inn}',
+  Isom:'\\operatorname{Isom}', lcm:'\\operatorname{lcm}', ord:'\\operatorname{ord}', im:'\\operatorname{im}',
+  Sym:'\\operatorname{Sym}', GL:'\\mathrm{GL}', SL:'\\mathrm{SL}', SO:'\\mathrm{SO}', Or:'\\mathrm{O}' } },
+  svg: { fontCache: 'global' } };
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.min.js"></script>
+<link rel="stylesheet" href="site.css?v=60d3c278">
+</head>
+<body>
+<nav class="bar" aria-label="Sections"><div class="in tabs"><a class="tab" href="index.html">Review guide</a><a class="tab" href="lastweeks.html">Last lectures</a><a class="tab" href="essentials.html">Question types</a><a class="tab on" href="bank.html">Question bank</a><a class="tab" href="practice.html">Practice &amp; solutions</a><a class="tab" href="notes.html">Course notes</a><a class="tab" href="viz.html">Visualizations</a></div><div class="in">
+<a href="#how">How it is ranked</a><a href="#list">Ranked list</a><a href="#t1">Tier 1</a><a href="#t2">Tier 2</a><a href="#t3">Tier 3</a></div></nav>
+
+<div class="wrap">
+<header class="top">
+  <div class="rule" aria-hidden="true"></div>
+  <div class="titleline"><h1>MATH 111A<span class="sp"></span>Question bank, ranked</h1><span class="term">92 questions · every one solved</span></div>
+  <p class="sub">Every Final Practice problem, every homework problem, the midterm, and the proofs worth knowing, in the order they are worth doing.</p>
+  <p class="src">Contents: all 25 Final Practice Problems; every problem of Homework 1–7, bonus problems included; the midterm; three Midterm Practice problems; and ten lecture proofs. Each entry shows its rank, where it comes from, the <a href="essentials.html">question type</a> it belongs to, a time estimate, and one line on why it sits where it does. Solutions are hidden until you open them. Official solutions exist on Canvas for Homework 1–5 and the Midterm Practice Problems; every solution on this page was written for this site (HW5 #1–2 follow the posted ones), so if one disagrees with a posted solution, check both.</p>
+</header>
+<div class="tools"><button type="button" id="openAll">Show all solutions</button><button type="button" id="closeAll">Hide all solutions</button></div>
+
+<h2 id="how">How the ranking was made</h2>
+<p>The ranking is a judgment, not an announcement from the instructor. It uses four pieces of evidence, in this order.</p>
+<ol class="steps">
+<li><b>The practice sheet is the best predictor.</b> On the midterm, all four written problems were homework or practice-sheet problems with the numbers changed. So the 25 Final Practice Problems come first, post-midterm ones ahead of pre-midterm ones (the sheet is 16 to 9 in favour of post-midterm material).</li>
+<li><b>Recent and unpractised material ranks higher.</b> The Sylow theorems and \(p\)-groups (Lectures 13–14) were never on a homework, and part of that material is marked in the notes "not stated in class but valid on final". Burnside's Lemma and the class equation had one homework each.</li>
+<li><b>Problems that already cost points rank higher.</b> The three written midterm problems that lost points are in the first tier, because a similar problem can be asked again.</li>
+<li><b>Short proofs from lecture are fair game.</b> The course description says the emphasis is on proof writing, so the ten proofs most likely to be asked for (or needed inside another answer) are ranked alongside the problems.</li>
+</ol>
+<div class="callout"><p><b>How to use it.</b> Work down the list on paper. For each problem: read it, write a full answer, then open the solution and compare line by line, especially the sentences that cite a theorem. Tick it only when your answer would get full credit. If time is short, finish Tier 1 and stop. <span class="progress">Done: <b data-tally="bk-"></b></span></p></div>
+
+<h2 id="list">The ranked list</h2>
+<p>Click a rank to jump to the problem. "Type" links to the method card for that kind of question.</p>
+<div class="tablebox"><table class="covmap"><thead><tr><th>Rank</th><th>Question</th><th>Source</th><th>Type</th><th>Min</th></tr></thead><tbody>
+<tr class="catrow"><td colspan="5"><a href="#t1">Tier 1 · Do these first</a></td></tr>
+<tr><td class="num"><a href="#fp22">1</a></td><td>Sylow orders and the possible number of Sylow subgroups, six orders</td><td>Final Practice 22</td><td><a class="pill info" href="essentials.html#S1">S1</a></td><td class="num">12</td></tr>
+<tr><td class="num"><a href="#fp23">2</a></td><td>No group of order 20 is simple</td><td>Final Practice 23</td><td><a class="pill info" href="essentials.html#S2">S2</a></td><td class="num">5</td></tr>
+<tr><td class="num"><a href="#fp14">3</a></td><td>Class equation of a non-abelian group of order 21</td><td>Final Practice 14</td><td><a class="pill info" href="essentials.html#C1">C1</a></td><td class="num">8</td></tr>
+<tr><td class="num"><a href="#fp21">4</a></td><td>Order 18, a class of size 6: find the order of \(x\)</td><td>Final Practice 21</td><td><a class="pill info" href="essentials.html#C2">C2</a></td><td class="num">4</td></tr>
+<tr><td class="num"><a href="#fp18">5</a></td><td>Colorings of a cube's faces with 2 colors</td><td>Final Practice 18</td><td><a class="pill info" href="essentials.html#B1">B1</a></td><td class="num">10</td></tr>
+<tr><td class="num"><a href="#hw7-3">6</a></td><td>Colorings of a hexagon with 3 colors under the dihedral group</td><td>HW7 #3</td><td><a class="pill info" href="essentials.html#B1">B1</a></td><td class="num">8</td></tr>
+<tr><td class="num"><a href="#fp1">7</a></td><td>Write four isometries as \(t_a\rho_\theta\) or \(t_a\rho_\theta r\)</td><td>Final Practice 1</td><td><a class="pill info" href="essentials.html#I1">I1</a></td><td class="num">14</td></tr>
+<tr><td class="num"><a href="#fp2">8</a></td><td>Fixed points of \(t_{(2,2)}\rho_{\pi/2}r\)</td><td>Final Practice 2</td><td><a class="pill info" href="essentials.html#I2">I2</a></td><td class="num">5</td></tr>
+<tr><td class="num"><a href="#fp11">9</a></td><td>Kernel of the action of \(D_{4}\) on the two diagonals</td><td>Final Practice 11</td><td><a class="pill info" href="essentials.html#A1">A1</a></td><td class="num">6</td></tr>
+<tr><td class="num"><a href="#fp12">10</a></td><td>\(S_{4}\) acting on 2-element subsets: transitive, stabilizer</td><td>Final Practice 12</td><td><a class="pill info" href="essentials.html#A1">A1</a></td><td class="num">6</td></tr>
+<tr><td class="num"><a href="#fp17">11</a></td><td>Centralizer of (123)(45) in \(S_{6}\)</td><td>Final Practice 17</td><td><a class="pill info" href="essentials.html#C3">C3</a></td><td class="num">5</td></tr>
+<tr><td class="num"><a href="#hw6-3">12</a></td><td>Order 12 with a class of size 4: the center is trivial</td><td>HW6 #3</td><td><a class="pill info" href="essentials.html#C2">C2</a></td><td class="num">5</td></tr>
+<tr><td class="num"><a href="#fp10">13</a></td><td>\(\Stab(g\cdot x)\)​\({}=g\Stab(x)g^{-1}\)</td><td>Final Practice 10</td><td><a class="pill info" href="essentials.html#A3">A3</a></td><td class="num">5</td></tr>
+<tr><td class="num"><a href="#fp13">14</a></td><td>Order 35 acting on 19 points (false as printed)</td><td>Final Practice 13</td><td><a class="pill info" href="essentials.html#A2">A2</a></td><td class="num">8</td></tr>
+<tr><td class="num"><a href="#fp4">15</a></td><td>\(G/Z(G)\) cyclic implies \(G\) abelian</td><td>Final Practice 4</td><td><a class="pill info" href="essentials.html#P2">P2</a></td><td class="num">6</td></tr>
+<tr><td class="num"><a href="#fp20">16</a></td><td>\(\GL_2(\R)/\SL_2(\R)\)​\({}\cong\R^\times\)</td><td>Final Practice 20</td><td><a class="pill info" href="essentials.html#P1">P1</a></td><td class="num">4</td></tr>
+<tr><td class="num"><a href="#fp6">17</a></td><td>Matrices with positive determinant: normal, index 2</td><td>Final Practice 6</td><td><a class="pill info" href="essentials.html#P1">P1</a></td><td class="num">5</td></tr>
+<tr><td class="num"><a href="#fp19">18</a></td><td>No nontrivial homomorphism \(\Z_m\to\Z_n\) when \(\gcd(m,n)=1\)</td><td>Final Practice 19</td><td><a class="pill info" href="essentials.html#P4">P4</a></td><td class="num">4</td></tr>
+<tr><td class="num"><a href="#mt-w3">19</a></td><td>Midterm written 3: \(|G|=21\), \(|H|=15\), order of the kernel</td><td>Midterm</td><td><a class="pill info" href="essentials.html#P4">P4</a></td><td class="num">5</td></tr>
+<tr><td class="num"><a href="#mt-w4">20</a></td><td>Midterm written 4: \(x\mapsto x^2\) is a homomorphism iff \(G\) is abelian</td><td>Midterm</td><td><a class="pill info" href="essentials.html#P2">P2</a></td><td class="num">6</td></tr>
+<tr><td class="num"><a href="#mt-w2">21</a></td><td>Midterm written 2: a line in \(\R\times\R\) is a normal subgroup; describe the quotient</td><td>Midterm</td><td><a class="pill info" href="essentials.html#P1">P1</a></td><td class="num">10</td></tr>
+<tr><td class="num"><a href="#fp24">22</a></td><td>Order 231: the Sylow 11-subgroup is central</td><td>Final Practice 24</td><td><a class="pill info" href="essentials.html#S3">S3</a></td><td class="num">10</td></tr>
+<tr><td class="num"><a href="#fp25">23</a></td><td>How many possible isomorphism classes for orders 40, 90, 17</td><td>Final Practice 25</td><td><a class="pill info" href="essentials.html#S2">S2</a></td><td class="num">8</td></tr>
+<tr><td class="num"><a href="#pf-os">24</a></td><td>Prove the Orbit-Stabilizer Theorem</td><td>Lecture 12</td><td><span class="pill">proof</span></td><td class="num">8</td></tr>
+<tr><td class="num"><a href="#pf-pcenter">25</a></td><td>Prove: center of a \(p\)-group is nontrivial; order \(p^2\) is abelian</td><td>Lectures 13-14</td><td><span class="pill">proof</span></td><td class="num">8</td></tr>
+<tr><td class="num"><a href="#pf-ord6">26</a></td><td>Prove: a group of order 6 is \(C_6\) or \(S_3\)</td><td>Lecture 14</td><td><span class="pill">proof</span></td><td class="num">10</td></tr>
+<tr class="catrow"><td colspan="5"><a href="#t2">Tier 2 · Then these</a></td></tr>
+<tr><td class="num"><a href="#fp3">27</a></td><td>Normal subgroups with trivial intersection commute elementwise</td><td>Final Practice 3</td><td><a class="pill info" href="essentials.html#P2">P2</a></td><td class="num">5</td></tr>
+<tr><td class="num"><a href="#fp5">28</a></td><td>The commutator subgroup \(G'\) is normal and \(G/G'\) is abelian</td><td>Final Practice 5</td><td><a class="pill info" href="essentials.html#P2">P2</a></td><td class="num">10</td></tr>
+<tr><td class="num"><a href="#fp7">29</a></td><td>Find \(\Aut(\Z)\)</td><td>Final Practice 7</td><td><a class="pill info" href="essentials.html#P3">P3</a></td><td class="num">4</td></tr>
+<tr><td class="num"><a href="#fp9">30</a></td><td>Determine \(\Aut(\Z_n)\)</td><td>Final Practice 9</td><td><a class="pill info" href="essentials.html#P3">P3</a></td><td class="num">7</td></tr>
+<tr><td class="num"><a href="#fp8">31</a></td><td>\(\Inn(G)\nsg\Aut(G)\) and \(G/Z(G)\)​\({}\cong\Inn(G)\)</td><td>Final Practice 8</td><td><a class="pill info" href="essentials.html#P3">P3</a></td><td class="num">9</td></tr>
+<tr><td class="num"><a href="#fp15">32</a></td><td>\(A\subseteq B\) implies \(C_G(B)\le C_G(A)\)</td><td>Final Practice 15</td><td><a class="pill info" href="essentials.html#C2">C2</a></td><td class="num">4</td></tr>
+<tr><td class="num"><a href="#fp16">33</a></td><td>\(H\le C_G(H)\) iff \(H\) is abelian</td><td>Final Practice 16</td><td><a class="pill info" href="essentials.html#C2">C2</a></td><td class="num">4</td></tr>
+<tr><td class="num"><a href="#hw5-1">34</a></td><td>Rotation about \((1,1)\) and reflection in \(x=1\) as \(t_a\rho_\theta\) or \(t_a\rho_\theta r\)</td><td>HW5 #1</td><td><a class="pill info" href="essentials.html#I1">I1</a></td><td class="num">8</td></tr>
+<tr><td class="num"><a href="#hw6-1">35</a></td><td>\(D_{4}\) on the vertices and on the 2-element subsets of a square</td><td>HW6 #1</td><td><a class="pill info" href="essentials.html#A1">A1</a></td><td class="num">8</td></tr>
+<tr><td class="num"><a href="#hw6-2">36</a></td><td>Order of the rotation group of a cube by the counting formula</td><td>HW6 #2 (= HW5 #3)</td><td><a class="pill info" href="essentials.html#A2">A2</a></td><td class="num">3</td></tr>
+<tr><td class="num"><a href="#hw6-4">37</a></td><td>Order 21 with a class of size 3: order of \(x\)</td><td>HW6 #4</td><td><a class="pill info" href="essentials.html#C2">C2</a></td><td class="num">3</td></tr>
+<tr><td class="num"><a href="#hw6-5">38</a></td><td>Conjugacy classes of \(\Isom(\R^2)\)</td><td>HW6 #5</td><td><a class="pill info" href="essentials.html#I2">I2</a></td><td class="num">8</td></tr>
+<tr><td class="num"><a href="#hw7-1">39</a></td><td>The class equation of \(S_{6}\)</td><td>HW7 #1</td><td><a class="pill info" href="essentials.html#C3">C3</a></td><td class="num">10</td></tr>
+<tr><td class="num"><a href="#hw7-2">40</a></td><td>The n-th power map and conjugacy classes</td><td>HW7 #2</td><td><a class="pill info" href="essentials.html#C2">C2</a></td><td class="num">4</td></tr>
+<tr><td class="num"><a href="#hw5-4">41</a></td><td>Centers of \(\Or(n)\) and \(\SO(n)\); \(\Or(n)\)​\({}\cong\SO(n)\times\Z_2\) iff \(n\) is odd</td><td>HW5 #4</td><td><a class="pill info" href="essentials.html#P1">P1</a></td><td class="num">12</td></tr>
+<tr><td class="num"><a href="#hw5-2">42</a></td><td>Normal form \(x^ay^b\) in \(D_n\); rotations and reflections</td><td>HW5 #2</td><td><a class="pill info" href="essentials.html#I1">I1</a></td><td class="num">10</td></tr>
+<tr><td class="num"><a href="#pf-sylow">43</a></td><td>State the Sylow theorems; prove \(n_p=1\) iff normal, and that an element of order \(p\) exists</td><td>Lecture 14</td><td><span class="pill">proof</span></td><td class="num">8</td></tr>
+<tr><td class="num"><a href="#pf-burnside">44</a></td><td>State and prove Burnside's Lemma</td><td>Lecture 12</td><td><span class="pill">proof</span></td><td class="num">7</td></tr>
+<tr><td class="num"><a href="#pf-lagrange">45</a></td><td>State and prove Lagrange's Theorem</td><td>Lecture 6</td><td><span class="pill">proof</span></td><td class="num">7</td></tr>
+<tr><td class="num"><a href="#pf-fit">46</a></td><td>State and prove the First Isomorphism Theorem</td><td>Lecture 8</td><td><span class="pill">proof</span></td><td class="num">8</td></tr>
+<tr><td class="num"><a href="#pf-quot">47</a></td><td>Why coset multiplication is well defined exactly when \(N\) is normal</td><td>Lecture 7</td><td><span class="pill">proof</span></td><td class="num">6</td></tr>
+<tr><td class="num"><a href="#pf-cayley">48</a></td><td>Prove Cayley's Theorem</td><td>Lecture 13</td><td><span class="pill">proof</span></td><td class="num">5</td></tr>
+<tr><td class="num"><a href="#pf-conjsn">49</a></td><td>Prove the relabeling rule for conjugation in \(S_n\)</td><td>Lecture 13</td><td><span class="pill">proof</span></td><td class="num">5</td></tr>
+<tr><td class="num"><a href="#mt-ec">50</a></td><td>Midterm extra credit: order 55, a subgroup containing two elements of different orders</td><td>Midterm</td><td><a class="pill info" href="essentials.html#P4">P4</a></td><td class="num">5</td></tr>
+<tr><td class="num"><a href="#mt-tf">51</a></td><td>Midterm true/false, with the one-line reasons</td><td>Midterm</td><td><a class="pill info" href="essentials.html#F1">F1</a></td><td class="num">6</td></tr>
+<tr><td class="num"><a href="#mt-mc">52</a></td><td>Midterm multiple choice</td><td>Midterm</td><td><a class="pill info" href="essentials.html#F1">F1</a></td><td class="num">4</td></tr>
+<tr><td class="num"><a href="#mt-w1">53</a></td><td>Midterm written 1: conjugation is an injective homomorphism</td><td>Midterm</td><td><a class="pill info" href="essentials.html#P3">P3</a></td><td class="num">5</td></tr>
+<tr><td class="num"><a href="#hw4-1">54</a></td><td>A group of order \(p^k\) has an element of order \(p\)</td><td>HW4 #1</td><td><a class="pill info" href="essentials.html#S2">S2</a></td><td class="num">4</td></tr>
+<tr><td class="num"><a href="#hw4-2">55</a></td><td>Index 2 implies normal; index 3 does not</td><td>HW4 #2</td><td><a class="pill info" href="essentials.html#P1">P1</a></td><td class="num">5</td></tr>
+<tr><td class="num"><a href="#hw3-6">56</a></td><td>\(|G|=18\), \(|H|=15\): order of the kernel</td><td>HW3 #6</td><td><a class="pill info" href="essentials.html#P4">P4</a></td><td class="num">4</td></tr>
+<tr><td class="num"><a href="#hw3-7">57</a></td><td>A group of order 35 has elements of order 5 and 7</td><td>HW3 #7</td><td><a class="pill info" href="essentials.html#S2">S2</a></td><td class="num">6</td></tr>
+<tr><td class="num"><a href="#hw4-4">58</a></td><td>\(D_{10}/\{e,x^5\}\)​\({}\cong D_5\); is \(D_{10}\)​\({}\cong D_5\times H\)?</td><td>HW4 #4</td><td><a class="pill info" href="essentials.html#P1">P1</a></td><td class="num">12</td></tr>
+<tr><td class="num"><a href="#hw4-7">59</a></td><td>Upper triangular matrices: three subsets, subgroup? normal? quotient?</td><td>HW4 #7</td><td><a class="pill info" href="essentials.html#P1">P1</a></td><td class="num">10</td></tr>
+<tr><td class="num"><a href="#hw4-6">60</a></td><td>Cosets of \(\{\pm1,\pm i\}\) in \(\C^\times\) and the quotient</td><td>HW4 #6</td><td><a class="pill info" href="essentials.html#P1">P1</a></td><td class="num">6</td></tr>
+<tr><td class="num"><a href="#hw3-8">61</a></td><td>The center of \(\GL_n(\R)\)</td><td>HW3 #8</td><td><a class="pill info" href="essentials.html#C1">C1</a></td><td class="num">10</td></tr>
+<tr><td class="num"><a href="#hw3-9">62</a></td><td>When is \(x\mapsto x^2\) an automorphism?</td><td>HW3 #9</td><td><a class="pill info" href="essentials.html#P3">P3</a></td><td class="num">6</td></tr>
+<tr><td class="num"><a href="#hw2-3">63</a></td><td>\(G\) abelian iff \((ab)^2=a^2b^2\)</td><td>HW2 #3</td><td><a class="pill info" href="essentials.html#P2">P2</a></td><td class="num">4</td></tr>
+<tr class="catrow"><td colspan="5"><a href="#t3">Tier 3 · For completeness</a></td></tr>
+<tr><td class="num"><a href="#hw4-5">64</a></td><td>Center of a product group</td><td>HW4 #5</td><td><a class="pill info" href="essentials.html#P2">P2</a></td><td class="num">4</td></tr>
+<tr><td class="num"><a href="#hw4-8">65</a></td><td>\(\Aut(G)\) is a subgroup of \(\Sym(G)\)</td><td>HW4 #8</td><td><a class="pill info" href="essentials.html#P3">P3</a></td><td class="num">5</td></tr>
+<tr><td class="num"><a href="#hw4-3">66</a></td><td>Squares modulo 4 and modulo 8</td><td>HW4 #3</td><td><span class="pill">basics</span></td><td class="num">3</td></tr>
+<tr><td class="num"><a href="#hw3-1">67</a></td><td>Elements of order 2 in \(S_{4}\)</td><td>HW3 #1</td><td><a class="pill info" href="essentials.html#C3">C3</a></td><td class="num">3</td></tr>
+<tr><td class="num"><a href="#hw3-2">68</a></td><td>\(\gcd(123,321)\) and the subgroups it gives</td><td>HW3 #2</td><td><span class="pill">basics</span></td><td class="num">8</td></tr>
+<tr><td class="num"><a href="#hw3-3">69</a></td><td>\(A\mapsto a^2\) on upper triangular matrices: kernel and image</td><td>HW3 #3</td><td><a class="pill info" href="essentials.html#P1">P1</a></td><td class="num">5</td></tr>
+<tr><td class="num"><a href="#hw3-4">70</a></td><td>\(ab\) and \(ba\) are conjugate</td><td>HW3 #4</td><td><a class="pill info" href="essentials.html#C2">C2</a></td><td class="num">2</td></tr>
+<tr><td class="num"><a href="#hw3-5">71</a></td><td>Conjugacy is an equivalence relation</td><td>HW3 #5</td><td><a class="pill info" href="essentials.html#C2">C2</a></td><td class="num">4</td></tr>
+<tr><td class="num"><a href="#hw2-8">72</a></td><td>Every subgroup of a cyclic group is cyclic</td><td>HW2 #8</td><td><span class="pill">basics</span></td><td class="num">7</td></tr>
+<tr><td class="num"><a href="#hw2-9">73</a></td><td>The kernel is a subgroup</td><td>HW2 #9</td><td><a class="pill info" href="essentials.html#P1">P1</a></td><td class="num">3</td></tr>
+<tr><td class="num"><a href="#hw2-10">74</a></td><td>\(x\mapsto e^{ix}\): homomorphism, kernel, image</td><td>HW2 #10</td><td><a class="pill info" href="essentials.html#P1">P1</a></td><td class="num">4</td></tr>
+<tr><td class="num"><a href="#hw2-4">75</a></td><td>The intersection of two subgroups is a subgroup</td><td>HW2 #4</td><td><span class="pill">basics</span></td><td class="num">3</td></tr>
+<tr><td class="num"><a href="#hw2-5">76</a></td><td>A union of subgroups that is not a subgroup</td><td>HW2 #5</td><td><span class="pill">basics</span></td><td class="num">2</td></tr>
+<tr><td class="num"><a href="#hw2-6">77</a></td><td>Abelian subgroup of a non-abelian group</td><td>HW2 #6</td><td><span class="pill">basics</span></td><td class="num">2</td></tr>
+<tr><td class="num"><a href="#hw2-7">78</a></td><td>A subgroup of a subgroup is a subgroup</td><td>HW2 #7</td><td><span class="pill">basics</span></td><td class="num">3</td></tr>
+<tr><td class="num"><a href="#hw2-1">79</a></td><td>A Cayley table on four elements</td><td>HW2 #1</td><td><span class="pill">basics</span></td><td class="num">6</td></tr>
+<tr><td class="num"><a href="#hw2-2">80</a></td><td>\((\Z,\#)\) with \(a\#b=a+b+1\) is a group</td><td>HW2 #2</td><td><span class="pill">basics</span></td><td class="num">5</td></tr>
+<tr><td class="num"><a href="#hw1-1">81</a></td><td>\(AB\) symmetric iff \(A\) and \(B\) commute</td><td>HW1 #1</td><td><span class="pill">basics</span></td><td class="num">3</td></tr>
+<tr><td class="num"><a href="#hw1-2">82</a></td><td>Products of cycles in \(S_{9}\)</td><td>HW1 #2</td><td><a class="pill info" href="essentials.html#C3">C3</a></td><td class="num">8</td></tr>
+<tr><td class="num"><a href="#hw1-3">83</a></td><td>Two-row notation to disjoint cycles</td><td>HW1 #3</td><td><a class="pill info" href="essentials.html#C3">C3</a></td><td class="num">4</td></tr>
+<tr><td class="num"><a href="#hw1-4">84</a></td><td>Multiplication table of \(S_{3}\)</td><td>HW1 #4</td><td><span class="pill">basics</span></td><td class="num">10</td></tr>
+<tr><td class="num"><a href="#hw1-5">85</a></td><td>Solving equations in a group</td><td>HW1 #5</td><td><span class="pill">basics</span></td><td class="num">4</td></tr>
+<tr><td class="num"><a href="#hw1-6">86</a></td><td>Subgroup or not, three examples</td><td>HW1 #6</td><td><span class="pill">basics</span></td><td class="num">4</td></tr>
+<tr><td class="num"><a href="#mp-1">87</a></td><td>Is \((\R,*)\) a group? Three operations</td><td>Midterm practice 1</td><td><span class="pill">basics</span></td><td class="num">8</td></tr>
+<tr><td class="num"><a href="#mp-4">88</a></td><td>Even order implies an element of order 2</td><td>Midterm practice 4</td><td><span class="pill">basics</span></td><td class="num">4</td></tr>
+<tr><td class="num"><a href="#mp-16">89</a></td><td>Elements of orders \(k\) and \(m\): \(\lcm(k,m)\) divides \(|G|\)</td><td>Midterm practice 16</td><td><a class="pill info" href="essentials.html#P4">P4</a></td><td class="num">3</td></tr>
+<tr><td class="num"><a href="#hw4-9">90</a></td><td>Bonus: the game \((a,b)\to(a+b,b)\) or \((a,a+b)\)</td><td>HW4 bonus</td><td><span class="pill">basics</span></td><td class="num">8</td></tr>
+<tr><td class="num"><a href="#hw4-10">91</a></td><td>Bonus: do double cosets partition \(G\)?</td><td>HW4 bonus</td><td><span class="pill">basics</span></td><td class="num">5</td></tr>
+<tr><td class="num"><a href="#hw5-5">92</a></td><td>Bonus: \(\Isom(\R^n)\)​\({}\cong\R^n\rtimes\Or(n)\)</td><td>HW5 bonus</td><td><a class="pill info" href="essentials.html#I1">I1</a></td><td class="num">12</td></tr>
+</tbody></table></div>
+
+<h3 id="t1">Tier 1 · Do these first</h3>
+<p class="tierp">On the Final Practice sheet and from the last lectures, or the exact problems that lost points on the midterm. If time is short, stop after this tier. <span class="meta">26 questions, about 3.1 hours.</span></p>
+<div class="bq" id="fp22"><div class="bqh"><a class="rk" href="#list">#1</a><span class="bsrc">Final Practice 22</span><a class="pill info" href="essentials.html#S1">S1</a><span class="meta">≈ 12 min</span><label class="can"><input type="checkbox" data-keep="bk-fp22">done</label></div><span class="why">Six parts on the practice sheet, never on a homework, and every other Sylow problem starts with this table.</span>
+<p class="q">Determine the size of the Sylow \(p\)-subgroups and the number of Sylow \(p\)-subgroups for groups of order (a) 10 (b) 32 (c) 90 (d) 84 (e) 17 (f) 50.</p>
+<details><summary>Solution</summary><div class="sol">
+<p>Write \(|G|=p^km\), \(p\nmid m\). By Sylow I a Sylow \(p\)-subgroup (order \(p^k\)) exists; by Sylow III \(n_p\mid m\) and \(n_p\equiv1\pmod p\).</p>
+<div class="tablebox"><table><thead><tr><th>\(|G|\)</th><th>\(p\)</th><th>Sylow order</th><th>\(m\) and its divisors</th><th>Possible \(n_p\)</th></tr></thead><tbody>
+<tr><td>(a) \(10=2\cdot5\)</td><td>2</td><td>2</td><td>5: 1, 5</td><td>1 or 5</td></tr>
+<tr><td></td><td>5</td><td>5</td><td>2: 1, 2</td><td>1</td></tr>
+<tr><td>(b) \(32=2^5\)</td><td>2</td><td>32 (all of \(G\))</td><td>1</td><td>1</td></tr>
+<tr><td>(c) \(90\)​\({}=2\cdot3^2\cdot5\)</td><td>2</td><td>2</td><td>45: 1, 3, 5, 9, 15, 45</td><td>1, 3, 5, 9, 15 or 45</td></tr>
+<tr><td></td><td>3</td><td>9</td><td>10: 1, 2, 5, 10</td><td>1 or 10</td></tr>
+<tr><td></td><td>5</td><td>5</td><td>18: 1, 2, 3, 6, 9, 18</td><td>1 or 6</td></tr>
+<tr><td>(d) \(84\)​\({}=2^2\cdot3\cdot7\)</td><td>2</td><td>4</td><td>21: 1, 3, 7, 21</td><td>1, 3, 7 or 21</td></tr>
+<tr><td></td><td>3</td><td>3</td><td>28: 1, 2, 4, 7, 14, 28</td><td>1, 4, 7 or 28</td></tr>
+<tr><td></td><td>7</td><td>7</td><td>12: 1, 2, 3, 4, 6, 12</td><td>1</td></tr>
+<tr><td>(e) \(17\)</td><td>17</td><td>17 (all of \(G\))</td><td>1</td><td>1</td></tr>
+<tr><td>(f) \(50=2\cdot5^2\)</td><td>2</td><td>2</td><td>25: 1, 5, 25</td><td>1, 5 or 25</td></tr>
+<tr><td></td><td>5</td><td>25</td><td>2: 1, 2</td><td>1</td></tr>
+</tbody></table></div>
+<p>Where the last column has a single value, that Sylow subgroup is normal in every group of that order: order 5 in (a), order 7 in (d), order 25 in (f). Part (f) is the worked example at the end of Lecture 14.</p>
+<p>Checks of the congruences: mod 3, the divisors of 10 are \(1,2,2,1\), so 1 and 10; the divisors of 28 are \(1,2,1,1,2,1\), so 1, 4, 7, 28. Mod 5, the divisors of 18 are \(1,2,3,1,4,3\), so 1 and 6. Mod 7, the divisors of 12 are \(1,2,3,4,6,5\), so only 1.</p></div></details>
+</div>
+<div class="bq" id="fp23"><div class="bqh"><a class="rk" href="#list">#2</a><span class="bsrc">Final Practice 23</span><a class="pill info" href="essentials.html#S2">S2</a><span class="meta">≈ 5 min</span><label class="can"><input type="checkbox" data-keep="bk-fp23">done</label></div><span class="why">The shortest complete Sylow proof. Its three sentences (count, unique so normal, proper) are reused in every "not simple" problem.</span>
+<p class="q">Prove that no group of order 20 can be simple.</p>
+<details><summary>Solution</summary><div class="sol">
+<p>Let \(|G|=20=2^2\cdot5\). For \(p=5\) we have \(m=4\). By the Third Sylow Theorem, \(n_5\) divides 4 and \(n_5\equiv1\pmod5\). The divisors of 4 are 1, 2, 4, and only 1 is congruent to 1 mod 5. So \(n_5=1\).</p>
+<p>Let \(P\) be the unique Sylow 5-subgroup (it exists by the First Sylow Theorem). For any \(g\in G\), \(gPg^{-1}\) is a subgroup of order 5, hence a Sylow 5-subgroup, hence \(gPg^{-1}=P\). So \(P\nsg G\).</p>
+<p>\(|P|=5\), so \(P\ne\{e\}\) and \(P\ne G\). Thus \(G\) has a proper nontrivial normal subgroup and is not simple.</p></div></details>
+</div>
+<div class="bq" id="fp14"><div class="bqh"><a class="rk" href="#list">#3</a><span class="bsrc">Final Practice 14</span><a class="pill info" href="essentials.html#C1">C1</a><span class="meta">≈ 8 min</span><label class="can"><input type="checkbox" data-keep="bk-fp14">done</label></div><span class="why">Combines the center, \(G/Z\) cyclic and class sizes in one problem.</span>
+<p class="q">Let \(G\) be a non-abelian group of order 21. Determine the class equation of \(G\).</p>
+<details><summary>Solution</summary><div class="sol">
+<p><b>The center is trivial.</b> \(|Z(G)|\) divides 21 and is not 21 (\(G\) is non-abelian). If \(|Z(G)|\) were 3 or 7, then \(G/Z(G)\) would have order 7 or 3, a prime, so it would be cyclic, and then \(G\) would be abelian (problem 4). So \(|Z(G)|=1\).</p>
+<p><b>Sizes of the other classes.</b> Each class size divides 21 and is bigger than 1 (the element is not central). It is not 21: that would give \(|C(x)|=1\), but \(e,x\in C(x)\). So each is 3 or 7.</p>
+<p><b>Solve.</b> \(21=1+3a+7b\), i.e. \(20=3a+7b\). Trying \(b=0,1,2\): \(20\), \(13\), \(6\) must be a multiple of 3; only \(b=2\), \(a=2\) works.</p>
+<p>\[21=1+3+3+7+7.\]</p>
+<p>Check: a class of size 3 has centralizer of order 7, so it consists of elements of order 7 (6 of them, in two classes); a class of size 7 has centralizer of order 3 (14 elements of order 3, in two classes). \(1+6+14=21\).</p></div></details>
+</div>
+<div class="bq" id="fp21"><div class="bqh"><a class="rk" href="#list">#4</a><span class="bsrc">Final Practice 21</span><a class="pill info" href="essentials.html#C2">C2</a><span class="meta">≈ 4 min</span><label class="can"><input type="checkbox" data-keep="bk-fp21">done</label></div><span class="why">HW6 #4 with new numbers; the midterm reused homework this way four times out of four.</span>
+<p class="q">A group \(G\) of order 18 contains a conjugacy class \(C_x\) of order 6. What is the order of \(x\)?</p>
+<details><summary>Solution</summary><div class="sol">
+<p>By the Orbit–Stabilizer Theorem applied to conjugation, \(|G|\)​\({}=|C_x|\cdot|C(x)|\), so \(|C(x)|=18/6=3\).</p>
+<p>\(x\) commutes with itself, so \(x\in C(x)\) and \(\langle x\rangle\)​\({}\le C(x)\). By Lagrange, \(|x|\) divides 3, so \(|x|\) is 1 or 3.</p>
+<p>\(x\ne e\), because the conjugacy class of \(e\) is \(\{e\}\), of size 1, not 6. Therefore \(|x|=3\).</p></div></details>
+</div>
+<div class="bq" id="fp18"><div class="bqh"><a class="rk" href="#list">#5</a><span class="bsrc">Final Practice 18</span><a class="pill info" href="essentials.html#B1">B1</a><span class="meta">≈ 10 min</span><label class="can"><input type="checkbox" data-keep="bk-fp18">done</label></div><span class="why">The one Burnside problem on the sheet; the table of cube rotations must be known in advance.</span>
+<p class="q">How many ways can the 6 faces of a cube be colored with 2 colors, up to rotational symmetries of the cube (\(S_4\))?</p>
+<details><summary>Solution</summary><div class="sol">
+<p>The rotation group has 24 elements (\(\cong S_4\)). A coloring is fixed by a rotation iff it is constant on each cycle of faces, so the number fixed is \(2^{\#\text{cycles}}\).</p>
+<div class="tablebox"><table><thead><tr><th>Rotation</th><th>How many</th><th>Cycles on the 6 faces</th><th>Fixed colorings</th><th>Total</th></tr></thead><tbody>
+<tr><td>identity</td><td class="num">1</td><td>6</td><td>\(2^6=64\)</td><td class="num">64</td></tr>
+<tr><td>\(\pm90^\circ\) about an axis through opposite faces</td><td class="num">6</td><td>2 fixed + one 4-cycle = 3</td><td>\(2^3=8\)</td><td class="num">48</td></tr>
+<tr><td>\(180^\circ\) about an axis through opposite faces</td><td class="num">3</td><td>2 fixed + two 2-cycles = 4</td><td>\(2^4=16\)</td><td class="num">48</td></tr>
+<tr><td>\(\pm120^\circ\) about an axis through opposite vertices</td><td class="num">8</td><td>two 3-cycles = 2</td><td>\(2^2=4\)</td><td class="num">32</td></tr>
+<tr><td>\(180^\circ\) about an axis through midpoints of opposite edges</td><td class="num">6</td><td>three 2-cycles = 3</td><td>\(2^3=8\)</td><td class="num">48</td></tr>
+</tbody></table></div>
+<p>\(1+6+3+8+6=24\). By Burnside's Lemma the number of colorings is \(\frac1{24}(64\)​\({}+48\)​\({}+48\)​\({}+32\)​\({}+48)\)​\({}=\frac{240}{24}\)​\({}=\mathbf{10}\).</p>
+<p>Check by hand, by number of red faces: 0 red (1), 1 red (1), 2 red (2: adjacent or opposite), 3 red (2: around a corner, or in a row), 4 red (2), 5 red (1), 6 red (1). Total 10.</p></div></details>
+</div>
+<div class="bq" id="hw7-3"><div class="bqh"><a class="rk" href="#list">#6</a><span class="bsrc">HW7 #3</span><a class="pill info" href="essentials.html#B1">B1</a><span class="meta">≈ 8 min</span><label class="can"><input type="checkbox" data-keep="bk-hw7-3">done</label></div><span class="why">The other Burnside setting (a polygon); together with the cube it covers both.</span>
+<p class="q">How many ways to color the 6 vertices of a regular hexagon with 3 colors, up to rotations and reflections (\(D_6\))?</p>
+<details><summary>Solution</summary><div class="sol">
+<div class="tablebox"><table><thead><tr><th>Type</th><th>#</th><th>Cycles</th><th>Fixed</th><th>Total</th></tr></thead><tbody>
+<tr><td>identity</td><td class="num">1</td><td>6</td><td>\(3^6=729\)</td><td class="num">729</td></tr>
+<tr><td>rotations by \(\pm60^\circ\)</td><td class="num">2</td><td>1</td><td>3</td><td class="num">6</td></tr>
+<tr><td>rotations by \(\pm120^\circ\)</td><td class="num">2</td><td>2</td><td>9</td><td class="num">18</td></tr>
+<tr><td>rotation by \(180^\circ\)</td><td class="num">1</td><td>3</td><td>27</td><td class="num">27</td></tr>
+<tr><td>reflections through two opposite vertices</td><td class="num">3</td><td>\(2+2=4\)</td><td>81</td><td class="num">243</td></tr>
+<tr><td>reflections through two opposite edge midpoints</td><td class="num">3</td><td>3</td><td>27</td><td class="num">81</td></tr>
+</tbody></table></div>
+<p>\(\frac1{12}(729\)​\({}+6\)​\({}+18\)​\({}+27\)​\({}+243\)​\({}+81)\)​\({}=\frac{1104}{12}\)​\({}=\mathbf{92}\).</p></div></details>
+</div>
+<div class="bq" id="fp1"><div class="bqh"><a class="rk" href="#list">#7</a><span class="bsrc">Final Practice 1</span><a class="pill info" href="essentials.html#I1">I1</a><span class="meta">≈ 14 min</span><label class="can"><input type="checkbox" data-keep="bk-fp1">done</label></div><span class="why">Four parts, pure method; easy points once the formula \(a=p-L(p)\) is automatic.</span>
+<p class="q">Write \(s\) as \(t_a\rho_\theta\) or \(t_a\rho_\theta r\). (a) Rotation by \(\pi/4\) about \((4,3)^t\). (b) Reflection about \(y=x\). (c) Reflection about \(y=-\sqrt3x-2\). (d) Rotation by \(3\pi/4\) about \((0,1)^t\).</p>
+<details><summary>Solution</summary><div class="sol">
+<p><b>Method.</b> With \(p\) a point on the center or mirror and \(L\) the linear part, \(s\)​\({}=t_pLt_{-p}\)​\({}=t_{\,p-L(p)}L\), using \(\rho_\theta t_a\)​\({}=t_{\rho_\theta(a)}\rho_\theta\) and \(rt_a=t_{r(a)}r\).</p>
+<p><b>(a)</b> \(L=\rho_{\pi/4}\), \(p=(4,3)\). \(\rho_{\pi/4}(4,3)\)​\({}=\frac{\sqrt2}2(4-3,\;4\)​\({}+3)\)​\({}=\big(\frac{\sqrt2}2,\frac{7\sqrt2}2\big)\). So \[s=t_a\rho_{\pi/4},\qquad a=\Big(4-\tfrac{\sqrt2}2,\;3-\tfrac{7\sqrt2}2\Big).\]</p>
+<p><b>(b)</b> The line passes through the origin at angle \(\alpha=\frac\pi4\), so \(s=\rho_{\pi/2}r\) (here \(a=0\)). Check: \(r(x,y)=(x,-y)\), then \(\rho_{\pi/2}\) gives \((y,x)\).</p>
+<p><b>(c)</b> Slope \(-\sqrt3\) means \(\alpha\)​\({}=\frac{2\pi}3\), so \(L\)​\({}=\rho_{4\pi/3}r\)​\({}=\begin{pmatrix}-\frac12&amp;-\frac{\sqrt3}2\\-\frac{\sqrt3}2&amp;\frac12\end{pmatrix}\). Take \(p=(0,-2)\) on the line. \(L(p)=(\sqrt3,-1)\), so \(a\)​\({}=p-L(p)\)​\({}=(-\sqrt3,-1)\): \[s=t_{(-\sqrt3,\,-1)}\,\rho_{4\pi/3}\,r.\] Check with another point of the line, \((-\tfrac2{\sqrt3},0)\): \(L\) sends it to \((\tfrac1{\sqrt3},1)\), and adding \(a\) gives \((\tfrac1{\sqrt3}-\sqrt3,\,0)\)​\({}=(-\tfrac2{\sqrt3},0)\). Also \(a\perp(1,-\sqrt3)\), as it must be for a reflection.</p>
+<p><b>(d)</b> \(L=\rho_{3\pi/4}\), \(p=(0,1)\). \(\rho_{3\pi/4}(0,1)\)​\({}=(-\sin\frac{3\pi}4,\cos\frac{3\pi}4)\)​\({}=\big(-\frac{\sqrt2}2,-\frac{\sqrt2}2\big)\). So \[s=t_a\rho_{3\pi/4},\qquad a=\Big(\tfrac{\sqrt2}2,\;1+\tfrac{\sqrt2}2\Big).\]</p></div></details>
+</div>
+<div class="bq" id="fp2"><div class="bqh"><a class="rk" href="#list">#8</a><span class="bsrc">Final Practice 2</span><a class="pill info" href="essentials.html#I2">I2</a><span class="meta">≈ 5 min</span><label class="can"><input type="checkbox" data-keep="bk-fp2">done</label></div><span class="why">Tests whether you can tell a reflection from a glide reflection.</span>
+<p class="q">Find the fixed-point set of \(s\)​\({}=t_{(2,2)^t}\rho_{\pi/2}r\).</p>
+<details><summary>Solution</summary><div class="sol">
+<p>\(r(x,y)=(x,-y)\), then \(\rho_{\pi/2}(u,v)\)​\({}=(-v,u)\) gives \((y,x)\), then translate: \(s(x,y)\)​\({}=(y+2,\;x+2)\).</p>
+<p>A fixed point needs \(x=y+2\) and \(y=x+2\), so \(x=x+4\), which is impossible. <b>The fixed-point set is empty.</b></p>
+<p>Why: \(\rho_{\pi/2}r\) is the reflection in the line \(y=x\), and the translation vector \((2,2)\) is parallel to that line. So \(s\) is a glide reflection (reflect in \(y=x\), then slide along it by \((2,2)\)), and a glide reflection has no fixed points.</p></div></details>
+</div>
+<div class="bq" id="fp11"><div class="bqh"><a class="rk" href="#list">#9</a><span class="bsrc">Final Practice 11</span><a class="pill info" href="essentials.html#A1">A1</a><span class="meta">≈ 6 min</span><label class="can"><input type="checkbox" data-keep="bk-fp11">done</label></div><span class="why">Kernel of an action is the idea most often confused with a stabilizer.</span>
+<p class="q">Let \(D_4\) act on the set of the 2 diagonals of a square. Find the kernel of this action.</p>
+<details><summary>Solution</summary><div class="sol">
+<p>The kernel is the set of elements that send each diagonal to itself. Go through the eight elements of \(D_4\) by type:</p>
+<ul><li>\(e\) and the half turn \(r^2\): each diagonal goes to itself. In the kernel.</li>
+<li>The quarter turns \(r,r^3\): they swap the two diagonals. Not in the kernel.</li>
+<li>The two reflections whose mirror is a diagonal: the mirror diagonal is fixed pointwise and the other diagonal is flipped end over end, so as a set it stays put. In the kernel.</li>
+<li>The two reflections whose mirror joins midpoints of opposite edges: they swap the diagonals. Not in the kernel.</li></ul>
+<p><b>Kernel \(=\{e,\ r^2,\ \text{the two diagonal reflections}\}\)</b>, a subgroup of order 4 (isomorphic to \(C_2\times C_2\), since every element squares to \(e\)). In the labeling of Lecture 12 it is \(\{e,r^2,rs,r^3s\}\), the same set as \(\Stab(d_1)\).</p>
+<p>Check: the action is a homomorphism \(D_4\to S_2\) which is onto (\(r\) swaps the diagonals), so the kernel has order \(8/2=4\).</p></div></details>
+</div>
+<div class="bq" id="fp12"><div class="bqh"><a class="rk" href="#list">#10</a><span class="bsrc">Final Practice 12</span><a class="pill info" href="essentials.html#A1">A1</a><span class="meta">≈ 6 min</span><label class="can"><input type="checkbox" data-keep="bk-fp12">done</label></div><span class="why">Orbit, stabilizer and the check \(24=6\cdot4\) in one go.</span>
+<p class="q">Let \(S_4\) act on the set of 2-element subsets of \(\{1,2,3,4\}\). Show the action is transitive and find the stabilizer of \(\{1,2\}\).</p>
+<details><summary>Solution</summary><div class="sol">
+<p>The action is \(\sigma\cdot\{a,b\}\)​\({}=\{\sigma(a),\sigma(b)\}\); there are \(\binom42=6\) such subsets.</p>
+<p><b>Transitive.</b> Let \(\{a,b\}\) be any 2-element subset and let \(\{c,d\}\) be its complement. The assignment \(1\mapsto a,\)​\(\,\ 2\mapsto b,\)​\(\,\ 3\mapsto c,\)​\(\,\ 4\mapsto d\) is a bijection, i.e. an element \(\sigma\in S_4\), and \(\sigma\cdot\{1,2\}\)​\({}=\{a,b\}\). So every subset is in the orbit of \(\{1,2\}\): one orbit.</p>
+<p><b>Stabilizer.</b> \(\sigma\) fixes \(\{1,2\}\) iff \(\sigma\) maps \(\{1,2\}\) to itself, and then it maps \(\{3,4\}\) to itself. So \[\Stab(\{1,2\})=\{e,\ (1\,2),\ (3\,4),\ (1\,2)(3\,4)\}.\]</p>
+<p>Check with Orbit–Stabilizer: \(24=6\cdot4\).</p></div></details>
+</div>
+<div class="bq" id="fp17"><div class="bqh"><a class="rk" href="#list">#11</a><span class="bsrc">Final Practice 17</span><a class="pill info" href="essentials.html#C3">C3</a><span class="meta">≈ 5 min</span><label class="can"><input type="checkbox" data-keep="bk-fp17">done</label></div><span class="why">Class size and centralizer size in \(S_n\), the standard computation.</span>
+<p class="q">Find the size of the centralizer of \(\sigma\)​\({}=(1\,2\,3)(4\,5)\) in \(S_6\).</p>
+<details><summary>Solution</summary><div class="sol">
+<p>By the Orbit–Stabilizer Theorem for conjugation, \(|C(\sigma)|\)​\({}=|S_6|/|C_\sigma|\). The class \(C_\sigma\) is the set of permutations of cycle type \(3+2+1\).</p>
+<p><b>Count the class.</b> Choose the three entries of the 3-cycle: \(\binom63=20\); arrange them into a 3-cycle: \(2\) ways; choose the transposition from the remaining three numbers: \(\binom32=3\). So \(|C_\sigma|\)​\({}=20\cdot2\cdot3\)​\({}=120\).</p>
+<p>\[|C(\sigma)|=\frac{720}{120}=6.\]</p>
+<p>Check with the formula \(\prod k^{m_k}m_k!\)​\({}=3\cdot2\cdot1\)​\({}=6\). In fact \(C(\sigma)\)​\({}=\langle\sigma\rangle\): \(\sigma\) has order \(\lcm(3,2)=6\), and its six powers all commute with it.</p></div></details>
+</div>
+<div class="bq" id="hw6-3"><div class="bqh"><a class="rk" href="#list">#12</a><span class="bsrc">HW6 #3</span><a class="pill info" href="essentials.html#C2">C2</a><span class="meta">≈ 5 min</span><label class="can"><input type="checkbox" data-keep="bk-hw6-3">done</label></div><span class="why">The model three-line argument with \(Z(G)\le C(x)\).</span>
+<p class="q">A group \(G\) of order 12 contains a conjugacy class of order 4. Prove that the center of \(G\) is trivial.</p>
+<details><summary>Solution</summary><div class="sol">
+<p>Let \(x\) be in that class. \(|C(x)|=12/4=3\). \(Z(G)\le C(x)\), so \(|Z(G)|\in\{1,3\}\). If \(|Z(G)|=3\) then \(Z(G)=C(x)\ni x\), so \(x\) is central and its class has size 1, not 4. Hence \(|Z(G)|=1\).</p></div></details>
+</div>
+<div class="bq" id="fp10"><div class="bqh"><a class="rk" href="#list">#13</a><span class="bsrc">Final Practice 10</span><a class="pill info" href="essentials.html#A3">A3</a><span class="meta">≈ 5 min</span><label class="can"><input type="checkbox" data-keep="bk-fp10">done</label></div><span class="why">The one pure proof about actions on the sheet.</span>
+<p class="q">For \(x\in X\) and \(g\in G\), prove that \(\Stab_G(g\cdot x)\)​\({}=g\,\Stab_G(x)\,g^{-1}\).</p>
+<details><summary>Solution</summary><div class="sol">
+<p>Let \(h\in G\). Then \[\begin{aligned}h\in\Stab(g\cdot x)&\iff h\cdot(g\cdot x)=g\cdot x\iff(hg)\cdot x=g\cdot x\\&\iff g^{-1}\cdot\big((hg)\cdot x\big)=x\iff(g^{-1}hg)\cdot x=x.\end{aligned}\] The third step applies \(g^{-1}\) to both sides (and \(g\) to go back); the others are the axiom \(g_1\cdot(g_2\cdot x)\)​\({}=(g_1g_2)\cdot x\).</p>
+<p>So \(h\in\Stab(g\cdot x)\)​\({}\iff g^{-1}hg\in\Stab(x)\)​\({}\iff h\in g\,\Stab(x)\,g^{-1}\). The two sets have the same elements.</p></div></details>
+</div>
+<div class="bq" id="fp13"><div class="bqh"><a class="rk" href="#list">#14</a><span class="bsrc">Final Practice 13</span><a class="pill info" href="essentials.html#A2">A2</a><span class="meta">≈ 8 min</span><label class="can"><input type="checkbox" data-keep="bk-fp13">done</label></div><span class="why">Know the orbit-size argument and why the printed version fails; the order-25 version is the real problem.</span>
+<p class="q">Let \(G\) be a group of order 35 acting on a set \(S\) of size 19. Prove that the action must have at least 4 fixed points. <span class="pill warn">false as printed</span></p>
+<details open><summary>Solution and warning</summary><div class="sol">
+<div class="flag"><p><b>As printed, the statement is false.</b> Orbit sizes divide 35, so they are 1, 5, 7 or 35, and \(19=5+7+7\). That decomposition really occurs: let \(G=\Z_{35}\) act by translation on the disjoint union \(\Z_{35}/\langle5\rangle\ \sqcup\ \Z_{35}/\langle7\rangle\ \sqcup\ \Z_{35}/\langle7\rangle\), sets of sizes 5, 7, 7. No point is fixed. So with \(|G|=35\) there can be zero fixed points.</p>
+<p>The conclusion "at least 4" is exactly what the Fixed Point Theorem from Lecture 14 gives for a 5-group, so the intended order is very likely <b>25</b> (or another power of 5). Ask at the review session. Both versions are worked below so you can do whichever appears.</p></div>
+<p><b>If \(|G|=25\) (a \(p\)-group, \(p=5\)).</b> By the Orbit–Stabilizer Theorem every orbit size divides 25, so each orbit has size 1, 5 or 25; size 25 is impossible in a set of 19. Let \(f\) be the number of fixed points (orbits of size 1) and \(a\) the number of orbits of size 5. The orbits partition \(S\), so \(19=f+5a\). Hence \(f\)​\({}\equiv19\)​\({}\equiv4\pmod5\), and since \(f\ge0\), \(f\ge4\). (The possible values are \(f=4,9,14,19\).)</p>
+<p><b>If \(|G|\) really is 35.</b> The same set-up gives \(19=f+5a+7b\). The values of \(5a+7b\) not exceeding 19 are \(0,5,7,10,12,14,15,17,19\), so \(f\in\{19,\)​\(\,14,\)​\(\,12,\)​\(\,9,\)​\(\,7,\)​\(\,5,\)​\(\,4,\)​\(\,2,\)​\(\,0\}\). Nothing forces \(f\ge4\).</p></div></details>
+</div>
+<div class="bq" id="fp4"><div class="bqh"><a class="rk" href="#list">#15</a><span class="bsrc">Final Practice 4</span><a class="pill info" href="essentials.html#P2">P2</a><span class="meta">≈ 6 min</span><label class="can"><input type="checkbox" data-keep="bk-fp4">done</label></div><span class="why">Used as a lemma in the class-equation and p-group problems, so it pays twice.</span>
+<p class="q">Prove that if \(G/Z(G)\) is cyclic, then \(G\) is abelian.</p>
+<details><summary>Solution</summary><div class="sol">
+<p>Write \(Z=Z(G)\) and let \(gZ\) be a generator of \(G/Z\). Let \(x,y\in G\). Their cosets are powers of \(gZ\): \(xZ=g^aZ\) and \(yZ=g^bZ\), so \(x=g^az\) and \(y=g^bz'\) for some \(z,z'\in Z\).</p>
+<p>Then, because \(z\) and \(z'\) commute with everything and powers of \(g\) commute with each other, \[xy=g^az\,g^bz'=g^ag^b\,zz'=g^bg^a\,z'z=g^bz'\,g^az=yx.\] So \(G\) is abelian.</p></div></details>
+</div>
+<div class="bq" id="fp20"><div class="bqh"><a class="rk" href="#list">#16</a><span class="bsrc">Final Practice 20</span><a class="pill info" href="essentials.html#P1">P1</a><span class="meta">≈ 4 min</span><label class="can"><input type="checkbox" data-keep="bk-fp20">done</label></div><span class="why">The cleanest First Isomorphism Theorem problem; the template for all the others.</span>
+<p class="q">Show that \(\GL_2(\R)/\SL_2(\R)\)​\({}\cong\R^\times\).</p>
+<details><summary>Solution</summary><div class="sol">
+<p>Consider \(\det:\GL_2(\R)\to\R^\times\). It is a homomorphism because \(\det(AB)\)​\({}=\det A\det B\). It is surjective: for \(c\ne0\), \(\det\begin{pmatrix}c&amp;0\\0&amp;1\end{pmatrix}\)​\({}=c\). Its kernel is \(\{A:\det A\)​\({}=1\}\)​\({}=\SL_2(\R)\).</p>
+<p>By the First Isomorphism Theorem, \(\GL_2(\R)/\SL_2(\R)\)​\({}=\GL_2(\R)/\ker(\det)\)​\({}\cong\im(\det)\)​\({}=\R^\times\). (In particular \(\SL_2(\R)\nsg\GL_2(\R)\).)</p></div></details>
+</div>
+<div class="bq" id="fp6"><div class="bqh"><a class="rk" href="#list">#17</a><span class="bsrc">Final Practice 6</span><a class="pill info" href="essentials.html#P1">P1</a><span class="meta">≈ 5 min</span><label class="can"><input type="checkbox" data-keep="bk-fp6">done</label></div><span class="why">Same template with a different map.</span>
+<p class="q">Let \(G=\GL_n(\R)\) and \(H\)​\({}=\{A\in\GL_n(\R):\det A\)​\({}\gt0\}\). Prove \(H\nsg G\) and determine \([G:H]\).</p>
+<details><summary>Solution</summary><div class="sol">
+<p>Define \(\varphi:\GL_n(\R)\to\{1,\)​\(\,-1\}\) (a group under multiplication) by \(\varphi(A)\)​\({}=\det A/|\det A|\), the sign of the determinant.</p>
+<p><b>Homomorphism:</b> \(\det(AB)\)​\({}=\det A\det B\), and the sign of a product is the product of the signs, so \(\varphi(AB)\)​\({}=\varphi(A)\varphi(B)\). <b>Surjective:</b> \(\varphi(I)=1\) and \(\varphi(\operatorname{diag}(-1,1,\dots,1))\)​\({}=-1\). <b>Kernel:</b> \(\{A:\det A\)​\({}\gt0\}\)​\({}=H\).</p>
+<p>So \(H=\ker\varphi\) is a normal subgroup, and by the First Isomorphism Theorem \(G/H\cong\{\pm1\}\). Therefore \([G:H]=|G/H|=2\). The two cosets are \(H\) and \(\{A:\det A\lt0\}\).</p></div></details>
+</div>
+<div class="bq" id="fp19"><div class="bqh"><a class="rk" href="#list">#18</a><span class="bsrc">Final Practice 19</span><a class="pill info" href="essentials.html#P4">P4</a><span class="meta">≈ 4 min</span><label class="can"><input type="checkbox" data-keep="bk-fp19">done</label></div><span class="why">The order argument that midterm written 3 needed.</span>
+<p class="q">Let \(m,n\) be coprime. Show that there is no nontrivial homomorphism from \(\Z_m\) to \(\Z_n\).</p>
+<details><summary>Solution</summary><div class="sol">
+<p>Let \(\varphi:\Z_m\to\Z_n\) be a homomorphism. By the First Isomorphism Theorem \(\Z_m/\ker\varphi\)​\({}\cong\im\varphi\), so \(|\im\varphi|\)​\({}=m/|\ker\varphi|\) divides \(m\). Also \(\im\varphi\le\Z_n\), so by Lagrange's Theorem \(|\im\varphi|\) divides \(n\).</p>
+<p>So \(|\im\varphi|\) divides \(\gcd(m,n)=1\). Hence \(\im\varphi=\{0\}\) and \(\varphi\) is the trivial homomorphism.</p>
+<p><i>Element version:</i> let \(a=\varphi(1)\). Then \(m\cdot a\)​\({}=\varphi(m\cdot1)\)​\({}=\varphi(0)\)​\({}=0\), so the order of \(a\) divides \(m\); it also divides \(|\Z_n|=n\). So \(a\) has order 1, \(a=0\), and \(\varphi(k)=ka=0\) for all \(k\).</p></div></details>
+</div>
+<div class="bq" id="mt-w3"><div class="bqh"><a class="rk" href="#list">#19</a><span class="bsrc">Midterm</span><a class="pill info" href="essentials.html#P4">P4</a><span class="meta">≈ 5 min</span><label class="can"><input type="checkbox" data-keep="bk-mt-w3">done</label></div><span class="why">Lost points on the midterm; the answer is a five-line chain, not a number.</span>
+<p class="q">\(\varphi:G\to H\), \(|G|=21\), \(|H|=15\), \(\varphi\) not trivial. Determine \(|\ker\varphi|\) with proof.</p>
+<details><summary>Solution</summary><div class="sol"><p>\(|\im\varphi|\) divides 21 (First Isomorphism Theorem: \(|G|\)​\({}=|\ker\varphi||\im\varphi|\)) and divides 15 (Lagrange in \(H\)), so it divides 3. It is not 1. So \(|\im\varphi|=3\) and \(|\ker\varphi|=7\).</p></div></details>
+</div>
+<div class="bq" id="mt-w4"><div class="bqh"><a class="rk" href="#list">#20</a><span class="bsrc">Midterm</span><a class="pill info" href="essentials.html#P2">P2</a><span class="meta">≈ 6 min</span><label class="can"><input type="checkbox" data-keep="bk-mt-w4">done</label></div><span class="why">Lost points on the midterm; an "iff" needs both directions.</span>
+<p class="q">\(f(x)=x^2\) is a homomorphism iff \(G\) is abelian.</p>
+<details><summary>Solution</summary><div class="sol"><p>See the model answer in <a href="index.html#repair">Midterm repairs</a>: \((\Leftarrow)\) \((ab)^2=abab=aabb\) using \(ba=ab\). \((\Rightarrow)\) \(abab=aabb\), cancel \(a\) on the left and \(b\) on the right.</p></div></details>
+</div>
+<div class="bq" id="mt-w2"><div class="bqh"><a class="rk" href="#list">#21</a><span class="bsrc">Midterm</span><a class="pill info" href="essentials.html#P1">P1</a><span class="meta">≈ 10 min</span><label class="can"><input type="checkbox" data-keep="bk-mt-w2">done</label></div><span class="why">Part (c) was left blank on the midterm; the recipe is short.</span>
+<p class="q">\(H\)​\({}=\{(x,y):y\)​\({}=-x/2\}\subseteq\R\times\R\). (a) Subgroup. (b) Normal. (c) Describe \(G/H\) and its operation geometrically.</p>
+<details><summary>Solution</summary><div class="sol">
+<p>(a) \(H\ne\emptyset\) since \((0,0)\in H\). If \((x,-\frac x2),\)​\(\,(x',-\frac{x'}2)\in H\) then \((x,-\frac x2)-(x',-\frac{x'}2)\)​\({}=(x-x',-\frac{x-x'}2)\in H\). (b) \(\R\times\R\) is abelian: \((a,b)+(x,y)-(a,b)\)​\({}=(x,y)\in H\). (c) The elements of \(G/H\) are the cosets \((a,b)+H\): the lines of slope \(-\frac12\), one through each point. Two points give the same coset iff they lie on the same such line. The operation is \([(a,b)]+[(a',b')]\)​\({}=[(a+a',b+b')]\): add a point of one line to a point of the other and take the parallel line through the sum; in terms of \(y\)-intercepts \(c=b+\frac a2\), the intercepts add. So \(G/H\cong\R\).</p></div></details>
+</div>
+<div class="bq" id="fp24"><div class="bqh"><a class="rk" href="#list">#22</a><span class="bsrc">Final Practice 24</span><a class="pill info" href="essentials.html#S3">S3</a><span class="meta">≈ 10 min</span><label class="can"><input type="checkbox" data-keep="bk-fp24">done</label></div><span class="why">The hardest problem on the sheet; worth knowing the outline even if you cannot finish it.</span>
+<p class="q">Let \(G\) be a group of order 231. Prove that its Sylow 11-subgroup is contained in \(Z(G)\).</p>
+<details><summary>Solution</summary><div class="sol">
+<p>\(231\)​\({}=3\cdot7\cdot11\).</p>
+<p><b>Step 1: the Sylow 11-subgroup is normal.</b> By the Third Sylow Theorem \(n_{11}\) divides \(21\) and \(n_{11}\)​\({}\equiv1\pmod{11}\). The divisors of 21 are 1, 3, 7, 21, which are \(1,3,7,10\) mod 11. So \(n_{11}=1\) and the Sylow 11-subgroup \(P\) is normal. \(|P|=11\) is prime, so \(P\)​\({}=\langle x\rangle\) is cyclic.</p>
+<p><b>Step 2: every \(g\) commutes with \(x\).</b> Fix \(g\in G\). Since \(P\nsg G\), \(gxg^{-1}\in P\), so \(gxg^{-1}=x^k\) for some integer \(k\) with \(1\le k\le10\) (it is not \(e\) because \(x\ne e\)). Conjugating repeatedly, \(g^jxg^{-j}\)​\({}=x^{k^j}\) for every \(j\ge1\) (induction: \(g\,x^{k^j}g^{-1}\)​\({}=(gxg^{-1})^{k^j}\)​\({}=x^{k^{j+1}}\)).</p>
+<p>Take \(j=d=|g|\). Then \(x\)​\({}=g^dxg^{-d}\)​\({}=x^{k^d}\), so \(k^d\)​\({}\equiv1\pmod{11}\). By Fermat's Little Theorem \(k^{10}\)​\({}\equiv1\pmod{11}\). Hence the multiplicative order of \(k\) mod 11 divides \(\gcd(d,10)\). But \(d\) divides \(231\)​\({}=3\cdot7\cdot11\), which shares no prime factor with \(10=2\cdot5\), so \(\gcd(d,10)=1\). Therefore \(k\equiv1\), i.e. \(gxg^{-1}=x\).</p>
+<p><b>Step 3.</b> So every \(g\in G\) commutes with \(x\), hence with every power of \(x\). That is, \(P\le Z(G)\).</p>
+<p><i>Same proof in the language of problem 9:</i> conjugation gives a homomorphism \(G\to\Aut(P)\)​\({}\cong(\Z/11)^\times\), a group of order 10. The order of its image divides \(\gcd(231,10)=1\), so the image is trivial, which says exactly that conjugation by any \(g\) is the identity on \(P\).</p></div></details>
+</div>
+<div class="bq" id="fp25"><div class="bqh"><a class="rk" href="#list">#23</a><span class="bsrc">Final Practice 25</span><a class="pill info" href="essentials.html#S2">S2</a><span class="meta">≈ 8 min</span><label class="can"><input type="checkbox" data-keep="bk-fp25">done</label></div><span class="why">Ambiguous as worded; be ready with the Sylow case list.</span>
+<p class="q">How many <i>possible</i> isomorphism classes are there for a group \(G\) of order (a) 40 (b) 90 (c) 17? <span class="pill warn">two readings</span></p>
+<details open><summary>Solution and note</summary><div class="sol">
+<p><b>(c) is unambiguous: exactly 1.</b> 17 is prime, so by Lagrange any \(x\ne e\) has order 17 and \(G\)​\({}=\langle x\rangle\)​\({}\cong C_{17}\).</p>
+<div class="flag"><p><b>For (a) and (b) the question can be read two ways,</b> and the course tools only settle one of them. Lecture 14 ends with "What are possible combinations of Sylow \(p\)-subgroups for \(|G|=n\)? … then by cases check which combinations of \(n_2\) and \(n_5\) produce groups", and the word <i>possible</i> is italic on the sheet. So the expected work is almost certainly the Sylow case list. Ask at the review session which number she wants.</p></div>
+<p><b>Reading A: the Sylow case count (what the lecture does).</b></p>
+<p>(a) \(40=2^3\cdot5\). Sylow 2-subgroups have order 8, \(n_2\mid5\) and \(n_2\) odd: \(n_2\in\{1,5\}\). Sylow 5-subgroups have order 5, \(n_5\mid8\) and \(n_5\equiv1\ (5)\): \(n_5=1\). So there are <b>2 possible combinations</b>: \((n_2,n_5)=(1,1)\) or \((5,1)\). In every case the Sylow 5-subgroup is normal.</p>
+<p>(b) \(90\)​\({}=2\cdot3^2\cdot5\). From problem 22(c): \(n_2\in\{1,3,5,9,15,45\}\), \(n_3\in\{1,10\}\), \(n_5\in\{1,6\}\). That is \(6\cdot2\cdot2=\) <b>24 possible combinations</b>. (In fact every group of order 90 turns out to have \(n_3=n_5=1\), so only \(n_2\) varies; but showing that needs a tool the course did not cover, so on the exam list all 24 as "possible".)</p>
+<p><b>Reading B: the true number of groups (for reference; not provable with what the course covered).</b> Order 40: <b>14</b> groups. Order 90: <b>10</b> groups. Order 17: 1.</p>
+<p>What you <i>can</i> justify with course tools toward Reading B: when all Sylow subgroups are normal, \(G\) is the direct product of them. For order 40 with \(n_2=1\): \(G\)​\({}\cong P\times C_5\) with \(|P|=8\), and Lecture 11's table lists 5 groups of order 8 (\(C_8\), \(C_2\times C_4\), \(C_2^3\), \(D_4\), \(Q\)), giving 5 groups; the other 9 have \(n_2=5\). For order 90, the abelian ones are \(C_2\times C_9\times C_5\)​\({}\cong C_{90}\) and \(C_2\times C_3\times C_3\times C_5\).</p></div></details>
+</div>
+<div class="bq" id="pf-os"><div class="bqh"><a class="rk" href="#list">#24</a><span class="bsrc">Lecture 12</span><span class="pill">proof</span><span class="meta">≈ 8 min</span><label class="can"><input type="checkbox" data-keep="bk-pf-os">done</label></div><span class="why">Proved twice in lecture, and everything after it depends on it.</span>
+<p class="q">State and prove the Orbit–Stabilizer Theorem.</p>
+<details><summary>Solution</summary><div class="sol"><p><b>Statement.</b> If a finite group \(G\) acts on a set \(S\) and \(s\in S\), then \(|G|\)​\({}=|\Orb(s)|\cdot|\Stab(s)|\).</p><p><b>Proof.</b> \(H=\Stab(s)\) is a subgroup of \(G\) (it contains \(e\); it is closed since \((g_1g_2)\cdot s\)​\({}=g_1\cdot(g_2\cdot s)\)​\({}=s\); and \(g\cdot s=s\) gives \(s=g^{-1}\cdot s\)). Define \(\varphi\) from the set of left cosets of \(H\) to \(\Orb(s)\) by \(\varphi(gH)\)​\({}=g\cdot s\). For \(g,h\in G\): \(gH\)​\({}=hH\)​\({}\iff g^{-1}h\in H\)​\({}\iff(g^{-1}h)\cdot s\)​\({}=s\)​\({}\iff h\cdot s\)​\({}=g\cdot s\). Read left to right this says \(\varphi\) is well defined; read right to left it says \(\varphi\) is injective. \(\varphi\) is surjective because every point of the orbit is \(g\cdot s\) for some \(g\). So \(|\Orb(s)|=[G:H]\), and the counting formula \(|G|=[G:H]\,|H|\) gives the result.</p></div></details>
+</div>
+<div class="bq" id="pf-pcenter"><div class="bqh"><a class="rk" href="#list">#25</a><span class="bsrc">Lectures 13-14</span><span class="pill">proof</span><span class="meta">≈ 8 min</span><label class="can"><input type="checkbox" data-keep="bk-pf-pcenter">done</label></div><span class="why">Short proofs from the last two lectures; natural exam questions.</span>
+<p class="q">(a) Prove that the center of a group of order \(p^k\), \(k\ge1\), is not trivial. (b) Prove that every group of order \(p^2\) is abelian.</p>
+<details><summary>Solution</summary><div class="sol"><p>(a) For each \(g\), \(|C_g|=|G|/|C(g)|\) divides \(p^k\), so every conjugacy class has size 1 or a multiple of \(p\). The class equation is \(p^k\)​\({}=|Z(G)|+\sum(\text{multiples of }p)\), so \(p\) divides \(|Z(G)|\). Since \(e\in Z(G)\), \(|Z(G)|\ge1\), hence \(|Z(G)|\ge p\).</p><p>(b) By (a) and Lagrange, \(|Z(G)|\) is \(p\) or \(p^2\). If it is \(p\), then \(G/Z(G)\) has order \(p\), so it is cyclic, so \(G\) is abelian (if \(G/Z(G)\) is cyclic then \(G\) is abelian), which means \(Z(G)=G\) has order \(p^2\): a contradiction. So \(|Z(G)|=p^2\) and \(G=Z(G)\) is abelian. (The lecture's version: take \(x\notin Z(G)\); then \(C(x)\) contains \(Z(G)\) and \(x\), so \(|C(x)|\gt p\), so \(C(x)=G\) and \(x\in Z(G)\), a contradiction.)</p></div></details>
+</div>
+<div class="bq" id="pf-ord6"><div class="bqh"><a class="rk" href="#list">#26</a><span class="bsrc">Lecture 14</span><span class="pill">proof</span><span class="meta">≈ 10 min</span><label class="can"><input type="checkbox" data-keep="bk-pf-ord6">done</label></div><span class="why">The only complete classification proved in class; it uses all three Sylow theorems.</span>
+<p class="q">Prove that a group of order 6 is isomorphic to \(C_6\) or to \(S_3\).</p>
+<details><summary>Solution</summary><div class="sol"><p>By the First Sylow Theorem there are subgroups \(H\), \(K\) of orders 2 and 3. By the Third: \(n_3\) divides 2 and \(n_3\equiv1\pmod3\), so \(n_3=1\) and \(K\nsg G\); \(n_2\) divides 3 and is odd, so \(n_2\in\{1,3\}\).</p><p><i>\(n_2=1\).</i> \(H\nsg G\) too. \(H\cap K=\{e\}\) (its order divides 2 and 3) and \(|HK|=6\). By the product theorem \(G\)​\({}\cong H\times K\)​\({}\cong C_2\times C_3\)​\({}\cong C_6\).</p><p><i>\(n_2=3\).</i> \(G\) acts by conjugation on the three Sylow 2-subgroups \(H_1,H_2,H_3\), giving a homomorphism \(\varphi:G\to S_3\). The action is transitive (Second Sylow Theorem), so each stabilizer \(N_G(H_i)\) has order \(6/3=2\), i.e. \(N_G(H_i)=H_i\). The kernel of \(\varphi\) is inside \(H_1\cap H_2\cap H_3\)​\({}=\{e\}\), so \(\varphi\) is injective, and \(|G|=|S_3|\) makes it an isomorphism.</p></div></details>
+</div>
+<h3 id="t2">Tier 2 · Then these</h3>
+<p class="tierp">The rest of the practice sheet, all of Homework 5-7, the remaining lecture proofs, the rest of the midterm, and the first-half homework problems closest to it. <span class="meta">37 questions, about 4.0 hours.</span></p>
+<div class="bq" id="fp3"><div class="bqh"><a class="rk" href="#list">#27</a><span class="bsrc">Final Practice 3</span><a class="pill info" href="essentials.html#P2">P2</a><span class="meta">≈ 5 min</span><label class="can"><input type="checkbox" data-keep="bk-fp3">done</label></div><span class="why">The commutator trick; it is also the key step of the product theorem.</span>
+<p class="q">Let \(H,K\nsg G\) with \(H\cap K=\{e\}\). Prove that \(hk=kh\) for all \(h\in H\), \(k\in K\).</p>
+<details><summary>Solution</summary><div class="sol">
+<p>Let \(h\in H\), \(k\in K\), and consider \(c=hkh^{-1}k^{-1}\).</p>
+<p>Since \(K\nsg G\), \(hkh^{-1}\in K\), so \(c\)​\({}=(hkh^{-1})k^{-1}\in K\). Since \(H\nsg G\), \(kh^{-1}k^{-1}\in H\), so \(c\)​\({}=h(kh^{-1}k^{-1})\in H\).</p>
+<p>Hence \(c\in H\cap K\)​\({}=\{e\}\), so \(hkh^{-1}k^{-1}=e\). Multiplying on the right by \(k\) and then by \(h\) gives \(hk=kh\).</p></div></details>
+</div>
+<div class="bq" id="fp5"><div class="bqh"><a class="rk" href="#list">#28</a><span class="bsrc">Final Practice 5</span><a class="pill info" href="essentials.html#P2">P2</a><span class="meta">≈ 10 min</span><label class="can"><input type="checkbox" data-keep="bk-fp5">done</label></div><span class="why">Longer; do it after fp3 and fp4.</span>
+<p class="q">(a) Let \(G'=[G,G]\) be the subgroup generated by all commutators \(xyx^{-1}y^{-1}\). Prove \(G'\nsg G\) and \(G/G'\) is abelian. (b) Let \(N\nsg G\). Prove \(G/N\) is abelian iff \(G'\subseteq N\).</p>
+<details><summary>Solution</summary><div class="sol">
+<p>Write \([x,y]\)​\({}=xyx^{-1}y^{-1}\). Note \([x,y]^{-1}\)​\({}=yxy^{-1}x^{-1}\)​\({}=[y,x]\), so the inverse of a commutator is a commutator and every element of \(G'\) is a product of commutators \(c_1c_2\cdots c_n\).</p>
+<p><b>(a) Normal.</b> For \(g\in G\): \(g[x,y]g^{-1}\)​\({}=(gxg^{-1})(gyg^{-1})(gxg^{-1})^{-1}(gyg^{-1})^{-1}\)​\({}=[gxg^{-1},gyg^{-1}]\), a commutator. Hence \(g(c_1\cdots c_n)g^{-1}\)​\({}=(gc_1g^{-1})\cdots(gc_ng^{-1})\) is again a product of commutators, so it lies in \(G'\). Thus \(G'\nsg G\).</p>
+<p><b>Abelian quotient.</b> For \(x,y\in G\): \((yx)^{-1}(xy)\)​\({}=x^{-1}y^{-1}xy\)​\({}=[x^{-1},y^{-1}]\in G'\). So \(xyG'=yxG'\), i.e. \((xG')(yG')\)​\({}=(yG')(xG')\).</p>
+<p><b>(b)</b> \(G/N\) is abelian \(\iff xyN=yxN\) for all \(x,y\) \(\iff(yx)^{-1}(xy)\)​\({}=[x^{-1},y^{-1}]\in N\) for all \(x,y\) \(\iff\) every commutator lies in \(N\) (as \(x,y\) run over \(G\), so do \(x^{-1},y^{-1}\)) \(\iff G'\subseteq N\). The last step: if \(N\) contains all commutators then, being a subgroup, it contains the subgroup they generate; the converse is clear.</p></div></details>
+</div>
+<div class="bq" id="fp7"><div class="bqh"><a class="rk" href="#list">#29</a><span class="bsrc">Final Practice 7</span><a class="pill info" href="essentials.html#P3">P3</a><span class="meta">≈ 4 min</span><label class="can"><input type="checkbox" data-keep="bk-fp7">done</label></div><span class="why">"Where does the generator go?" in its simplest form.</span>
+<p class="q">Find \(\Aut(\Z)\).</p>
+<details><summary>Solution</summary><div class="sol">
+<p>Let \(\varphi\in\Aut(\Z)\) and put \(a=\varphi(1)\). Since \(\varphi\) is a homomorphism, \(\varphi(n)\)​\({}=n\varphi(1)\)​\({}=na\) for every \(n\in\Z\) (for \(n\gt0\) add \(1\) to itself \(n\) times; \(\varphi(0)=0\); \(\varphi(-n)\)​\({}=-\varphi(n)\)). So \(\im\varphi=a\Z\).</p>
+<p>\(\varphi\) is surjective, so \(a\Z=\Z\), which forces \(a=\pm1\). Conversely \(n\mapsto n\) and \(n\mapsto-n\) are both bijective homomorphisms.</p>
+<p>Hence \(\Aut(\Z)\)​\({}=\{\mathrm{id},\)​\(\,\,-\mathrm{id}\}\)​\({}\cong\Z_2\).</p></div></details>
+</div>
+<div class="bq" id="fp9"><div class="bqh"><a class="rk" href="#list">#30</a><span class="bsrc">Final Practice 9</span><a class="pill info" href="essentials.html#P3">P3</a><span class="meta">≈ 7 min</span><label class="can"><input type="checkbox" data-keep="bk-fp9">done</label></div><span class="why">Needed again in fp24.</span>
+<p class="q">Determine \(\Aut(\Z_n)\) for an arbitrary positive integer \(n\).</p>
+<details><summary>Solution</summary><div class="sol">
+<p><b>Claim.</b> \(\Aut(\Z_n)\)​\({}\cong(\Z/n\Z)^\times\), the group of units mod \(n\) under multiplication; it has \(\varphi(n)\) elements (Euler's function).</p>
+<p>Let \(\psi\in\Aut(\Z_n)\) and \(a=\psi(1)\). Then \(\psi(k)=ka\) for all \(k\), so \(\psi\) is the map \(\psi_a:k\mapsto ka\). Conversely each \(a\in\Z_n\) gives a homomorphism \(\psi_a\) (it is well defined mod \(n\), and \((k+l)a=ka+la\)).</p>
+<p>\(\im\psi_a\)​\({}=\langle a\rangle\) has order \(n/\gcd(a,n)\). So \(\psi_a\) is surjective, hence bijective since \(\Z_n\) is finite, exactly when \(\gcd(a,n)=1\).</p>
+<p>Finally \(\psi_a\circ\psi_b(k)\)​\({}=abk\)​\({}=\psi_{ab}(k)\). So \(a\mapsto\psi_a\) is an isomorphism from \((\Z/n\Z)^\times\) onto \(\Aut(\Z_n)\).</p>
+<p>Examples: \(\Aut(\Z_p)\) has order \(p-1\) for a prime \(p\); \(\Aut(\Z_8)\)​\({}\cong\{1,3,5,7\}\)​\({}\cong C_2\times C_2\); \(\Aut(\Z_6)\)​\({}\cong\{1,5\}\)​\({}\cong C_2\).</p></div></details>
+</div>
+<div class="bq" id="fp8"><div class="bqh"><a class="rk" href="#list">#31</a><span class="bsrc">Final Practice 8</span><a class="pill info" href="essentials.html#P3">P3</a><span class="meta">≈ 9 min</span><label class="can"><input type="checkbox" data-keep="bk-fp8">done</label></div><span class="why">First Isomorphism Theorem with the conjugation map; extends midterm written 1.</span>
+<p class="q">Let \(\Inn(G)\)​\({}=\{\tau_g:g\in G\}\), \(\tau_g(x)\)​\({}=gxg^{-1}\). Prove \(\Inn(G)\nsg\Aut(G)\) and \(G/Z(G)\)​\({}\cong\Inn(G)\).</p>
+<details><summary>Solution</summary><div class="sol">
+<p><b>Each \(\tau_g\) is an automorphism.</b> \(\tau_g(xy)\)​\({}=gxyg^{-1}\)​\({}=(gxg^{-1})(gyg^{-1})\)​\({}=\tau_g(x)\tau_g(y)\), and \(\tau_{g^{-1}}\) is its inverse map. (This is midterm written 1.)</p>
+<p><b>The map \(\Phi:G\to\Aut(G)\), \(g\mapsto\tau_g\), is a homomorphism:</b> \(\tau_g\tau_h(x)\)​\({}=g(hxh^{-1})g^{-1}\)​\({}=(gh)x(gh)^{-1}\)​\({}=\tau_{gh}(x)\). Its image is \(\Inn(G)\), so \(\Inn(G)\le\Aut(G)\). Its kernel is \(\{g:gxg^{-1}\)​\({}=x\text{ for all }x\}\)​\({}=\{g:gx\)​\({}=xg\text{ for all }x\}\)​\({}=Z(G)\).</p>
+<p>By the First Isomorphism Theorem, \(G/Z(G)\)​\({}\cong\Inn(G)\).</p>
+<p><b>Normal in \(\Aut(G)\).</b> Let \(\sigma\in\Aut(G)\) and \(g\in G\). For any \(x\): \[\sigma\tau_g\sigma^{-1}(x)=\sigma\big(g\,\sigma^{-1}(x)\,g^{-1}\big)=\sigma(g)\,x\,\sigma(g)^{-1}=\tau_{\sigma(g)}(x).\] So \(\sigma\tau_g\sigma^{-1}\)​\({}=\tau_{\sigma(g)}\in\Inn(G)\), and \(\Inn(G)\nsg\Aut(G)\).</p></div></details>
+</div>
+<div class="bq" id="fp15"><div class="bqh"><a class="rk" href="#list">#32</a><span class="bsrc">Final Practice 15</span><a class="pill info" href="essentials.html#C2">C2</a><span class="meta">≈ 4 min</span><label class="can"><input type="checkbox" data-keep="bk-fp15">done</label></div><span class="why">Same as HW7 #4. Pure definition chasing.</span>
+<p class="q">Let \(A\subseteq B\) be two subsets of a group \(G\). Show that \(C_G(B)\le C_G(A)\).</p>
+<details><summary>Solution</summary><div class="sol">
+<p>Recall \(C_G(X)\)​\({}=\{g\in G:gx\)​\({}=xg\text{ for all }x\in X\}\).</p>
+<p><b>Containment.</b> Let \(g\in C_G(B)\). Then \(gb=bg\) for every \(b\in B\). Every \(a\in A\) is an element of \(B\) because \(A\subseteq B\), so \(ga=ag\) for every \(a\in A\). Hence \(g\in C_G(A)\), and \(C_G(B)\subseteq C_G(A)\).</p>
+<p><b>Subgroup.</b> \(C_G(B)\) is a subgroup of \(G\): \(e\) commutes with everything; if \(g,h\in C_G(B)\) then \((gh)b=g(bh)=b(gh)\); and \(gb=bg\) gives \(bg^{-1}=g^{-1}b\) after multiplying by \(g^{-1}\) on both sides. A subgroup of \(G\) that is contained in the subgroup \(C_G(A)\) is a subgroup of \(C_G(A)\). So \(C_G(B)\le C_G(A)\).</p></div></details>
+</div>
+<div class="bq" id="fp16"><div class="bqh"><a class="rk" href="#list">#33</a><span class="bsrc">Final Practice 16</span><a class="pill info" href="essentials.html#C2">C2</a><span class="meta">≈ 4 min</span><label class="can"><input type="checkbox" data-keep="bk-fp16">done</label></div><span class="why">Same as HW7 #5.</span>
+<p class="q">Let \(H\) be a subgroup of \(G\). Show that \(H\le C_G(H)\) if and only if \(H\) is abelian.</p>
+<details><summary>Solution</summary><div class="sol">
+<p>(\(\Rightarrow\)) Suppose \(H\le C_G(H)\). Let \(h_1,h_2\in H\). Since \(h_1\in C_G(H)\), it commutes with every element of \(H\), in particular \(h_1h_2=h_2h_1\). So \(H\) is abelian.</p>
+<p>(\(\Leftarrow\)) Suppose \(H\) is abelian. Let \(h\in H\). For every \(h'\in H\), \(hh'=h'h\), so \(h\in C_G(H)\). Thus \(H\subseteq C_G(H)\), and since \(H\) is a subgroup of \(G\), \(H\le C_G(H)\).</p></div></details>
+</div>
+<div class="bq" id="hw5-1"><div class="bqh"><a class="rk" href="#list">#34</a><span class="bsrc">HW5 #1</span><a class="pill info" href="essentials.html#I1">I1</a><span class="meta">≈ 8 min</span><label class="can"><input type="checkbox" data-keep="bk-hw5-1">done</label></div><span class="why">The homework version of fp1, with the instructor's posted solution to compare.</span>
+<p class="q">(a) Rotation by \(\pi/2\) about \((1,1)^t\) as \(t_a\rho_\theta\). (b) Reflection about the vertical line \(x=1\): find \(g\) with \(grg^{-1}=s\) and write \(s\)​\({}=t_a\rho_\theta r\).</p>
+<details><summary>Solution (matches the posted one)</summary><div class="sol">
+<p>(a) \(t_{(1,1)}\rho_{\pi/2}t_{-(1,1)}\)​\({}=t_{(1,1)-\rho_{\pi/2}(1,1)}\rho_{\pi/2}\)​\({}=t_{(1,1)-(-1,1)}\rho_{\pi/2}\)​\({}=t_{(2,0)}\rho_{\pi/2}\).</p>
+<p>(b) Take \(g\)​\({}=t_{(1,0)}\rho_{\pi/2}\): it carries the \(x\)-axis to the line \(x=1\). Then \(s\)​\({}=grg^{-1}\)​\({}=t_{(1,0)}\rho_{\pi/2}\,r\,\rho_{-\pi/2}t_{-(1,0)}\)​\({}=t_{(1,0)}\rho_\pi\,r\,t_{-(1,0)}\)​\({}=t_{(1,0)}\rho_\pi t_{-(1,0)}\,r\)​\({}=t_{(1,0)}t_{(1,0)}\rho_\pi r\)​\({}=t_{(2,0)}\rho_\pi r\), using \(r\rho_{-\theta}\)​\({}=\rho_\theta r\), \(rt_{(-1,0)}\)​\({}=t_{(-1,0)}r\) and \(\rho_\pi t_{(-1,0)}\)​\({}=t_{(1,0)}\rho_\pi\). Check: \((x,y)\mapsto(2-x,\,y)\).</p></div></details>
+</div>
+<div class="bq" id="hw6-1"><div class="bqh"><a class="rk" href="#list">#35</a><span class="bsrc">HW6 #1</span><a class="pill info" href="essentials.html#A1">A1</a><span class="meta">≈ 8 min</span><label class="can"><input type="checkbox" data-keep="bk-hw6-1">done</label></div><span class="why">The lecture's own running example.</span>
+<p class="q">\(D_4\) acts on the vertices \(\{1,2,3,4\}\) of a square. (a) Orbit and stabilizer of vertex 1. (b) Verify Orbit–Stabilizer. (c) \(D_4\) acts on the six 2-element subsets (4 edges and 2 diagonals): orbits, sizes, stabilizers.</p>
+<details><summary>Solution</summary><div class="sol">
+<p>(a) \(\Orb(1)\)​\({}=\{1,2,3,4\}\) (the rotations already reach every vertex). \(\Stab(1)=\{e,d\}\), where \(d\) is the reflection in the diagonal through vertices 1 and 3. (b) \(8=4\cdot2\).</p>
+<p>(c) Two orbits. The four edges \(\{1,\)​\(\,2\},\)​\(\,\{2,\)​\(\,3\},\)​\(\,\{3,\)​\(\,4\},\)​\(\,\{4,\)​\(\,1\}\): size 4, stabilizer of an edge = \(\{e,\) reflection in the line through its midpoint and the opposite edge's midpoint\(\}\), order 2. The two diagonals \(\{1,3\},\{2,4\}\): size 2, stabilizer = \(\{e,r^2,\) both diagonal reflections\(\}\), order 4. Checks: \(4\cdot2=8\), \(2\cdot4=8\), and \(4+2=6\).</p></div></details>
+</div>
+<div class="bq" id="hw6-2"><div class="bqh"><a class="rk" href="#list">#36</a><span class="bsrc">HW6 #2 (= HW5 #3)</span><a class="pill info" href="essentials.html#A2">A2</a><span class="meta">≈ 3 min</span><label class="can"><input type="checkbox" data-keep="bk-hw6-2">done</label></div><span class="why">Assigned twice; one line once you see it.</span>
+<p class="q">Use the counting formula to determine the order of the group of rotational symmetries of a cube.</p>
+<details><summary>Solution</summary><div class="sol">
+<p>Let \(G\) act on the 6 faces. Any face can be rotated to any other, so the orbit of a face has size 6. The rotations fixing a face are the rotations about the axis through its center by \(0^\circ,\)​\(\,90^\circ,\)​\(\,180^\circ,\)​\(\,270^\circ\): 4 of them. By the counting formula \(|G|\)​\({}=|\Orb|\cdot|\Stab|\)​\({}=6\cdot4\)​\({}=24\). (Vertices: \(8\cdot3\). Edges: \(12\cdot2\).)</p></div></details>
+</div>
+<div class="bq" id="hw6-4"><div class="bqh"><a class="rk" href="#list">#37</a><span class="bsrc">HW6 #4</span><a class="pill info" href="essentials.html#C2">C2</a><span class="meta">≈ 3 min</span><label class="can"><input type="checkbox" data-keep="bk-hw6-4">done</label></div><span class="why">The original of fp21.</span>
+<p class="q">A group of order 21 contains a conjugacy class \(C_x\) of order 3. What is the order of \(x\)?</p>
+<details><summary>Solution</summary><div class="sol"><p>\(|C(x)|=21/3=7\); \(x\in C(x)\) so \(|x|\) divides 7; \(x\ne e\) since \(|C_e|=1\). So \(|x|=7\).</p></div></details>
+</div>
+<div class="bq" id="hw6-5"><div class="bqh"><a class="rk" href="#list">#38</a><span class="bsrc">HW6 #5</span><a class="pill info" href="essentials.html#I2">I2</a><span class="meta">≈ 8 min</span><label class="can"><input type="checkbox" data-keep="bk-hw6-5">done</label></div><span class="why">Ties the classification of plane isometries to conjugacy.</span>
+<p class="q">Determine the conjugacy classes in the group \(\Isom(\R^2)\).</p>
+<details><summary>Solution</summary><div class="sol">
+<p>Conjugating an isometry \(f\) by \(g\) gives "the same motion seen after moving the plane by \(g\)": a rotation about \(p\) becomes a rotation about \(g(p)\), a reflection in \(\ell\) becomes a reflection in \(g(\ell)\), and so on. Using \(\varphi t_a\varphi^{-1}\)​\({}=t_{\varphi(a)}\) and \(r\rho_\theta r\)​\({}=\rho_{-\theta}\):</p>
+<ul><li>\(\{\mathrm{id}\}\).</li>
+<li><b>Translations:</b> \(t_a\) and \(t_b\) are conjugate iff \(|a|=|b|\). One class for each length \(\ell\gt0\).</li>
+<li><b>Rotations:</b> a rotation by \(\theta\) about any point is conjugate to \(\rho_\theta\) (conjugate by a translation), and \(\rho_\theta\) is conjugate to \(\rho_{-\theta}\) (by \(r\)). One class for each angle \(\theta\in(0,\pi]\).</li>
+<li><b>Reflections:</b> all conjugate (any line can be moved to any other). One class.</li>
+<li><b>Glide reflections:</b> conjugate iff the glide lengths are equal. One class for each length \(\ell\gt0\).</li></ul>
+<p>Orientation-preserving and orientation-reversing isometries are never conjugate to each other, and the number of fixed points is the same for conjugate isometries.</p></div></details>
+</div>
+<div class="bq" id="hw7-1"><div class="bqh"><a class="rk" href="#list">#39</a><span class="bsrc">HW7 #1</span><a class="pill info" href="essentials.html#C3">C3</a><span class="meta">≈ 10 min</span><label class="can"><input type="checkbox" data-keep="bk-hw7-1">done</label></div><span class="why">Eleven class sizes; good drill for the formula.</span>
+<p class="q">Using the class equation, determine the number of elements in \(S_6\). (No points for writing only the number.)</p>
+<details><summary>Solution</summary><div class="sol">
+<p>The classes of \(S_6\) are the 11 cycle types; the size of each is \(6!/\prod k^{m_k}m_k!\).</p>
+<div class="tablebox"><table><thead><tr><th>Cycle type</th><th>Size</th><th>Cycle type</th><th>Size</th></tr></thead><tbody>
+<tr><td>\(1^6\)</td><td class="num">1</td><td>\(3+2+1\)</td><td class="num">\(720/6=120\)</td></tr>
+<tr><td>\(2+1^4\)</td><td class="num">\(720/(2\cdot24)=15\)</td><td>\(3+3\)</td><td class="num">\(720/(9\cdot2)=40\)</td></tr>
+<tr><td>\(2+2+1^2\)</td><td class="num">\(720/(4\cdot2\cdot2)\)​\({}=45\)</td><td>\(4+1^2\)</td><td class="num">\(720/(4\cdot2)=90\)</td></tr>
+<tr><td>\(2+2+2\)</td><td class="num">\(720/(8\cdot6)=15\)</td><td>\(4+2\)</td><td class="num">\(720/8=90\)</td></tr>
+<tr><td>\(3+1^3\)</td><td class="num">\(720/(3\cdot6)=40\)</td><td>\(5+1\)</td><td class="num">\(720/5=144\)</td></tr>
+<tr><td></td><td></td><td>\(6\)</td><td class="num">\(720/6=120\)</td></tr>
+</tbody></table></div>
+<p>To avoid circularity on the exam, count each class directly (for example the \(\binom62=15\) transpositions, the \(\binom63\cdot2=40\) three-cycles, the \(5!=120\) six-cycles) and then add: \(|S_6|\)​\({}=1\)​\({}+15\)​\({}+45\)​\({}+15\)​\({}+40\)​\({}+120\)​\({}+40\)​\({}+90\)​\({}+90\)​\({}+144\)​\({}+120\)​\({}=720\)​\({}=6!\).</p></div></details>
+</div>
+<div class="bq" id="hw7-2"><div class="bqh"><a class="rk" href="#list">#40</a><span class="bsrc">HW7 #2</span><a class="pill info" href="essentials.html#C2">C2</a><span class="meta">≈ 4 min</span><label class="can"><input type="checkbox" data-keep="bk-hw7-2">done</label></div><span class="why">One identity: \((gxg^{-1})^n\)​\({}=gx^ng^{-1}\).</span>
+<p class="q">Let \(\varphi(x)=x^n\) be the \(n\)th power map on a group \(G\). What can be said about how \(\varphi\) acts on conjugacy classes?</p>
+<details><summary>Solution</summary><div class="sol">
+<p>\((gxg^{-1})^n\)​\({}=gx^ng^{-1}\) (the inner \(g^{-1}g\) cancel). So conjugate elements have conjugate \(n\)th powers: \(\varphi(C_x)\subseteq C_{x^n}\). In fact \(\varphi(C_x)\)​\({}=C_{x^n}\), since any \(gx^ng^{-1}\) equals \(\varphi(gxg^{-1})\). So \(\varphi\) maps each conjugacy class <i>onto</i> a conjugacy class and induces a well-defined map on the set of classes, even though \(\varphi\) is usually not a homomorphism.</p></div></details>
+</div>
+<div class="bq" id="hw5-4"><div class="bqh"><a class="rk" href="#list">#41</a><span class="bsrc">HW5 #4</span><a class="pill info" href="essentials.html#P1">P1</a><span class="meta">≈ 12 min</span><label class="can"><input type="checkbox" data-keep="bk-hw5-4">done</label></div><span class="why">The grader's comments here are about proving both inclusions.</span>
+<p class="q">(a) \(Z(\Or(n))\). (b) \(Z(\SO(n))\). (c) \(\Or(n)\)​\({}\cong\SO(n)\times\Z_2\) iff \(n\) is odd.</p>
+<details><summary>Solution, with the grader's two points fixed</summary><div class="sol">
+<p><b>(a) \(Z(\Or(n))\)​\({}=\{\pm I\}\).</b> \(\pm I\) are orthogonal and commute with everything. Conversely let \(A\) commute with every orthogonal matrix. The sign-change matrix \(D_i\)​\({}=\operatorname{diag}(1,\dots,-1,\dots,1)\) is orthogonal; \(AD_i=D_iA\) forces the off-diagonal entries of row and column \(i\) to vanish, so \(A\) is diagonal. Permutation matrices are orthogonal; commuting with the one that swaps \(e_i\) and \(e_j\) forces \(a_{ii}=a_{jj}\). So \(A=cI\), and \(A^TA=I\) gives \(c=\pm1\). (The grader's comment: quoting \(Z(\GL_n)\) is not enough, because \(A\) is only known to commute with <i>orthogonal</i> matrices.)</p>
+<p><b>(b)</b> \(\SO(1)=\{1\}\). \(\SO(2)\) is abelian (\(\rho_\theta\rho_\phi\)​\({}=\rho_{\theta+\phi}\)), so it is its own center. For \(n\ge3\): \(\{I\}\) when \(n\) is odd and \(\{\pm I\}\) when \(n\) is even, since \(\det(-I)=(-1)^n\). (The posted solution writes "\(\mathrm{Id}\) otherwise"; for even \(n\ge4\) the matrix \(-I\) has determinant \(+1\) and is central, as the posted part (c) itself uses.)</p>
+<p><b>(c)</b> Use: \(G\cong H\times K\) when \(H,K\nsg G\), \(H\cap K=\{e\}\), \(HK=G\). Take \(H\)​\({}=\SO(n)\)​\({}=\ker(\det)\) and \(K\)​\({}=\{\pm I\}\)​\({}=Z(\Or(n))\); both are normal. <i>\(n\) odd:</i> \(\det(-I)=-1\), so \(H\cap K=\{I\}\); and any \(A\) with \(\det A=-1\) is \((-A)(-I)\) with \(\det(-A)=1\), so \(HK=\Or(n)\). Hence \(\Or(n)\)​\({}\cong\SO(n)\times\Z_2\). <i>\(n\) even:</i> \(-I\in\SO(n)\), so this pair fails; to rule out <i>any</i> isomorphism compare centers: \(Z(\Or(n))\) has order 2, while \(Z(\SO(n)\times\Z_2)\)​\({}=Z(\SO(n))\times\Z_2\) has order 4 for even \(n\ge4\), and for \(n=2\) the group \(\SO(2)\times\Z_2\) is abelian while \(\Or(2)\) is not.</p></div></details>
+</div>
+<div class="bq" id="hw5-2"><div class="bqh"><a class="rk" href="#list">#42</a><span class="bsrc">HW5 #2</span><a class="pill info" href="essentials.html#I1">I1</a><span class="meta">≈ 10 min</span><label class="can"><input type="checkbox" data-keep="bk-hw5-2">done</label></div><span class="why">Background for every dihedral problem.</span>
+<p class="q">\(D_n\) with \(x=\rho_{2\pi/n}\), \(y=r\): \(x^n=e\), \(y^2=e\), \(yxy^{-1}=x^{-1}\). Normal form, rotations, reflections.</p>
+<details><summary>Key results</summary><div class="sol">
+<p>Every element is \(x^ay^b\) with \(0\le a\lt n\), \(0\le b\lt2\), uniquely (uniqueness: \(x^{a-c}\)​\({}=y^{d-b}\in\langle x\rangle\cap\langle y\rangle\)​\({}=\{e\}\)). \(\rho_{2\pi k/n}\)​\({}=x^k\). The reflection in the line at angle \(s\pi/n\) is \(x^sy\) (because \(\rho_\theta r\) reflects in the line at angle \(\theta/2\)). If \(X=x^m\) with \(\gcd(m,n)=1\) and \(Y=x^ay\) is any reflection, then \(X^n=e\), \(Y^2=e\), \(YXY^{-1}=X^{-1}\), so \(x\mapsto X\), \(y\mapsto Y\) is an automorphism of \(D_n\).</p></div></details>
+</div>
+<div class="bq" id="pf-sylow"><div class="bqh"><a class="rk" href="#list">#43</a><span class="bsrc">Lecture 14</span><span class="pill">proof</span><span class="meta">≈ 8 min</span><label class="can"><input type="checkbox" data-keep="bk-pf-sylow">done</label></div><span class="why">The statements themselves are likely short-answer material.</span>
+<p class="q">State the three Sylow theorems. Then prove: (a) \(n_p=1\) iff the Sylow \(p\)-subgroup is normal; (b) if a prime \(p\) divides \(|G|\) then \(G\) has an element of order \(p\).</p>
+<details><summary>Solution</summary><div class="sol"><p>Write \(|G|=p^km\) with \(p\nmid m\). <b>I.</b> \(G\) has a subgroup of order \(p^k\) (a Sylow \(p\)-subgroup). <b>II.</b> Any two Sylow \(p\)-subgroups are conjugate, and every \(p\)-subgroup is contained in one. <b>III.</b> The number \(n_p\) of Sylow \(p\)-subgroups divides \(m\) and \(n_p\equiv1\pmod p\).</p><p>(a) Let \(H\) be a Sylow \(p\)-subgroup. If it is the only one: for any \(g\), \(gHg^{-1}\) is a subgroup of order \(p^k\), so it is a Sylow \(p\)-subgroup, so it equals \(H\); thus \(H\nsg G\). Conversely if \(H\nsg G\), any Sylow \(p\)-subgroup is \(gHg^{-1}=H\) by II.</p><p>(b) Take a Sylow \(p\)-subgroup \(H\) (\(|H|=p^k\), \(k\ge1\)) and \(x\in H\), \(x\ne e\). By Lagrange \(|x|=p^j\) with \(j\ge1\). Then \(y\)​\({}=x^{p^{j-1}}\ne e\) and \(y^p=e\), so \(|y|=p\).</p></div></details>
+</div>
+<div class="bq" id="pf-burnside"><div class="bqh"><a class="rk" href="#list">#44</a><span class="bsrc">Lecture 12</span><span class="pill">proof</span><span class="meta">≈ 7 min</span><label class="can"><input type="checkbox" data-keep="bk-pf-burnside">done</label></div><span class="why">A double-counting proof worth being able to reproduce.</span>
+<p class="q">State and prove Burnside's Lemma.</p>
+<details><summary>Solution</summary><div class="sol"><p><b>Statement.</b> For a finite group \(G\) acting on a finite set \(S\), the number of orbits is \(\frac1{|G|}\sum_{g\in G}|S^g|\), where \(S^g\)​\({}=\{s:g\cdot s\)​\({}=s\}\).</p><p><b>Proof.</b> Count the set \(\{(g,s):g\cdot s\)​\({}=s\}\) in two ways: by \(g\) it has \(\sum_g|S^g|\) elements, by \(s\) it has \(\sum_s|\Stab(s)|\). By Orbit–Stabilizer \(|\Stab(s)|\)​\({}=|G|/|O_s|\), so \(\sum_g|S^g|\)​\({}=|G|\sum_s\frac1{|O_s|}\). The orbits partition \(S\), and the points of one orbit \(O\) contribute \(|O|\cdot\frac1{|O|}\)​\({}=1\) in total. So \(\sum_s\frac1{|O_s|}\) is the number of orbits.</p></div></details>
+</div>
+<div class="bq" id="pf-lagrange"><div class="bqh"><a class="rk" href="#list">#45</a><span class="bsrc">Lecture 6</span><span class="pill">proof</span><span class="meta">≈ 7 min</span><label class="can"><input type="checkbox" data-keep="bk-pf-lagrange">done</label></div><span class="why">The most quoted theorem of the course.</span>
+<p class="q">State and prove Lagrange's Theorem, and deduce that a group of prime order is cyclic.</p>
+<details><summary>Solution</summary><div class="sol"><p><b>Statement.</b> If \(H\) is a subgroup of a finite group \(G\), then \(|H|\) divides \(|G|\); in fact \(|G|=[G:H]\,|H|\).</p><p><b>Proof.</b> The relation \(a\sim b\)​\({}\iff a^{-1}b\in H\) is an equivalence relation (reflexive: \(a^{-1}a=e\in H\); symmetric: \((a^{-1}b)^{-1}\)​\({}=b^{-1}a\in H\); transitive: \((a^{-1}b)(b^{-1}c)\)​\({}=a^{-1}c\in H\)) whose classes are the left cosets \(aH\). So the cosets partition \(G\). Each coset has \(|H|\) elements, because \(h\mapsto ah\) is a bijection \(H\to aH\) with inverse \(x\mapsto a^{-1}x\). With \([G:H]\) cosets of size \(|H|\), \(|G|=[G:H]\,|H|\).</p><p><b>Prime order.</b> Let \(|G|=p\) and \(a\ne e\). The order of \(a\) is the order of the subgroup \(\langle a\rangle\), which divides \(p\) and is not 1, so it is \(p\). Hence \(\langle a\rangle\)​\({}=G\).</p></div></details>
+</div>
+<div class="bq" id="pf-fit"><div class="bqh"><a class="rk" href="#list">#46</a><span class="bsrc">Lecture 8</span><span class="pill">proof</span><span class="meta">≈ 8 min</span><label class="can"><input type="checkbox" data-keep="bk-pf-fit">done</label></div><span class="why">Nine practice problems quote it.</span>
+<p class="q">State and prove the First Isomorphism Theorem.</p>
+<details><summary>Solution</summary><div class="sol"><p><b>Statement.</b> If \(\varphi:G\to G'\) is a homomorphism with kernel \(N\), then \(N\nsg G\) and \(G/N\)​\({}\cong\im\varphi\) via \(\bar\varphi(gN)\)​\({}=\varphi(g)\). If \(\varphi\) is surjective, \(G/N\cong G'\).</p><p><b>Proof.</b> \(N\) is normal: \(\varphi(gng^{-1})\)​\({}=\varphi(g)\,e\,\varphi(g)^{-1}\)​\({}=e\). Define \(\bar\varphi(gN)\)​\({}=\varphi(g)\). <i>Well defined:</i> if \(gN=hN\) then \(g^{-1}h\in N\), so \(\varphi(g)^{-1}\varphi(h)\)​\({}=\varphi(g^{-1}h)\)​\({}=e\) and \(\varphi(g)\)​\({}=\varphi(h)\). <i>Homomorphism:</i> \(\bar\varphi(gN\,hN)\)​\({}=\bar\varphi(ghN)\)​\({}=\varphi(g)\varphi(h)\). <i>Injective:</i> \(\bar\varphi(gN)=e\) means \(g\in N\), i.e. \(gN=N\) is the identity of \(G/N\). <i>Surjective onto \(\im\varphi\):</i> by definition.</p></div></details>
+</div>
+<div class="bq" id="pf-quot"><div class="bqh"><a class="rk" href="#list">#47</a><span class="bsrc">Lecture 7</span><span class="pill">proof</span><span class="meta">≈ 6 min</span><label class="can"><input type="checkbox" data-keep="bk-pf-quot">done</label></div><span class="why">The point of the definition of normal.</span>
+<p class="q">Let \(N\nsg G\). Prove that \((aN)(bN)=(ab)N\) is a well-defined operation on the set of cosets and makes it a group. Where is normality used?</p>
+<details><summary>Solution</summary><div class="sol"><p><i>Well defined.</i> Suppose \(aN=a'N\) and \(bN=b'N\), so \(a'=an_1\), \(b'=bn_2\) with \(n_1,n_2\in N\). Then \(a'b'\)​\({}=an_1bn_2\)​\({}=ab\,(b^{-1}n_1b)\,n_2\). Because \(N\) is normal, \(b^{-1}n_1b\in N\), so \(a'b'\in abN\) and \(a'b'N=abN\). <b>This is the only place normality is needed</b>; without it the product depends on the representatives.</p><p><i>Group.</i> Associativity comes from \(G\): \((aN\,bN)\,cN\)​\({}=(ab)cN\)​\({}=a(bc)N\)​\({}=aN\,(bN\,cN)\). Identity: \(eN=N\). Inverse of \(aN\): \(a^{-1}N\).</p></div></details>
+</div>
+<div class="bq" id="pf-cayley"><div class="bqh"><a class="rk" href="#list">#48</a><span class="bsrc">Lecture 13</span><span class="pill">proof</span><span class="meta">≈ 5 min</span><label class="can"><input type="checkbox" data-keep="bk-pf-cayley">done</label></div><span class="why">Short, and the lecture's sketch needs correcting.</span>
+<p class="q">Prove Cayley's Theorem: every finite group of order \(n\) is isomorphic to a subgroup of \(S_n\).</p>
+<details><summary>Solution</summary><div class="sol"><p>Let \(G\) act on itself by left multiplication. For \(g\in G\) the map \(\lambda_g:x\mapsto gx\) is a bijection of \(G\) (inverse \(\lambda_{g^{-1}}\)), so \(\lambda_g\in\Sym(G)\)​\({}\cong S_n\). \(g\mapsto\lambda_g\) is a homomorphism: \(\lambda_{gh}(x)\)​\({}=ghx\)​\({}=\lambda_g(\lambda_h(x))\). Its kernel is trivial: if \(\lambda_g\)​\({}=\mathrm{id}\) then \(g=ge=e\). So \(G\) is isomorphic to its image, a subgroup of \(\Sym(G)\).</p></div></details>
+</div>
+<div class="bq" id="pf-conjsn"><div class="bqh"><a class="rk" href="#list">#49</a><span class="bsrc">Lecture 13</span><span class="pill">proof</span><span class="meta">≈ 5 min</span><label class="can"><input type="checkbox" data-keep="bk-pf-conjsn">done</label></div><span class="why">The reason cycle type decides conjugacy.</span>
+<p class="q">Prove that for \(\sigma\in S_n\) and a cycle \((i_1\,\cdots\,i_k)\): \(\sigma(i_1\,\cdots\,i_k)\sigma^{-1}\)​\({}=(\sigma(i_1)\,\cdots\,\sigma(i_k))\). Deduce that conjugate permutations have the same cycle type.</p>
+<details><summary>Solution</summary><div class="sol"><p>Let \(\tau\)​\({}=(i_1\cdots i_k)\) and \(m\in[n]\). If \(m=\sigma(i_j)\): \(\sigma\tau\sigma^{-1}(m)\)​\({}=\sigma\tau(i_j)\)​\({}=\sigma(i_{j+1})\) (indices mod \(k\)). If \(m\) is not of that form, \(\sigma^{-1}(m)\) is fixed by \(\tau\), so \(\sigma\tau\sigma^{-1}(m)\)​\({}=m\). That is exactly the cycle \((\sigma(i_1)\cdots\sigma(i_k))\). For a product of disjoint cycles, \(\sigma c_1\cdots c_r\sigma^{-1}\)​\({}=(\sigma c_1\sigma^{-1})\cdots(\sigma c_r\sigma^{-1})\), a product of disjoint cycles of the same lengths.</p></div></details>
+</div>
+<div class="bq" id="mt-ec"><div class="bqh"><a class="rk" href="#list">#50</a><span class="bsrc">Midterm</span><a class="pill info" href="essentials.html#P4">P4</a><span class="meta">≈ 5 min</span><label class="can"><input type="checkbox" data-keep="bk-mt-ec">done</label></div><span class="why">Needed only Lagrange.</span>
+<p class="q">Let \(a,b\) be non-identity elements of different orders in a group \(G\) of order 55. Prove that the only subgroup containing both is \(G\).</p>
+<details><summary>Solution</summary><div class="sol"><p>By Lagrange \(|a|,|b|\in\{5,11,55\}\) (not 1), and they differ. Let \(K\le G\) contain \(a\) and \(b\). Then \(\langle a\rangle,\)​\(\,\langle b\rangle\)​\({}\le K\), so \(|a|\) and \(|b|\) divide \(|K|\), hence \(\lcm(|a|,|b|)\) divides \(|K|\). Two different numbers from \(\{5,11,55\}\) always have lcm 55. So \(55\) divides \(|K|\le55\), and \(K=G\).</p></div></details>
+</div>
+<div class="bq" id="mt-tf"><div class="bqh"><a class="rk" href="#list">#51</a><span class="bsrc">Midterm</span><a class="pill info" href="essentials.html#F1">F1</a><span class="meta">≈ 6 min</span><label class="can"><input type="checkbox" data-keep="bk-mt-tf">done</label></div><span class="why">Format practice: a "false" without a reason lost half its credit.</span>
+<p class="q">(a) \(6\Z\subseteq4\Z\). (b) \(\varphi\) surjective and \(\ord(a)=5\) imply \(\ord(\varphi(a))\)​\({}=5\). (c) \(\sigma\)​\({}=(1\,6)(3\,5\,4)\), \(\tau=(1\,3\,6)\): \(\sigma\tau\sigma^{-1}\)​\({}=(1\,5\,6)\). (d) \(aH\cap bH\ne\emptyset\)​\({}\Rightarrow aH\)​\({}=bH\). (e) \(A\mapsto A^{-1}\) is a homomorphism on \(\SL_4(\R)\).</p>
+<details><summary>Answers with the one-line reasons</summary><div class="sol"><p>(a) F: \(6\in6\Z\) but \(6\notin4\Z\). (b) F: \(\ord(\varphi(a))\) divides 5, so it may be 1; e.g. \(G\to\{e\}\). (c) F: \(\sigma\tau\sigma^{-1}\)​\({}=(\sigma(1)\,\sigma(3)\,\sigma(6))\)​\({}=(6\,5\,1)\)​\({}=(1\,6\,5)\). (d) T: cosets partition \(G\). (e) F: \((AB)^{-1}\)​\({}=B^{-1}A^{-1}\), which differs from \(A^{-1}B^{-1}\) when \(A,B\) do not commute.</p></div></details>
+</div>
+<div class="bq" id="mt-mc"><div class="bqh"><a class="rk" href="#list">#52</a><span class="bsrc">Midterm</span><a class="pill info" href="essentials.html#F1">F1</a><span class="meta">≈ 4 min</span><label class="can"><input type="checkbox" data-keep="bk-mt-mc">done</label></div><span class="why">Three one-line facts.</span>
+<p class="q">5. \(|G|=35\): orders of proper nontrivial subgroups. 6. \(8\Z\cap6\Z\). 7. Order of \((3,(1\,2\,5)(3\,4))\) in \(\Z_6\times S_5\).</p>
+<details><summary>Answers</summary><div class="sol"><p>5. (b) 5, 7: divisors of 35 other than 1 and 35. 6. (c) \(24\Z\): \(\lcm(8,6)=24\). 7. (c) 6: \(|3|=2\) in \(\Z_6\), \(|(1\,2\,5)(3\,4)|\)​\({}=\lcm(3,2)\)​\({}=6\), and \(\lcm(2,6)=6\).</p></div></details>
+</div>
+<div class="bq" id="mt-w1"><div class="bqh"><a class="rk" href="#list">#53</a><span class="bsrc">Midterm</span><a class="pill info" href="essentials.html#P3">P3</a><span class="meta">≈ 5 min</span><label class="can"><input type="checkbox" data-keep="bk-mt-w1">done</label></div><span class="why">The first half of fp8.</span>
+<p class="q">\(\sigma_g(x)\)​\({}=gxg^{-1}\). (a) Homomorphism. (b) Injective.</p>
+<details><summary>Solution</summary><div class="sol"><p>(a) \(\sigma_g(xy)\)​\({}=gxyg^{-1}\)​\({}=gx(g^{-1}g)yg^{-1}\)​\({}=\sigma_g(x)\sigma_g(y)\). (b) If \(\sigma_g(x)=e\) then \(x=g^{-1}eg=e\), so \(\ker\sigma_g\)​\({}=\{e\}\) and \(\sigma_g\) is injective.</p></div></details>
+</div>
+<div class="bq" id="hw4-1"><div class="bqh"><a class="rk" href="#list">#54</a><span class="bsrc">HW4 #1</span><a class="pill info" href="essentials.html#S2">S2</a><span class="meta">≈ 4 min</span><label class="can"><input type="checkbox" data-keep="bk-hw4-1">done</label></div><span class="why">The grader's comment: "\(h^p=e\)" is not yet "order \(p\)".</span>
+<p class="q">Does every group whose order is a power of a prime \(p\) contain an element of order \(p\)?</p>
+<details><summary>Solution</summary><div class="sol"><p>Yes (for order \(p^k\) with \(k\ge1\)). Pick \(g\ne e\). By Lagrange \(|g|\) divides \(p^k\) and is not 1, so \(|g|=p^j\) with \(j\ge1\). Let \(h=g^{p^{j-1}}\). Then \(h\ne e\) (the exponent is smaller than the order of \(g\)) and \(h^p=g^{p^j}=e\). So \(|h|\) divides \(p\) and is not 1: \(|h|=p\). (Stopping at "\(h^p=e\)" is not enough; that only shows the order divides \(p\).)</p></div></details>
+</div>
+<div class="bq" id="hw4-2"><div class="bqh"><a class="rk" href="#list">#55</a><span class="bsrc">HW4 #2</span><a class="pill info" href="essentials.html#P1">P1</a><span class="meta">≈ 5 min</span><label class="can"><input type="checkbox" data-keep="bk-hw4-2">done</label></div><span class="why">Used constantly without comment.</span>
+<p class="q">Prove that every subgroup of index 2 is normal, and show by example that a subgroup of index 3 need not be.</p>
+<details><summary>Solution</summary><div class="sol"><p>Let \([G:H]=2\). The left cosets partition \(G\) into two sets, one of which is \(H\); so the other is \(G\setminus H\). The same holds for right cosets. If \(g\in H\) then \(gH=H=Hg\). If \(g\notin H\) then \(gH\)​\({}=G\setminus H\)​\({}=Hg\). So \(gH=Hg\) for all \(g\), i.e. \(H\nsg G\).</p><p>Index 3: \(H\)​\({}=\{e,(1\,2)\}\)​\({}\le S_3\). \((1\,3)(1\,2)(1\,3)^{-1}\)​\({}=(2\,3)\notin H\).</p></div></details>
+</div>
+<div class="bq" id="hw3-6"><div class="bqh"><a class="rk" href="#list">#56</a><span class="bsrc">HW3 #6</span><a class="pill info" href="essentials.html#P4">P4</a><span class="meta">≈ 4 min</span><label class="can"><input type="checkbox" data-keep="bk-hw3-6">done</label></div><span class="why">The original of midterm written 3.</span>
+<p class="q">Let \(\varphi:G\to H\) be a homomorphism with \(|G|=18\), \(|H|=15\), not trivial. What is the order of the kernel?</p>
+<details><summary>Solution</summary><div class="sol"><p>\(|G|\)​\({}=|\ker\varphi|\)​\({}\cdot|\im\varphi|\) (counting formula for the kernel; First Isomorphism Theorem), so \(|\im\varphi|\) divides 18. \(\im\varphi\le H\), so by Lagrange it divides 15. Hence \(|\im\varphi|\) divides \(\gcd(18,15)=3\), and it is not 1 because \(\varphi\) is not trivial. So \(|\im\varphi|=3\) and \(|\ker\varphi|\)​\({}=18/3\)​\({}=6\).</p></div></details>
+</div>
+<div class="bq" id="hw3-7"><div class="bqh"><a class="rk" href="#list">#57</a><span class="bsrc">HW3 #7</span><a class="pill info" href="essentials.html#S2">S2</a><span class="meta">≈ 6 min</span><label class="can"><input type="checkbox" data-keep="bk-hw3-7">done</label></div><span class="why">A counting argument that foreshadows Sylow.</span>
+<p class="q">Does a group of order 35 contain an element of order 5? Of order 7?</p>
+<details><summary>Solution</summary><div class="sol"><p>Yes to both. By Lagrange every element has order 1, 5, 7 or 35. If some \(x\) has order 35, then \(x^7\) has order 5 and \(x^5\) has order 7. Otherwise every non-identity element has order 5 or 7. Two different subgroups of prime order \(p\) meet only in \(e\), so the elements of order 5 come in batches of 4 and those of order 7 in batches of 6. If there were no element of order 7, the 34 non-identity elements would give \(34=4k\), impossible; if none of order 5, \(34=6k\), impossible. So both orders occur. (With Sylow's First Theorem this is immediate: 5 and 7 divide 35.)</p></div></details>
+</div>
+<div class="bq" id="hw4-4"><div class="bqh"><a class="rk" href="#list">#58</a><span class="bsrc">HW4 #4</span><a class="pill info" href="essentials.html#P1">P1</a><span class="meta">≈ 12 min</span><label class="can"><input type="checkbox" data-keep="bk-hw4-4">done</label></div><span class="why">Cosets, quotient and product theorem in one problem.</span>
+<p class="q">In \(D_{10}\) (order 20, \(x^{10}=e\), \(y^2=e\), \(yxy^{-1}=x^{-1}\)) let \(H=\{e,x^5\}\). (a) Compute the left cosets of \(H\). (b) Prove \(H\) is normal and \(D_{10}/H\cong D_5\). (c) Is \(D_{10}\)​\({}\cong D_5\times H\)?</p>
+<details><summary>Solution</summary><div class="sol"><p>(a) Ten cosets of size 2: \(x^iH\)​\({}=\{x^i,x^{i+5}\}\) and \(x^iyH\)​\({}=\{x^iy,\ x^iyx^5\}\)​\({}=\{x^iy,\ x^{i+5}y\}\) for \(i=0,\dots,4\) (using \(yx^5=x^{-5}y=x^5y\)).</p><p>(b) \(x^5\) commutes with \(x\), and \(yx^5y^{-1}\)​\({}=x^{-5}\)​\({}=x^5\), so \(x^5\) commutes with the generators, hence with everything: \(H\le Z(D_{10})\), so \(H\) is normal. Define \(\varphi:D_{10}\to D_5\)​\({}=\langle r,s\rangle\) by \(\varphi(x^ay^b)\)​\({}=r^as^b\). It is well defined (\(r^{10}=e\)) and respects the relations, so it is a homomorphism; it is onto; and \(\varphi(x^ay^b)=e\) iff \(b=0\) and \(5\mid a\), so \(\ker\varphi\)​\({}=\{e,x^5\}\)​\({}=H\). By the First Isomorphism Theorem \(D_{10}/H\cong D_5\).</p><p>(c) Yes. Let \(K\)​\({}=\langle x^2,y\rangle\); it has the 10 elements \(x^{2a}\), \(x^{2a}y\), and \(x^2,y\) satisfy the relations of \(D_5\), so \(K\cong D_5\). \(K\) has index 2, so it is normal; \(H\) is normal; \(H\cap K=\{e\}\) (\(x^5\) is an odd power of \(x\)); and \(|HK|=20\). By the product theorem \(D_{10}\)​\({}\cong K\times H\)​\({}\cong D_5\times H\).</p></div></details>
+</div>
+<div class="bq" id="hw4-7"><div class="bqh"><a class="rk" href="#list">#59</a><span class="bsrc">HW4 #7</span><a class="pill info" href="essentials.html#P1">P1</a><span class="meta">≈ 10 min</span><label class="can"><input type="checkbox" data-keep="bk-hw4-7">done</label></div><span class="why">Finding the right homomorphism for each part.</span>
+<p class="q">Let \(G\) be the group of real matrices \(\begin{pmatrix}a&amp;b\\0&amp;d\end{pmatrix}\), \(a,d\ne0\). For each subset decide whether it is a subgroup and whether it is normal; if normal, identify \(G/S\). (a) \(b=0\). (b) \(d=1\). (c) \(a=d\).</p>
+<details><summary>Solution</summary><div class="sol"><p>Recall \(\begin{pmatrix}a&amp;b\\0&amp;d\end{pmatrix}\begin{pmatrix}a'&amp;b'\\0&amp;d'\end{pmatrix}\)​\({}=\begin{pmatrix}aa'&amp;ab'+bd'\\0&amp;dd'\end{pmatrix}\).</p><p>(a) The diagonal matrices: a subgroup (products and inverses of invertible diagonal matrices are diagonal). Not normal: \(\begin{pmatrix}1&amp;1\\0&amp;1\end{pmatrix}\begin{pmatrix}a&amp;0\\0&amp;d\end{pmatrix}\begin{pmatrix}1&amp;-1\\0&amp;1\end{pmatrix}\)​\({}=\begin{pmatrix}a&amp;d-a\\0&amp;d\end{pmatrix}\), which is not diagonal when \(a\ne d\).</p><p>(b) \(A\mapsto d\) is a homomorphism \(G\to\R^\times\) (the bottom-right entry of a product is \(dd'\)), it is onto, and its kernel is \(S=\{d=1\}\). So \(S\) is a normal subgroup and \(G/S\cong\R^\times\).</p><p>(c) \(A\mapsto a/d\) is a homomorphism \(G\to\R^\times\) (\(\frac{aa'}{dd'}\)​\({}=\frac ad\)​\({}\cdot\frac{a'}{d'}\)), onto, with kernel \(S=\{a=d\}\). So \(S\) is a normal subgroup and \(G/S\cong\R^\times\).</p></div></details>
+</div>
+<div class="bq" id="hw4-6"><div class="bqh"><a class="rk" href="#list">#60</a><span class="bsrc">HW4 #6</span><a class="pill info" href="essentials.html#P1">P1</a><span class="meta">≈ 6 min</span><label class="can"><input type="checkbox" data-keep="bk-hw4-6">done</label></div><span class="why">"Describe the cosets" practice, like midterm 2(c).</span>
+<p class="q">Let \(H\)​\({}=\{\pm1,\pm i\}\)​\({}\le G\)​\({}=\C^\times\). Describe the cosets of \(H\) explicitly. Is \(G/H\cong G\)?</p>
+<details><summary>Solution</summary><div class="sol"><p>\(zH\)​\({}=\{z,-z,iz,-iz\}\): the four points obtained by rotating \(z\) through multiples of \(90^\circ\), i.e. the corners of a square centered at 0. Two numbers are in the same coset iff they have the same fourth power.</p><p>Yes: \(\varphi(z)=z^4\) is a homomorphism \(\C^\times\to\C^\times\) (\((zw)^4=z^4w^4\)), it is surjective (every nonzero complex number has a fourth root), and \(\ker\varphi\)​\({}=\{z:z^4\)​\({}=1\}\)​\({}=H\). By the First Isomorphism Theorem \(G/H\cong G\).</p></div></details>
+</div>
+<div class="bq" id="hw3-8"><div class="bqh"><a class="rk" href="#list">#61</a><span class="bsrc">HW3 #8</span><a class="pill info" href="essentials.html#C1">C1</a><span class="meta">≈ 10 min</span><label class="can"><input type="checkbox" data-keep="bk-hw3-8">done</label></div><span class="why">Both inclusions; lost a point on the homework.</span>
+<p class="q">Determine the center of \(\GL_n(\R)\).</p>
+<details><summary>Solution</summary><div class="sol"><p><b>Claim:</b> \(Z=\{cI:c\ne0\}\). Scalar matrices commute with every matrix. Conversely suppose \(A\) commutes with every invertible matrix. For \(i\ne j\) let \(E_{ij}\) be the matrix with a single 1 in position \((i,j)\); \(I+E_{ij}\) is invertible (determinant 1), and \(A(I+E_{ij})\)​\({}=(I+E_{ij})A\) gives \(AE_{ij}=E_{ij}A\). The matrix \(AE_{ij}\) is zero except for column \(j\), which is column \(i\) of \(A\); \(E_{ij}A\) is zero except for row \(i\), which is row \(j\) of \(A\). Comparing the \((k,j)\) entries: \(a_{ki}=0\) for \(k\ne i\), and \(a_{ii}=a_{jj}\). So \(A\) is diagonal with all diagonal entries equal: \(A=cI\), with \(c\ne0\) since \(A\) is invertible. (Both inclusions are needed; the grader's comment on this problem was exactly that.)</p></div></details>
+</div>
+<div class="bq" id="hw3-9"><div class="bqh"><a class="rk" href="#list">#62</a><span class="bsrc">HW3 #9</span><a class="pill info" href="essentials.html#P3">P3</a><span class="meta">≈ 6 min</span><label class="can"><input type="checkbox" data-keep="bk-hw3-9">done</label></div><span class="why">Extends midterm written 4.</span>
+<p class="q">Let \(G\) be a finite group. Under what circumstances is \(\Phi(x)=x^2\) an automorphism of \(G\)?</p>
+<details><summary>Solution</summary><div class="sol"><p><b>Exactly when \(G\) is abelian of odd order.</b> \(\Phi\) is a homomorphism iff \((ab)^2=a^2b^2\) for all \(a,b\), iff \(G\) is abelian (HW2 #3). Given that, \(\Phi\) is injective iff \(\ker\Phi\)​\({}=\{x:x^2\)​\({}=e\}\) is trivial, iff \(G\) has no element of order 2; for a finite group, injective implies bijective. If \(|G|\) is odd there is no element of order 2 (Lagrange). If \(|G|\) is even there is one (pair each element with its inverse; \(e\) is unpaired, so some other element is its own inverse).</p></div></details>
+</div>
+<div class="bq" id="hw2-3"><div class="bqh"><a class="rk" href="#list">#63</a><span class="bsrc">HW2 #3</span><a class="pill info" href="essentials.html#P2">P2</a><span class="meta">≈ 4 min</span><label class="can"><input type="checkbox" data-keep="bk-hw2-3">done</label></div><span class="why">The original of midterm written 4.</span>
+<p class="q">Prove that \(G\) is abelian if and only if \(a^2b^2=(ab)^2\) for all \(a,b\in G\).</p>
+<details><summary>Solution</summary><div class="sol"><p>(\(\Rightarrow\)) If \(G\) is abelian, \((ab)^2\)​\({}=abab\)​\({}=a(ba)b\)​\({}=a(ab)b\)​\({}=a^2b^2\). (\(\Leftarrow\)) If \(aabb=abab\) for all \(a,b\), multiply on the left by \(a^{-1}\) and on the right by \(b^{-1}\): \(ab=ba\).</p></div></details>
+</div>
+<h3 id="t3">Tier 3 · For completeness</h3>
+<p class="tierp">The remaining first-half homework and practice problems, and the bonus problems. Quick to redo; useful if a definition feels shaky. <span class="meta">29 questions, about 2.4 hours.</span></p>
+<div class="bq" id="hw4-5"><div class="bqh"><a class="rk" href="#list">#64</a><span class="bsrc">HW4 #5</span><a class="pill info" href="essentials.html#P2">P2</a><span class="meta">≈ 4 min</span><label class="can"><input type="checkbox" data-keep="bk-hw4-5">done</label></div><span class="why">Two inclusions.</span>
+<p class="q">Let \(Z_i\) be the center of \(G_i\). Prove that the center of \(G_1\times G_2\) is \(Z_1\times Z_2\).</p>
+<details><summary>Solution</summary><div class="sol"><p>(\(\supseteq\)) If \(z_1\in Z_1\), \(z_2\in Z_2\): \((z_1,z_2)(g_1,g_2)\)​\({}=(z_1g_1,z_2g_2)\)​\({}=(g_1z_1,g_2z_2)\)​\({}=(g_1,g_2)(z_1,z_2)\). (\(\subseteq\)) If \((a,b)\) is central, then commuting with \((g_1,e)\) gives \(ag_1=g_1a\) for all \(g_1\), so \(a\in Z_1\); commuting with \((e,g_2)\) gives \(b\in Z_2\).</p></div></details>
+</div>
+<div class="bq" id="hw4-8"><div class="bqh"><a class="rk" href="#list">#65</a><span class="bsrc">HW4 #8</span><a class="pill info" href="essentials.html#P3">P3</a><span class="meta">≈ 5 min</span><label class="can"><input type="checkbox" data-keep="bk-hw4-8">done</label></div><span class="why">A subgroup check with maps.</span>
+<p class="q">Prove that the set \(\Aut(G)\) of automorphisms of \(G\) is a subgroup of \(\Sym(G)\), the group of all bijections \(G\to G\) under composition.</p>
+<details><summary>Solution</summary><div class="sol"><p>Each automorphism is a bijection of \(G\), so \(\Aut(G)\subseteq\Sym(G)\). <i>Identity:</i> the identity map is a bijective homomorphism. <i>Closure:</i> if \(\alpha,\beta\in\Aut(G)\) then \(\alpha\circ\beta\) is a bijection and \(\alpha(\beta(xy))\)​\({}=\alpha(\beta(x)\beta(y))\)​\({}=\alpha(\beta(x))\,\alpha(\beta(y))\). <i>Inverses:</i> \(\alpha^{-1}\) is a bijection; for \(u=\alpha(x)\), \(v=\alpha(y)\): \(\alpha^{-1}(uv)\)​\({}=\alpha^{-1}(\alpha(xy))\)​\({}=xy\)​\({}=\alpha^{-1}(u)\alpha^{-1}(v)\).</p></div></details>
+</div>
+<div class="bq" id="hw4-3"><div class="bqh"><a class="rk" href="#list">#66</a><span class="bsrc">HW4 #3</span><span class="pill">basics</span><span class="meta">≈ 3 min</span><label class="can"><input type="checkbox" data-keep="bk-hw4-3">done</label></div><span class="why">Modular arithmetic.</span>
+<p class="q">What are the possible values of \(a^2\) modulo 4? Modulo 8?</p>
+<details><summary>Solution</summary><div class="sol"><p>\(a^2\bmod n\) depends only on \(a\bmod n\). Mod 4: \(0^2,1^2,2^2,3^2\)​\({}=0,1,0,1\): values \(0,1\). Mod 8: \(0,1,4,9,16,25,36,49\)​\({}\equiv0,1,4,1,0,1,4,1\): values \(0,1,4\) (odd squares are always \(1\) mod 8).</p></div></details>
+</div>
+<div class="bq" id="hw3-1"><div class="bqh"><a class="rk" href="#list">#67</a><span class="bsrc">HW3 #1</span><a class="pill info" href="essentials.html#C3">C3</a><span class="meta">≈ 3 min</span><label class="can"><input type="checkbox" data-keep="bk-hw3-1">done</label></div><span class="why">Order = lcm of cycle lengths.</span>
+<p class="q">How many elements of order 2 does \(S_4\) contain?</p>
+<details><summary>Solution</summary><div class="sol"><p>The order of a permutation is the lcm of its cycle lengths, so order 2 means cycle type \(2+1+1\) or \(2+2\). Transpositions: \(\binom42=6\). Products of two disjoint transpositions: \(3\). Total \(9\).</p></div></details>
+</div>
+<div class="bq" id="hw3-2"><div class="bqh"><a class="rk" href="#list">#68</a><span class="bsrc">HW3 #2</span><span class="pill">basics</span><span class="meta">≈ 8 min</span><label class="can"><input type="checkbox" data-keep="bk-hw3-2">done</label></div><span class="why">Euclid's algorithm with back-substitution.</span>
+<p class="q">Let \(a=123\), \(b=321\). (a) Compute \(d=\gcd(a,b)\) and write \(d=ar+bs\). (b) What subgroup of \(\Z\) is generated by \(a\Z\cup b\Z\)? (c) What is \(a\Z\cap b\Z\)?</p>
+<details><summary>Solution</summary><div class="sol"><p>(a) \(321=2\cdot123+75\); \(123=75+48\); \(75=48+27\); \(48=27+21\); \(27=21+6\); \(21=3\cdot6+3\); \(6=2\cdot3+0\). So \(d=3\). Back-substituting: \(3\)​\({}=21-3\cdot6\)​\({}=4\cdot21-3\cdot27\)​\({}=4\cdot48-7\cdot27\)​\({}=11\cdot48-7\cdot75\)​\({}=11\cdot123-18\cdot75\)​\({}=47\cdot123-18\cdot321\). Check: \(5781-5778=3\).</p><p>(b) \(a\Z+b\Z\)​\({}=\gcd(a,b)\Z\)​\({}=3\Z\). (c) \(a\Z\cap b\Z\)​\({}=\lcm(a,b)\Z\), and \(\lcm\)​\({}=\frac{123\cdot321}3\)​\({}=13161\): \(13161\Z\).</p></div></details>
+</div>
+<div class="bq" id="hw3-3"><div class="bqh"><a class="rk" href="#list">#69</a><span class="bsrc">HW3 #3</span><a class="pill info" href="essentials.html#P1">P1</a><span class="meta">≈ 5 min</span><label class="can"><input type="checkbox" data-keep="bk-hw3-3">done</label></div><span class="why">Kernel and image of a homomorphism.</span>
+<p class="q">Let \(U\) be the group of matrices \(A\)​\({}=\begin{pmatrix}a&amp;b\\0&amp;d\end{pmatrix}\) in \(\GL_2(\R)\) and \(\varphi:U\to\R^\times\), \(\varphi(A)=a^2\). Prove \(\varphi\) is a homomorphism and find its kernel and image.</p>
+<details><summary>Solution</summary><div class="sol"><p>\(\begin{pmatrix}a&amp;b\\0&amp;d\end{pmatrix}\begin{pmatrix}a'&amp;b'\\0&amp;d'\end{pmatrix}\)​\({}=\begin{pmatrix}aa'&amp;ab'+bd'\\0&amp;dd'\end{pmatrix}\), so \(\varphi(AA')\)​\({}=(aa')^2\)​\({}=a^2a'^2\)​\({}=\varphi(A)\varphi(A')\). (Note \(a\ne0\) since \(\det A=ad\ne0\).) Kernel: \(a^2=1\), i.e. the matrices with \(a=\pm1\). Image: \(\{a^2:a\ne0\}\), the positive reals.</p></div></details>
+</div>
+<div class="bq" id="hw3-4"><div class="bqh"><a class="rk" href="#list">#70</a><span class="bsrc">HW3 #4</span><a class="pill info" href="essentials.html#C2">C2</a><span class="meta">≈ 2 min</span><label class="can"><input type="checkbox" data-keep="bk-hw3-4">done</label></div><span class="why">One line.</span>
+<p class="q">Prove that in a group the products \(ab\) and \(ba\) are conjugate.</p>
+<details><summary>Solution</summary><div class="sol"><p>\(a^{-1}(ab)a\)​\({}=(a^{-1}a)ba\)​\({}=ba\). So \(ba\) is the conjugate of \(ab\) by \(a^{-1}\).</p></div></details>
+</div>
+<div class="bq" id="hw3-5"><div class="bqh"><a class="rk" href="#list">#71</a><span class="bsrc">HW3 #5</span><a class="pill info" href="essentials.html#C2">C2</a><span class="meta">≈ 4 min</span><label class="can"><input type="checkbox" data-keep="bk-hw3-5">done</label></div><span class="why">Three checks.</span>
+<p class="q">Show that "\(a\sim b\) if \(b=gag^{-1}\) for some \(g\)" is an equivalence relation.</p>
+<details><summary>Solution</summary><div class="sol"><p>Reflexive: \(a=eae^{-1}\). Symmetric: if \(b=gag^{-1}\) then \(a\)​\({}=g^{-1}b(g^{-1})^{-1}\). Transitive: if \(b=gag^{-1}\) and \(c=hbh^{-1}\) then \(c=(hg)a(hg)^{-1}\).</p></div></details>
+</div>
+<div class="bq" id="hw2-8"><div class="bqh"><a class="rk" href="#list">#72</a><span class="bsrc">HW2 #8</span><span class="pill">basics</span><span class="meta">≈ 7 min</span><label class="can"><input type="checkbox" data-keep="bk-hw2-8">done</label></div><span class="why">Division algorithm argument.</span>
+<p class="q">Prove that every subgroup of a cyclic group is cyclic.</p>
+<details><summary>Solution</summary><div class="sol"><p>Let \(G\)​\({}=\langle x\rangle\), \(H\le G\). If \(H=\{e\}\), done. Otherwise \(H\) contains \(x^k\) with \(k\ne0\) and its inverse \(x^{-k}\), so it contains a positive power of \(x\). Let \(a\gt0\) be least with \(x^a\in H\). Then \(\langle x^a\rangle\subseteq H\). Conversely if \(x^n\in H\), divide: \(n=aq+r\), \(0\le r\lt a\). Then \(x^r\)​\({}=x^n(x^a)^{-q}\in H\), and minimality of \(a\) forces \(r=0\). So \(x^n=(x^a)^q\) and \(H\)​\({}=\langle x^a\rangle\).</p></div></details>
+</div>
+<div class="bq" id="hw2-9"><div class="bqh"><a class="rk" href="#list">#73</a><span class="bsrc">HW2 #9</span><a class="pill info" href="essentials.html#P1">P1</a><span class="meta">≈ 3 min</span><label class="can"><input type="checkbox" data-keep="bk-hw2-9">done</label></div><span class="why">One-step subgroup test.</span>
+<p class="q">Let \(\varphi:G\to H\) be a homomorphism. Prove that \(\ker\varphi\) is a subgroup of \(G\).</p>
+<details><summary>Solution</summary><div class="sol"><p>\(\varphi(e_G)=e_H\) (from \(\varphi(e)\)​\({}=\varphi(e)\varphi(e)\)), so \(e_G\in\ker\varphi\). If \(a,b\in\ker\varphi\) then \(\varphi(ab^{-1})\)​\({}=\varphi(a)\varphi(b)^{-1}\)​\({}=e_H\), so \(ab^{-1}\in\ker\varphi\).</p></div></details>
+</div>
+<div class="bq" id="hw2-10"><div class="bqh"><a class="rk" href="#list">#74</a><span class="bsrc">HW2 #10</span><a class="pill info" href="essentials.html#P1">P1</a><span class="meta">≈ 4 min</span><label class="can"><input type="checkbox" data-keep="bk-hw2-10">done</label></div><span class="why">A standard example.</span>
+<p class="q">Let \(f:(\R,+)\to(\C^\times,\times)\), \(f(x)=e^{ix}\). Prove \(f\) is a homomorphism and find its kernel and image.</p>
+<details><summary>Solution</summary><div class="sol"><p>\(f(x+y)\)​\({}=e^{i(x+y)}\)​\({}=e^{ix}e^{iy}\)​\({}=f(x)f(y)\). Kernel: \(e^{ix}\)​\({}=1\)​\({}\iff\cos x\)​\({}=1,\ \sin x\)​\({}=0\)​\({}\iff x\in2\pi\Z\). Image: \(e^{ix}\)​\({}=\cos x+i\sin x\) runs over all complex numbers of absolute value 1, the unit circle. (So \(\R/2\pi\Z\cong\) the unit circle by the First Isomorphism Theorem.)</p></div></details>
+</div>
+<div class="bq" id="hw2-4"><div class="bqh"><a class="rk" href="#list">#75</a><span class="bsrc">HW2 #4</span><span class="pill">basics</span><span class="meta">≈ 3 min</span><label class="can"><input type="checkbox" data-keep="bk-hw2-4">done</label></div><span class="why">One-step test.</span>
+<p class="q">Let \(H,K\le G\). Prove that \(H\cap K\le G\).</p>
+<details><summary>Solution</summary><div class="sol"><p>\(e\in H\) and \(e\in K\), so \(H\cap K\) is nonempty. Let \(a,b\in H\cap K\). Since \(H\) is a subgroup, \(ab^{-1}\in H\); likewise \(ab^{-1}\in K\). So \(ab^{-1}\in H\cap K\), and \(H\cap K\) is a subgroup by the one-step test.</p></div></details>
+</div>
+<div class="bq" id="hw2-5"><div class="bqh"><a class="rk" href="#list">#76</a><span class="bsrc">HW2 #5</span><span class="pill">basics</span><span class="meta">≈ 2 min</span><label class="can"><input type="checkbox" data-keep="bk-hw2-5">done</label></div><span class="why">The standard counterexample.</span>
+<p class="q">Give a group \(G\) and subgroups \(H,K\) such that \(H\cup K\) is not a subgroup.</p>
+<details><summary>Solution</summary><div class="sol"><p>\(G=\Z\), \(H=2\Z\), \(K=3\Z\): \(2,3\in H\cup K\) but \(2+3\)​\({}=5\notin H\cup K\). (In \(S_3\): \(\{e,\)​\(\,(1\,2)\}\cup\{e,\)​\(\,(1\,3)\}\) is not closed either.)</p></div></details>
+</div>
+<div class="bq" id="hw2-6"><div class="bqh"><a class="rk" href="#list">#77</a><span class="bsrc">HW2 #6</span><span class="pill">basics</span><span class="meta">≈ 2 min</span><label class="can"><input type="checkbox" data-keep="bk-hw2-6">done</label></div><span class="why">Counterexample.</span>
+<p class="q">If a subgroup \(H\) of \(G\) is abelian, must \(G\) be abelian?</p>
+<details><summary>Solution</summary><div class="sol"><p>No. \(H\)​\({}=\{e,\)​\(\,(1\,2\,3),\)​\(\,(1\,3\,2)\}\) is an abelian (cyclic) subgroup of \(S_3\), which is not abelian. Even \(H=\{e\}\) works.</p></div></details>
+</div>
+<div class="bq" id="hw2-7"><div class="bqh"><a class="rk" href="#list">#78</a><span class="bsrc">HW2 #7</span><span class="pill">basics</span><span class="meta">≈ 3 min</span><label class="can"><input type="checkbox" data-keep="bk-hw2-7">done</label></div><span class="why">Definition check.</span>
+<p class="q">If \(H\le G\) and \(K\le H\), prove that \(K\le G\).</p>
+<details><summary>Solution</summary><div class="sol"><p>\(K\subseteq H\subseteq G\), and \(K\), \(H\), \(G\) all use the same operation. \(K\) is nonempty, and for \(a,b\in K\) we have \(ab^{-1}\in K\) because \(K\le H\) (the inverse of \(b\) in \(H\) is its inverse in \(G\), by uniqueness of inverses). So \(K\) passes the one-step subgroup test in \(G\).</p></div></details>
+</div>
+<div class="bq" id="hw2-1"><div class="bqh"><a class="rk" href="#list">#79</a><span class="bsrc">HW2 #1</span><span class="pill">basics</span><span class="meta">≈ 6 min</span><label class="can"><input type="checkbox" data-keep="bk-hw2-1">done</label></div><span class="why">Reading a table.</span>
+<p class="q">On \(A=\{a,b,c,d\}\) the operation \(\circ\) has rows \(a:a\,b\,c\,d\); \(b:b\,a\,d\,c\); \(c:c\,d\,a\,b\); \(d:d\,c\,b\,a\). (a) Identity? (b) Associative? (c) Commutative? (d) Inverses? (e) Is \(\{a,b,c\}\) closed? (f) Is \(\{a,c\}\) closed? (g) All closed subsets. (h) True or false: \(x\circ x=y\circ y\) for all \(x,y\).</p>
+<details><summary>Solution</summary><div class="sol"><p>(a) \(a\). (b) Yes: this is the table of the Klein four group (\(C_2\times C_2\) with \(a=(0,0)\), \(b=(1,0)\), \(c=(0,1)\), \(d=(1,1)\)), and addition in \(C_2\times C_2\) is associative. (c) Yes, the table is symmetric. (d) Every element is its own inverse (the diagonal is all \(a\)). (e) No: \(b\circ c=d\). (f) Yes. (g) A closed subset containing a non-identity element \(x\) contains \(x\circ x=a\); so the closed subsets are \(\emptyset\), \(\{a\}\), \(\{a,b\}\), \(\{a,c\}\), \(\{a,d\}\), \(A\). (h) True: both equal \(a\).</p></div></details>
+</div>
+<div class="bq" id="hw2-2"><div class="bqh"><a class="rk" href="#list">#80</a><span class="bsrc">HW2 #2</span><span class="pill">basics</span><span class="meta">≈ 5 min</span><label class="can"><input type="checkbox" data-keep="bk-hw2-2">done</label></div><span class="why">Checking the axioms.</span>
+<p class="q">(a) Show \((\Z,\#)\) with \(a\#b=a+b+1\) is a group. (b) Find \(x\) with \(50\#x=100\).</p>
+<details><summary>Solution</summary><div class="sol"><p>(a) Closure: \(a+b+1\in\Z\). Associative: \((a\#b)\#c\)​\({}=a+b+c+2\)​\({}=a\#(b\#c)\). Identity: \(a\#e=a\) gives \(e=-1\), and \((-1)\#a=a\). Inverse: \(a\#x=-1\) gives \(x=-a-2\in\Z\). (b) \(50+x+1=100\), so \(x=49\).</p></div></details>
+</div>
+<div class="bq" id="hw1-1"><div class="bqh"><a class="rk" href="#list">#81</a><span class="bsrc">HW1 #1</span><span class="pill">basics</span><span class="meta">≈ 3 min</span><label class="can"><input type="checkbox" data-keep="bk-hw1-1">done</label></div><span class="why">Transpose of a product.</span>
+<p class="q">Let \(A\) and \(B\) be symmetric \(n\times n\) matrices. Prove that \(AB\) is symmetric if and only if \(AB=BA\).</p>
+<details><summary>Solution</summary><div class="sol"><p>\((AB)^T=B^TA^T=BA\), since \(A^T=A\) and \(B^T=B\). So \(AB\) is symmetric \(\iff(AB)^T\)​\({}=AB\)​\({}\iff BA\)​\({}=AB\).</p></div></details>
+</div>
+<div class="bq" id="hw1-2"><div class="bqh"><a class="rk" href="#list">#82</a><span class="bsrc">HW1 #2</span><a class="pill info" href="essentials.html#C3">C3</a><span class="meta">≈ 8 min</span><label class="can"><input type="checkbox" data-keep="bk-hw1-2">done</label></div><span class="why">Right-to-left composition.</span>
+<p class="q">Write each product of cycles in \(S_9\) as a single permutation: (a) \((1\,7)(6\,2\,8)(9\,3\,5\,4)\); (b) \((1\,2)(3\,4\,7)\); (c) \((6\,1\,4\,8)(2\,3\,4\,5)(1\,2\,4\,9\,3)\).</p>
+<details><summary>Solution</summary><div class="sol"><p>Products are applied right to left. (a) The cycles are disjoint: \(\begin{pmatrix}1&amp;2&amp;3&amp;4&amp;5&amp;6&amp;7&amp;8&amp;9\\7&amp;8&amp;5&amp;9&amp;4&amp;2&amp;1&amp;6&amp;3\end{pmatrix}\). (b) \(\begin{pmatrix}1&amp;2&amp;3&amp;4&amp;5&amp;6&amp;7&amp;8&amp;9\\2&amp;1&amp;4&amp;7&amp;5&amp;6&amp;3&amp;8&amp;9\end{pmatrix}\).</p><p>(c) Track each number through \((1\,2\,4\,9\,3)\), then \((2\,3\,4\,5)\), then \((6\,1\,4\,8)\): \(1\to2\to3\to3\); \(2\to4\to5\to5\); \(3\to1\to1\to4\); \(4\to9\to9\to9\); \(5\to5\to2\to2\); \(6\to6\to6\to1\); \(7\to7\); \(8\to8\to8\to6\); \(9\to3\to4\to8\). So the product is \(\begin{pmatrix}1&amp;2&amp;3&amp;4&amp;5&amp;6&amp;7&amp;8&amp;9\\3&amp;5&amp;4&amp;9&amp;2&amp;1&amp;7&amp;6&amp;8\end{pmatrix}\)​\({}=(1\,3\,4\,9\,8\,6)(2\,5)\).</p></div></details>
+</div>
+<div class="bq" id="hw1-3"><div class="bqh"><a class="rk" href="#list">#83</a><span class="bsrc">HW1 #3</span><a class="pill info" href="essentials.html#C3">C3</a><span class="meta">≈ 4 min</span><label class="can"><input type="checkbox" data-keep="bk-hw1-3">done</label></div><span class="why">Cycle decomposition.</span>
+<p class="q">Write as a product of disjoint cycles in \(S_8\): (a) \(\begin{pmatrix}1&amp;2&amp;3&amp;4&amp;5&amp;6&amp;7&amp;8\\2&amp;3&amp;5&amp;1&amp;6&amp;4&amp;8&amp;7\end{pmatrix}\); (b) \(\begin{pmatrix}1&amp;2&amp;3&amp;4&amp;5&amp;6&amp;7&amp;8\\1&amp;5&amp;7&amp;8&amp;3&amp;4&amp;2&amp;6\end{pmatrix}\).</p>
+<details><summary>Solution</summary><div class="sol"><p>(a) \(1\to2\to3\to5\to6\to4\to1\) and \(7\to8\to7\): \((1\,2\,3\,5\,6\,4)(7\,8)\). (b) \(1\) is fixed; \(2\to5\to3\to7\to2\); \(4\to8\to6\to4\): \((2\,5\,3\,7)(4\,8\,6)\).</p></div></details>
+</div>
+<div class="bq" id="hw1-4"><div class="bqh"><a class="rk" href="#list">#84</a><span class="bsrc">HW1 #4</span><span class="pill">basics</span><span class="meta">≈ 10 min</span><label class="can"><input type="checkbox" data-keep="bk-hw1-4">done</label></div><span class="why">Thirty-six small products.</span>
+<p class="q">Make a multiplication table for the symmetric group \(S_3\).</p>
+<details><summary>Solution</summary><div class="sol"><p>Entry in row \(g\), column \(f\) is \(g\circ f\) (first \(f\), then \(g\)).</p>
+<table class="mini"><thead><tr><th>\(\circ\)</th><th>\(e\)</th><th>\((12)\)</th><th>\((13)\)</th><th>\((23)\)</th><th>\((123)\)</th><th>\((132)\)</th></tr></thead><tbody>
+<tr><td>\(e\)</td><td>\(e\)</td><td>\((12)\)</td><td>\((13)\)</td><td>\((23)\)</td><td>\((123)\)</td><td>\((132)\)</td></tr>
+<tr><td>\((12)\)</td><td>\((12)\)</td><td>\(e\)</td><td>\((132)\)</td><td>\((123)\)</td><td>\((23)\)</td><td>\((13)\)</td></tr>
+<tr><td>\((13)\)</td><td>\((13)\)</td><td>\((123)\)</td><td>\(e\)</td><td>\((132)\)</td><td>\((12)\)</td><td>\((23)\)</td></tr>
+<tr><td>\((23)\)</td><td>\((23)\)</td><td>\((132)\)</td><td>\((123)\)</td><td>\(e\)</td><td>\((13)\)</td><td>\((12)\)</td></tr>
+<tr><td>\((123)\)</td><td>\((123)\)</td><td>\((13)\)</td><td>\((23)\)</td><td>\((12)\)</td><td>\((132)\)</td><td>\(e\)</td></tr>
+<tr><td>\((132)\)</td><td>\((132)\)</td><td>\((23)\)</td><td>\((12)\)</td><td>\((13)\)</td><td>\(e\)</td><td>\((123)\)</td></tr></tbody></table>
+<p>Sample: \((1\,2)\circ(1\,3)\): \(1\to3\to3\), \(3\to1\to2\), \(2\to2\to1\), giving \((1\,3\,2)\). Each row and column contains every element once.</p></div></details>
+</div>
+<div class="bq" id="hw1-5"><div class="bqh"><a class="rk" href="#list">#85</a><span class="bsrc">HW1 #5</span><span class="pill">basics</span><span class="meta">≈ 4 min</span><label class="can"><input type="checkbox" data-keep="bk-hw1-5">done</label></div><span class="why">Left and right multiplication.</span>
+<p class="q">Let \(x,y,z,w\) be elements of a group. (a) Solve for \(y\) given \(xyz^{-1}w=1\). (b) Suppose \(xyz=1\). Does \(yzx=1\) follow? Does \(yxz=1\)?</p>
+<details><summary>Solution</summary><div class="sol"><p>(a) Multiply on the left by \(x^{-1}\): \(yz^{-1}w=x^{-1}\). On the right by \(w^{-1}\), then by \(z\): \(y=x^{-1}w^{-1}z\).</p><p>(b) \(xyz=1\) says \(yz=x^{-1}\), so \(yzx=x^{-1}x=1\): yes. \(yxz=1\) does not follow: in \(S_3\) take \(x=(1\,2)\), \(y=(1\,3)\), \(z=(xy)^{-1}\); then \(xyz=1\) but \(yxz\)​\({}=yx(xy)^{-1}\)​\({}=yxy^{-1}x^{-1}\ne1\) because \(x\) and \(y\) do not commute.</p></div></details>
+</div>
+<div class="bq" id="hw1-6"><div class="bqh"><a class="rk" href="#list">#86</a><span class="bsrc">HW1 #6</span><span class="pill">basics</span><span class="meta">≈ 4 min</span><label class="can"><input type="checkbox" data-keep="bk-hw1-6">done</label></div><span class="why">Subgroup test.</span>
+<p class="q">Is \(H\) a subgroup of \(G\)? (a) \(G=(\R^2,+)\), \(H=\{(x,y):y=2x\}\). (b) \(G\)​\({}=(\R^\times,\times)\), \(H\) = the positive reals. (c) \(G=\GL_2(\R)\), \(H\) = matrices \(\begin{pmatrix}a&amp;0\\0&amp;0\end{pmatrix}\), \(a\ne0\).</p>
+<details><summary>Solution</summary><div class="sol"><p>(a) Yes: \((0,0)\in H\), and \((x,2x)-(x',2x')\)​\({}=(x-x',2(x-x'))\in H\). (b) Yes: \(1\gt0\), and for \(a,b\gt0\), \(ab^{-1}\gt0\). (c) No: these matrices have determinant 0, so \(H\) is not even a subset of \(\GL_2(\R)\) (and it does not contain the identity matrix).</p></div></details>
+</div>
+<div class="bq" id="mp-1"><div class="bqh"><a class="rk" href="#list">#87</a><span class="bsrc">Midterm practice 1</span><span class="pill">basics</span><span class="meta">≈ 8 min</span><label class="can"><input type="checkbox" data-keep="bk-mp-1">done</label></div><span class="why">Checking and breaking the axioms.</span>
+<p class="q">For each operation on \(\R\) decide whether it is commutative, associative, has an identity, has inverses, and whether \((\R,*)\) is a group: (a) \(x*y=x+y+1\); (b) \(x*y=|x-y|\); (c) \(x*y=xy+1\).</p>
+<details><summary>Solution</summary><div class="sol"><p>(a) Commutative; associative (\((x*y)*z\)​\({}=x+y+z+2\)​\({}=x*(y*z)\)); identity \(-1\); inverse of \(x\) is \(-x-2\). An abelian group.</p><p>(b) Commutative; not associative (\((-1*-3)*2=|2-2|=0\) but \(-1*(-3*2)\)​\({}=|-1-5|\)​\({}=6\)). Not a group.</p><p>(c) Commutative; not associative (\((x*y)*z=xyz+z+1\), \(x*(y*z)=xyz+x+1\)); no identity (\(xe+1=x\) would need \(e=\frac{x-1}x\), which depends on \(x\)). Not a group.</p></div></details>
+</div>
+<div class="bq" id="mp-4"><div class="bqh"><a class="rk" href="#list">#88</a><span class="bsrc">Midterm practice 4</span><span class="pill">basics</span><span class="meta">≈ 4 min</span><label class="can"><input type="checkbox" data-keep="bk-mp-4">done</label></div><span class="why">A pairing argument.</span>
+<p class="q">Prove that if \(|G|\) is even, there is an element \(x\ne e\) with \(x=x^{-1}\).</p>
+<details><summary>Solution</summary><div class="sol"><p>Pair each element with its inverse. Elements with \(x\ne x^{-1}\) form pairs \(\{x,x^{-1}\}\), an even number of elements in total. So the number of elements with \(x=x^{-1}\) has the same parity as \(|G|\): it is even. It is at least 1 because \(e=e^{-1}\), so it is at least 2: some \(x\ne e\) satisfies \(x=x^{-1}\), i.e. \(x^2=e\) and \(x\) has order 2.</p></div></details>
+</div>
+<div class="bq" id="mp-16"><div class="bqh"><a class="rk" href="#list">#89</a><span class="bsrc">Midterm practice 16</span><a class="pill info" href="essentials.html#P4">P4</a><span class="meta">≈ 3 min</span><label class="can"><input type="checkbox" data-keep="bk-mp-16">done</label></div><span class="why">Lagrange twice.</span>
+<p class="q">Let \(G\) be a finite group with an element of order \(k\) and an element of order \(m\). Prove that \(|G|\) is a multiple of \(\lcm(k,m)\).</p>
+<details><summary>Solution</summary><div class="sol"><p>Let \(|x|=k\), \(|y|=m\). The cyclic subgroups \(\langle x\rangle\), \(\langle y\rangle\) have orders \(k\) and \(m\), so by Lagrange \(k\mid|G|\) and \(m\mid|G|\). Any common multiple of \(k\) and \(m\) is a multiple of \(\lcm(k,m)\). (This is all the midterm's extra-credit problem needed.)</p></div></details>
+</div>
+<div class="bq" id="hw4-9"><div class="bqh"><a class="rk" href="#list">#90</a><span class="bsrc">HW4 bonus</span><span class="pill">basics</span><span class="meta">≈ 8 min</span><label class="can"><input type="checkbox" data-keep="bk-hw4-9">done</label></div><span class="why">Euclid's algorithm backwards.</span>
+<p class="q">(A game.) Start at \((1,1)\). A move replaces \((a,b)\) by \((a+b,b)\) or \((a,a+b)\). Determine the points that can be reached.</p>
+<details><summary>Solution</summary><div class="sol"><p><b>Exactly the pairs of positive integers \((a,b)\) with \(\gcd(a,b)=1\).</b></p><p><i>Only those.</i> Both coordinates stay positive, and a move does not change the gcd: \(\gcd(a+b,b)\)​\({}=\gcd(a,b)\). The start has gcd 1.</p><p><i>All of those.</i> Induction on \(a+b\). If \(a=b\) then \(\gcd=a=1\), the start. If \(a\gt b\), then \((a-b,b)\) is a pair of positive integers with the same gcd 1 and smaller sum, so it is reachable, and one move takes it to \((a,b)\). Similarly if \(b\gt a\). (This is the Euclidean algorithm run backwards.)</p></div></details>
+</div>
+<div class="bq" id="hw4-10"><div class="bqh"><a class="rk" href="#list">#91</a><span class="bsrc">HW4 bonus</span><span class="pill">basics</span><span class="meta">≈ 5 min</span><label class="can"><input type="checkbox" data-keep="bk-hw4-10">done</label></div><span class="why">An equivalence relation.</span>
+<p class="q">(Double cosets.) For \(H,K\le G\) and \(g\in G\) let \(HgK\)​\({}=\{hgk:h\in H,k\in K\}\). Do the double cosets partition \(G\)?</p>
+<details><summary>Solution</summary><div class="sol"><p>Yes. Define \(x\sim y\) iff \(y=hxk\) for some \(h\in H\), \(k\in K\). Reflexive: \(x=exe\). Symmetric: \(y\)​\({}=hxk\)​\({}\Rightarrow x\)​\({}=h^{-1}yk^{-1}\). Transitive: \(y=hxk\), \(z\)​\({}=h'yk'\)​\({}\Rightarrow z\)​\({}=(h'h)x(kk')\). The equivalence class of \(g\) is \(HgK\), and equivalence classes partition \(G\). (Unlike ordinary cosets, double cosets can have different sizes.)</p></div></details>
+</div>
+<div class="bq" id="hw5-5"><div class="bqh"><a class="rk" href="#list">#92</a><span class="bsrc">HW5 bonus</span><a class="pill info" href="essentials.html#I1">I1</a><span class="meta">≈ 12 min</span><label class="can"><input type="checkbox" data-keep="bk-hw5-5">done</label></div><span class="why">The structure behind \(t_a\rho_\theta\).</span>
+<p class="q">Let \(\Isom(\R^n)\) be the group of distance-preserving bijections of \(\R^n\). (a) If \(f(0)=0\), prove \(f\) preserves the inner product and is linear, so \(f(x)=Ax\) with \(A\in\Or(n)\). (b) Prove every isometry is uniquely \(f(x)=Ax+b\). (c) Prove \(\Isom(\R^n)\)​\({}\cong\R^n\rtimes_\phi\Or(n)\) and specify \(\phi\).</p>
+<details><summary>Solution</summary><div class="sol"><p>(a) \(|f(x)-f(y)|^2\)​\({}=|x-y|^2\). With \(y=0\): \(|f(x)|^2=|x|^2\). Expanding the first equation and cancelling the squares gives \(\langle f(x),f(y)\rangle\)​\({}=\langle x,y\rangle\). Linear: put \(w\)​\({}=f(x+y)-f(x)-f(y)\); expanding \(\langle w,w\rangle\) and replacing every \(\langle f(\cdot),\)​\(\,f(\cdot)\rangle\) by \(\langle\cdot,\cdot\rangle\) gives \(|(x+y)-x-y|^2=0\), so \(w=0\); likewise \(f(cx)=cf(x)\). A linear map preserving the inner product has an orthogonal matrix.</p><p>(b) Let \(b=f(0)\). Then \(t_{-b}\circ f\) is an isometry fixing 0, so it is \(x\mapsto Ax\) with \(A\in\Or(n)\), and \(f(x)=Ax+b\). Unique: \(b=f(0)\), then \(A\) is determined.</p><p>(c) Let \(\phi:\Or(n)\to\Aut(\R^n)\), \(\phi_A(b)=Ab\) (each \(A\) is an automorphism of \((\R^n,+)\), and \(\phi_{AB}\)​\({}=\phi_A\phi_B\)). Send \((b,A)\in\R^n\rtimes_\phi\Or(n)\) to the isometry \(x\mapsto Ax+b\). It is a bijection by (b), and a homomorphism because composing \(x\mapsto A_1x+b_1\) after \(x\mapsto A_2x+b_2\) gives \(x\mapsto A_1A_2x\)​\({}+(b_1\)​\({}+A_1b_2)\), which matches \((b_1,A_1)(b_2,A_2)\)​\({}=(b_1\)​\({}+\phi_{A_1}(b_2),A_1A_2)\).</p></div></details>
+</div>
+<footer><p>Problem statements: Final Practice Problems, Homework 1–7, Midterm and Midterm Practice Problems, MATH 111A Fall 2026. The ranking and the solutions are this site's, not the instructor's.</p></footer>
+</div>
+
+<script src="site.js?v=8ee6e4f7"></script>
+<script>
+/* after the math is typeset the page is taller: go to the #anchor again */
+(function () {
+  function go() { if (location.hash.length > 1) { var t = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t) t.scrollIntoView({ behavior: 'instant', block: 'start' }); } }
+  if (window.MathJax && MathJax.startup && MathJax.startup.promise) MathJax.startup.promise.then(function () { setTimeout(go, 60); setTimeout(go, 700); });
+  else window.addEventListener('load', go);
+})();
+</script>
+</body>
+</html>

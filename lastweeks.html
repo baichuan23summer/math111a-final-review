@@ -14,10 +14,10 @@ window.MathJax = { tex: { inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]
   svg: { fontCache: 'global' } };
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.min.js"></script>
-<link rel="stylesheet" href="site.css?v=01d56479">
+<link rel="stylesheet" href="site.css?v=60d3c278">
 </head>
 <body>
-<nav class="bar" aria-label="Sections"><div class="in tabs"><a class="tab" href="index.html">Review guide</a><a class="tab on" href="lastweeks.html">Last lectures</a><a class="tab" href="essentials.html">Question types</a><a class="tab" href="practice.html">Practice &amp; solutions</a><a class="tab" href="notes.html">Course notes</a><a class="tab" href="viz.html">Visualizations</a></div><div class="in">
+<nav class="bar" aria-label="Sections"><div class="in tabs"><a class="tab" href="index.html">Review guide</a><a class="tab on" href="lastweeks.html">Last lectures</a><a class="tab" href="essentials.html">Question types</a><a class="tab" href="bank.html">Question bank</a><a class="tab" href="practice.html">Practice &amp; solutions</a><a class="tab" href="notes.html">Course notes</a><a class="tab" href="viz.html">Visualizations</a></div><div class="in">
 <a href="#diag">Diagnostic</a><a href="#L11">Actions</a><a href="#L12a">Orbit-stabilizer</a><a href="#L12b">Burnside</a><a href="#L12c">Class equation</a><a href="#L13a">Classes of Sₙ</a><a href="#L13b">Cayley, transitive, simple</a><a href="#L13c">p-groups</a><a href="#L14a">Normalizers</a><a href="#L14b">Sylow theorems</a><a href="#L14c">Using Sylow</a></div></nav>
 
 <div class="wrap">
@@ -25,7 +25,7 @@ window.MathJax = { tex: { inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]
   <div class="rule" aria-hidden="true"></div>
   <div class="titleline"><h1>MATH 111A<span class="sp"></span>Last Lectures</h1><span class="term">Lectures 11–14 · Nov 9 – Nov 23</span></div>
   <p class="sub">Group actions to the Sylow theorems, taught again from the first definition.</p>
-  <p class="src">These four lectures carry 14 of the 25 Final Practice Problems, and the last one (Sylow) was never on a homework. Each lesson has the idea in plain words, the statements exactly as the lecture notes give them, one worked example, and a few problems to try with hidden answers. Lecture 14 marks the Second and Third Sylow Theorems "not stated in class but valid on final", so they are treated here as fully examinable. Where the handwritten notes contain a slip, a boxed note says so.</p>
+  <p class="src">These four lectures carry 14 of the 25 Final Practice Problems, and the last one (Sylow) was never on a homework. Each lesson has the idea in plain words, the statements exactly as the lecture notes give them, one worked example, and a few problems to try with hidden answers. Lecture 14 marks the Second and Third Sylow Theorems "not stated in class but valid on final", so they are treated here as fully examinable. Where the handwritten notes contain a slip, a boxed note says so. <b>What you need first:</b> what a group, a subgroup, a coset and a normal subgroup are, and Lagrange's Theorem; if any of those is unfamiliar, read <a href="notes.html#n0">Course notes › Start here</a> and Parts 2–6 of the notes before this page. The complete statements and proofs for these lectures are also in <a href="notes.html#n8">Course notes, Parts 8–10</a>.</p>
 </header>
 <div class="tools"><button type="button" id="openAll">Show all answers</button><button type="button" id="closeAll">Hide all answers</button></div>
 
@@ -34,13 +34,13 @@ window.MathJax = { tex: { inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]
 <div class="tablebox"><table class="plan">
 <thead><tr><th>Can you…</th><th>Quick test</th><th>Answer</th><th>Lesson</th><th>✓</th></tr></thead>
 <tbody>
-<tr><td>State what an action is</td><td>The two axioms</td><td>\(e\cdot s=s\); \(g_1\cdot(g_2\cdot s)=(g_1g_2)\cdot s\)</td><td><a href="#L11">Actions</a></td><td><input type="checkbox" data-keep="dg01" aria-label="diagnostic 1"></td></tr>
+<tr><td>State what an action is</td><td>The two axioms</td><td>\(e\cdot s=s\); \(g_1\cdot(g_2\cdot s)\)​\({}=(g_1g_2)\cdot s\)</td><td><a href="#L11">Actions</a></td><td><input type="checkbox" data-keep="dg01" aria-label="diagnostic 1"></td></tr>
 <tr><td>Use orbit–stabilizer</td><td>\(D_4\) acts on the 4 vertices of a square. \(|\Stab(v)|\)?</td><td>\(8/4=2\)</td><td><a href="#L12a">Orbit–stabilizer</a></td><td><input type="checkbox" data-keep="dg02" aria-label="diagnostic 2"></td></tr>
 <tr><td>Count a symmetry group</td><td>Order of the rotation group of a cube, from its faces</td><td>\(6\cdot4=24\)</td><td><a href="#L12a">Orbit–stabilizer</a></td><td><input type="checkbox" data-keep="dg03" aria-label="diagnostic 3"></td></tr>
-<tr><td>Run Burnside</td><td>Colorings of a square's vertices with 2 colors, up to \(D_4\)</td><td>\(\frac18(16+4+12+16)=6\)</td><td><a href="#L12b">Burnside</a></td><td><input type="checkbox" data-keep="dg04" aria-label="diagnostic 4"></td></tr>
+<tr><td>Run Burnside</td><td>Colorings of a square's vertices with 2 colors, up to \(D_4\)</td><td>\(\frac18(16+4+12+16)\)​\({}=6\)</td><td><a href="#L12b">Burnside</a></td><td><input type="checkbox" data-keep="dg04" aria-label="diagnostic 4"></td></tr>
 <tr><td>Write a class equation</td><td>\(S_3\)</td><td>\(6=1+2+3\)</td><td><a href="#L12c">Class equation</a></td><td><input type="checkbox" data-keep="dg05" aria-label="diagnostic 5"></td></tr>
 <tr><td>Go from class to centralizer</td><td>\(|G|=20\), \(|C_x|=5\). \(|C(x)|\)?</td><td>4</td><td><a href="#L12c">Class equation</a></td><td><input type="checkbox" data-keep="dg06" aria-label="diagnostic 6"></td></tr>
-<tr><td>Conjugate in \(S_n\)</td><td>\(\sigma=(1\,2\,3)\), \(\tau=(1\,4)\). \(\sigma\tau\sigma^{-1}\)?</td><td>\((\sigma(1)\,\sigma(4))=(2\,4)\)</td><td><a href="#L13a">Classes of \(S_n\)</a></td><td><input type="checkbox" data-keep="dg07" aria-label="diagnostic 7"></td></tr>
+<tr><td>Conjugate in \(S_n\)</td><td>\(\sigma=(1\,2\,3)\), \(\tau=(1\,4)\). \(\sigma\tau\sigma^{-1}\)?</td><td>\((\sigma(1)\,\sigma(4))\)​\({}=(2\,4)\)</td><td><a href="#L13a">Classes of \(S_n\)</a></td><td><input type="checkbox" data-keep="dg07" aria-label="diagnostic 7"></td></tr>
 <tr><td>Count classes of \(S_n\)</td><td>How many conjugacy classes does \(S_4\) have?</td><td>5 (partitions of 4)</td><td><a href="#L13a">Classes of \(S_n\)</a></td><td><input type="checkbox" data-keep="dg08" aria-label="diagnostic 8"></td></tr>
 <tr><td>Use the \(p^2\) theorem</td><td>Is every group of order 25 abelian?</td><td>Yes</td><td><a href="#L13c">\(p\)-groups</a></td><td><input type="checkbox" data-keep="dg09" aria-label="diagnostic 9"></td></tr>
 <tr><td>Define the normalizer</td><td>\(N_G(H)=\)? When is it all of \(G\)?</td><td>\(\{g:gHg^{-1}=H\}\); iff \(H\nsg G\)</td><td><a href="#L14a">Normalizers</a></td><td><input type="checkbox" data-keep="dg10" aria-label="diagnostic 10"></td></tr>
@@ -54,45 +54,45 @@ window.MathJax = { tex: { inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]
 
 <h3>The definition</h3>
 <p class="idea">Each group element becomes a way of shuffling a set \(S\), and multiplying group elements matches doing one shuffle after the other.</p>
-<div class="thm"><div class="n">def</div><div class="b">An <b>action</b> of a group \(G\) on a set \(S\), written \(G\curvearrowright S\), is a map \(G\times S\to S\), \((g,s)\mapsto g\cdot s\), with (1) \(e\cdot s=s\) for all \(s\), and (2) \(g_1\cdot(g_2\cdot s)=(g_1g_2)\cdot s\). Artin calls it an <i>operation</i> of \(G\) on \(S\).</div></div>
-<div class="thm"><div class="n">def</div><div class="b">The <b>orbit</b> of \(s\): \(\Orb(s)=O_s=G\cdot s=\{g\cdot s:g\in G\}\), a subset of \(S\). The <b>stabilizer</b> of \(s\): \(\Stab(s)=G_s=\{g\in G:g\cdot s=s\}\), a subset of \(G\).</div></div>
+<div class="thm"><div class="n">def</div><div class="b">An <b>action</b> of a group \(G\) on a set \(S\), written \(G\curvearrowright S\), is a map \(G\times S\to S\), \((g,s)\mapsto g\cdot s\), with (1) \(e\cdot s=s\) for all \(s\), and (2) \(g_1\cdot(g_2\cdot s)\)​\({}=(g_1g_2)\cdot s\). Artin calls it an <i>operation</i> of \(G\) on \(S\).</div></div>
+<div class="thm"><div class="n">def</div><div class="b">The <b>orbit</b> of \(s\): \(\Orb(s)\)​\({}=O_s\)​\({}=G\cdot s\)​\({}=\{g\cdot s:g\in G\}\), a subset of \(S\). The <b>stabilizer</b> of \(s\): \(\Stab(s)\)​\({}=G_s\)​\({}=\{g\in G:g\cdot s\)​\({}=s\}\), a subset of \(G\).</div></div>
 <div class="callout"><p><b>Keep the two apart.</b> The orbit lives in the set: it is every place \(s\) can be sent. The stabilizer lives in the group: it is every element that leaves \(s\) where it is.</p></div>
 
 <h3>Two facts you may be asked to prove</h3>
-<div class="thm"><div class="n">prop</div><div class="b"><b>\(\Stab(s)\le G\).</b> (i) \(e\cdot s=s\), so \(e\in\Stab(s)\). (ii) If \(g_1,g_2\in\Stab(s)\) then \((g_1g_2)\cdot s=g_1\cdot(g_2\cdot s)=g_1\cdot s=s\). (iii) If \(g\cdot s=s\), apply \(g^{-1}\): \(s=(g^{-1}g)\cdot s=g^{-1}\cdot(g\cdot s)=g^{-1}\cdot s\).</div></div>
-<div class="thm"><div class="n">prop</div><div class="b"><b>"Same orbit" is an equivalence relation, so the orbits partition \(S\).</b> Reflexive: \(s=e\cdot s\). Symmetric: \(t=g\cdot s\Rightarrow s=g^{-1}\cdot t\). Transitive: \(t=g_1\cdot s\), \(u=g_2\cdot t\Rightarrow u=(g_2g_1)\cdot s\).</div></div>
+<div class="thm"><div class="n">prop</div><div class="b"><b>\(\Stab(s)\le G\).</b> (i) \(e\cdot s=s\), so \(e\in\Stab(s)\). (ii) If \(g_1,g_2\in\Stab(s)\) then \((g_1g_2)\cdot s\)​\({}=g_1\cdot(g_2\cdot s)\)​\({}=g_1\cdot s\)​\({}=s\). (iii) If \(g\cdot s=s\), apply \(g^{-1}\): \(s\)​\({}=(g^{-1}g)\cdot s\)​\({}=g^{-1}\cdot(g\cdot s)\)​\({}=g^{-1}\cdot s\).</div></div>
+<div class="thm"><div class="n">prop</div><div class="b"><b>"Same orbit" is an equivalence relation, so the orbits partition \(S\).</b> Reflexive: \(s=e\cdot s\). Symmetric: \(t\)​\({}=g\cdot s\)​\({}\Rightarrow s\)​\({}=g^{-1}\cdot t\). Transitive: \(t=g_1\cdot s\), \(u\)​\({}=g_2\cdot t\)​\({}\Rightarrow u\)​\({}=(g_2g_1)\cdot s\).</div></div>
 
 <h3>The actions used again and again</h3>
 <div class="tablebox"><table>
 <thead><tr><th>\(G\) acts on…</th><th>by</th><th>Orbit of a point</th><th>Stabilizer</th></tr></thead>
 <tbody>
-<tr><td>\([n]=\{1,\dots,n\}\), \(G=S_n\)</td><td>\(\sigma\cdot i=\sigma(i)\)</td><td>all of \([n]\)</td><td>permutations fixing \(i\) (a copy of \(S_{n-1}\))</td></tr>
+<tr><td>\([n]=\{1,\dots,n\}\), \(G=S_n\)</td><td>\(\sigma\cdot i\)​\({}=\sigma(i)\)</td><td>all of \([n]\)</td><td>permutations fixing \(i\) (a copy of \(S_{n-1}\))</td></tr>
 <tr><td>itself</td><td>left multiplication \(g\cdot x=gx\)</td><td>all of \(G\)</td><td>\(\{e\}\)</td></tr>
 <tr><td>itself</td><td>conjugation \(g\cdot x=gxg^{-1}\)</td><td>the conjugacy class \(C_x\)</td><td>the centralizer \(C(x)=\{g:gx=xg\}\)</td></tr>
 <tr><td>the set of its subgroups</td><td>conjugation \(g\cdot H=gHg^{-1}\)</td><td>the conjugates of \(H\)</td><td>the normalizer \(N_G(H)\)</td></tr>
-<tr><td>the left cosets of \(H\)</td><td>\(g\cdot aH=gaH\)</td><td>all cosets</td><td>\(\Stab(aH)=aHa^{-1}\)</td></tr>
+<tr><td>the left cosets of \(H\)</td><td>\(g\cdot aH=gaH\)</td><td>all cosets</td><td>\(\Stab(aH)\)​\({}=aHa^{-1}\)</td></tr>
 <tr><td>vertices, edges, diagonals, faces…</td><td>a symmetry group moving a shape</td><td>depends</td><td>depends</td></tr>
 </tbody></table></div>
-<div class="thm"><div class="n">def</div><div class="b">The action is <b>transitive</b> if there is only one orbit: for all \(s,s'\) some \(g\) has \(g\cdot s=s'\). It is <b>faithful</b> if only \(e\) fixes every point: \(g\cdot s=s\) for all \(s\) implies \(g=e\). The <b>kernel</b> of the action is \(\{g:g\cdot s=s\ \text{for all }s\}=\bigcap_s\Stab(s)\); it is the kernel of the homomorphism \(G\to\Sym(S)\) that sends \(g\) to the permutation \(s\mapsto g\cdot s\), so it is a normal subgroup. Faithful means the kernel is \(\{e\}\).</div></div>
-<div class="thm"><div class="n">remark</div><div class="b"><b>Centralizer versus center</b> (the lecture flags this as "often confused"). \(C(x)\) = elements commuting with the one element \(x\). \(Z(G)\) = elements commuting with everything. So \(Z(G)=\bigcap_xC(x)\), and \(Z(G)\le C(x)\) for every \(x\).</div></div>
+<div class="thm"><div class="n">def</div><div class="b">The action is <b>transitive</b> if there is only one orbit: for all \(s,s'\) some \(g\) has \(g\cdot s=s'\). It is <b>faithful</b> if only \(e\) fixes every point: \(g\cdot s=s\) for all \(s\) implies \(g=e\). The <b>kernel</b> of the action is \(\{g:g\cdot s\)​\({}=s\ \text{for all }s\}\)​\({}=\bigcap_s\Stab(s)\); it is the kernel of the homomorphism \(G\to\Sym(S)\) that sends \(g\) to the permutation \(s\mapsto g\cdot s\), so it is a normal subgroup. Faithful means the kernel is \(\{e\}\).</div></div>
+<div class="thm"><div class="n">remark</div><div class="b"><b>Centralizer versus center</b> (the lecture flags this as "often confused"). \(C(x)\) = elements commuting with the one element \(x\). \(Z(G)\) = elements commuting with everything. So \(Z(G)\)​\({}=\bigcap_xC(x)\), and \(Z(G)\le C(x)\) for every \(x\).</div></div>
 
 <div class="prob"><p class="q"><span class="tag">Try 1</span> \(S_3\) acts on \(\{1,2,3\}\). Find \(\Orb(1)\) and \(\Stab(1)\). Is the action transitive? Faithful?</p>
-<details><summary>Answer</summary><div class="sol"><p>\(\Orb(1)=\{1,2,3\}\) (use \(e\), \((1\,2)\), \((1\,3)\)), so it is transitive. \(\Stab(1)=\{e,(2\,3)\}\). Faithful: a permutation fixing 1, 2 and 3 is the identity.</p></div></details></div>
+<details><summary>Answer</summary><div class="sol"><p>\(\Orb(1)=\{1,2,3\}\) (use \(e\), \((1\,2)\), \((1\,3)\)), so it is transitive. \(\Stab(1)\)​\({}=\{e,(2\,3)\}\). Faithful: a permutation fixing 1, 2 and 3 is the identity.</p></div></details></div>
 <div class="prob"><p class="q"><span class="tag">Try 2</span> \(G\) acts on itself by conjugation. What is the orbit of an element \(z\in Z(G)\)? What is the kernel of this action?</p>
-<details><summary>Answer</summary><div class="sol"><p>\(gzg^{-1}=z\) for all \(g\), so the orbit is \(\{z\}\). The kernel is \(\{g:gxg^{-1}=x\ \forall x\}=Z(G)\). (This is why the conjugation action is usually <i>not</i> faithful.)</p></div></details></div>
+<details><summary>Answer</summary><div class="sol"><p>\(gzg^{-1}=z\) for all \(g\), so the orbit is \(\{z\}\). The kernel is \(\{g:gxg^{-1}\)​\({}=x\ \forall x\}\)​\({}=Z(G)\). (This is why the conjugation action is usually <i>not</i> faithful.)</p></div></details></div>
 
 <!-- ================= L12a ================= -->
 <h2 id="L12a">The Orbit–Stabilizer Theorem (Lecture 12)</h2>
 <p class="idea">If many group elements hold \(s\) still, few places are left for \(s\) to go, and the trade-off is exact.</p>
-<div class="thm"><div class="n">thm</div><div class="b"><b>Orbit–Stabilizer.</b> If a finite group \(G\) acts on \(S\) and \(s\in S\), then \(|G|=|\Orb(s)|\cdot|\Stab(s)|\). Equivalently \(|\Orb(s)|=[G:\Stab(s)]\).</div></div>
+<div class="thm"><div class="n">thm</div><div class="b"><b>Orbit–Stabilizer.</b> If a finite group \(G\) acts on \(S\) and \(s\in S\), then \(|G|\)​\({}=|\Orb(s)|\cdot|\Stab(s)|\). Equivalently \(|\Orb(s)|\)​\({}=[G:\Stab(s)]\).</div></div>
 <details><summary>Proof (the lecture's, cleaned up)</summary><div class="sol">
-<p>Let \(H=\Stab(s)\), a subgroup. Define \(\varphi:\{\text{left cosets of }H\}\to\Orb(s)\) by \(\varphi(gH)=g\cdot s\).</p>
-<p><b>Well defined and injective</b> in one chain: \(gH=hH\iff g^{-1}h\in H\iff(g^{-1}h)\cdot s=s\iff h\cdot s=g\cdot s\).</p>
+<p>Let \(H=\Stab(s)\), a subgroup. Define \(\varphi:\{\text{left cosets of }H\}\to\Orb(s)\) by \(\varphi(gH)\)​\({}=g\cdot s\).</p>
+<p><b>Well defined and injective</b> in one chain: \(gH\)​\({}=hH\)​\({}\iff g^{-1}h\in H\)​\({}\iff(g^{-1}h)\cdot s\)​\({}=s\)​\({}\iff h\cdot s\)​\({}=g\cdot s\).</p>
 <p><b>Surjective:</b> every point of the orbit is \(g\cdot s\) for some \(g\), which is \(\varphi(gH)\).</p>
-<p>So \(|\Orb(s)|=[G:H]\). By the counting formula (Lagrange), \(|G|=[G:H]\,|H|=|\Orb(s)|\,|\Stab(s)|\).</p></div></details>
+<p>So \(|\Orb(s)|=[G:H]\). By the counting formula (Lagrange), \(|G|\)​\({}=[G:H]\,|H|\)​\({}=|\Orb(s)|\,|\Stab(s)|\).</p></div></details>
 
 <h3>The lecture example: \(D_4\) and the square</h3>
-<p>Label the vertices 1, 2, 3, 4 around the square. \(D_4=\langle r,s: r^4=s^2=1,\ rs=sr^{-1}\rangle\) has 8 elements: four rotations \(e,r,r^2,r^3\) and four reflections. Two reflections have a diagonal as mirror (each fixes two vertices); two have a mirror through midpoints of opposite edges (each fixes no vertex).</p>
+<p>Label the vertices 1, 2, 3, 4 around the square. \(D_4\)​\({}=\langle r,s: r^4\)​\({}=s^2\)​\({}=1,\ rs\)​\({}=sr^{-1}\rangle\) has 8 elements: four rotations \(e,r,r^2,r^3\) and four reflections. Two reflections have a diagonal as mirror (each fixes two vertices); two have a mirror through midpoints of opposite edges (each fixes no vertex).</p>
 <div class="tablebox"><table>
 <thead><tr><th>Set</th><th>Point</th><th>Orbit</th><th>Stabilizer</th><th>Check</th></tr></thead>
 <tbody>
@@ -100,14 +100,14 @@ window.MathJax = { tex: { inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]
 <tr><td>edges</td><td>edge \(\{1,2\}\)</td><td>all 4 edges</td><td>\(e\) and the reflection in the line through the midpoints of \(\{1,2\}\) and \(\{3,4\}\)</td><td>\(4\cdot2=8\)</td></tr>
 <tr><td>diagonals</td><td>diagonal \(\{1,3\}\)</td><td>both diagonals</td><td>\(e\), \(r^2\), and both diagonal reflections</td><td>\(2\cdot4=8\)</td></tr>
 </tbody></table></div>
-<div class="flag"><p><b>About names like \(rs\) and \(r^3s\).</b> Which reflection is called \(s\) depends on how the square is drawn. In the Lecture 12 notes the two diagonal reflections are \(rs\) and \(r^3s\), and \(\Stab(d_1)=\{e,r^2,rs,r^3s\}\). The same page writes \(\Stab(e_1)=\{e,rs\}\), which cannot be right with that labeling (the Burnside example further down the page has \(s\) swapping \(1\leftrightarrow2\), so \(\Stab(e_1)=\{e,s\}\)). On the exam, describe a reflection by its mirror and you cannot be wrong.</p></div>
+<div class="flag"><p><b>About names like \(rs\) and \(r^3s\).</b> Which reflection is called \(s\) depends on how the square is drawn. In the Lecture 12 notes the two diagonal reflections are \(rs\) and \(r^3s\), and \(\Stab(d_1)\)​\({}=\{e,r^2,rs,r^3s\}\). The same page writes \(\Stab(e_1)\)​\({}=\{e,rs\}\), which cannot be right with that labeling (the Burnside example further down the page has \(s\) swapping \(1\leftrightarrow2\), so \(\Stab(e_1)\)​\({}=\{e,s\}\)). On the exam, describe a reflection by its mirror and you cannot be wrong.</p></div>
 <p><a class="see" href="viz.html#v-orb">\(D_4\) acting on the square</a></p>
 
 <h3>What it is used for</h3>
 <ul class="tight">
 <li><b>Finding the order of a symmetry group.</b> Pick a set the group moves transitively. Cube rotations on the 6 faces: the rotations fixing a face are the 4 turns about the axis through its center, so \(|G|=6\cdot4=24\). The same count with the 8 vertices gives \(8\cdot3\), with the 12 edges \(12\cdot2\).</li>
 <li><b>Every orbit size divides \(|G|\).</b> This one line drives the class equation, the fixed-point theorem and the Sylow proofs.</li>
-<li><b>Stabilizers of points in one orbit are conjugate:</b> \(\Stab(g\cdot s)=g\Stab(s)g^{-1}\) (Final Practice 10). In particular they have the same size.</li>
+<li><b>Stabilizers of points in one orbit are conjugate:</b> \(\Stab(g\cdot s)\)​\({}=g\Stab(s)g^{-1}\) (Final Practice 10). In particular they have the same size.</li>
 </ul>
 <div class="prob"><p class="q"><span class="tag">Try 3</span> A regular tetrahedron has 4 vertices. Find the order of its group of rotations.</p>
 <details><summary>Answer</summary><div class="sol"><p>The rotations move any vertex to any other (one orbit of size 4). The rotations fixing a vertex are the three turns (\(0\), \(120^\circ\), \(240^\circ\)) about the axis through it and the center of the opposite face. \(|G|=4\cdot3=12\).</p></div></details></div>
@@ -117,17 +117,17 @@ window.MathJax = { tex: { inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]
 <!-- ================= L12b ================= -->
 <h2 id="L12b">Burnside's Lemma (Lecture 12)</h2>
 <p class="idea">To count things "up to symmetry" you count orbits, and the number of orbits is the average number of things each symmetry leaves unchanged.</p>
-<div class="thm"><div class="n">def</div><div class="b">For \(g\in G\), the <b>fixed set</b> is \(S^g=\{s\in S:g\cdot s=s\}\). (Not the stabilizer: \(S^g\) is a set of points, for one \(g\).)</div></div>
+<div class="thm"><div class="n">def</div><div class="b">For \(g\in G\), the <b>fixed set</b> is \(S^g\)​\({}=\{s\in S:g\cdot s\)​\({}=s\}\). (Not the stabilizer: \(S^g\) is a set of points, for one \(g\).)</div></div>
 <div class="thm"><div class="n">thm</div><div class="b"><b>Burnside's Lemma.</b> For a finite group acting on a finite set, \[\#\{\text{orbits}\}=|S/G|=\frac1{|G|}\sum_{g\in G}|S^g|.\]</div></div>
 <details><summary>Proof</summary><div class="sol">
-<p>Count the pairs \(\{(g,s):g\cdot s=s\}\) two ways. Grouping by \(g\) gives \(\sum_g|S^g|\); grouping by \(s\) gives \(\sum_s|\Stab(s)|\). By orbit–stabilizer \(|\Stab(s)|=|G|/|O_s|\), so \(\sum_g|S^g|=|G|\sum_s\frac1{|O_s|}\). Inside one orbit \(O\), each of its \(|O|\) points contributes \(\frac1{|O|}\), so each orbit contributes exactly 1. Hence \(\sum_s\frac1{|O_s|}=\#\text{orbits}\).</p></div></details>
+<p>Count the pairs \(\{(g,s):g\cdot s\)​\({}=s\}\) two ways. Grouping by \(g\) gives \(\sum_g|S^g|\); grouping by \(s\) gives \(\sum_s|\Stab(s)|\). By orbit–stabilizer \(|\Stab(s)|\)​\({}=|G|/|O_s|\), so \(\sum_g|S^g|\)​\({}=|G|\sum_s\frac1{|O_s|}\). Inside one orbit \(O\), each of its \(|O|\) points contributes \(\frac1{|O|}\), so each orbit contributes exactly 1. Hence \(\sum_s\frac1{|O_s|}\)​\({}=\#\text{orbits}\).</p></div></details>
 
 <h3>The recipe for coloring problems</h3>
 <ol class="steps">
 <li><b>Name the pieces and the group.</b> \(n\) pieces (vertices, faces, beads), \(k\) colors, so \(|S|=k^n\) colorings. The group is the symmetry group the problem allows (rotations only, or rotations and reflections).</li>
 <li><b>Sort the group elements into types</b> and count how many of each. The counts must add to \(|G|\).</li>
 <li><b>For each type, count the cycles</b> of the permutation it makes on the pieces, <i>including fixed pieces as cycles of length 1</i>.</li>
-<li><b>A coloring is fixed by \(g\) exactly when it is constant on each cycle of \(g\)</b>, so \(|S^g|=k^{\#\text{cycles}}\).</li>
+<li><b>A coloring is fixed by \(g\) exactly when it is constant on each cycle of \(g\)</b>, so \(|S^g|\)​\({}=k^{\#\text{cycles}}\).</li>
 <li><b>Average.</b> Add (number of that type) \(\times k^{\text{cycles}}\) and divide by \(|G|\). The answer must be a whole number.</li>
 </ol>
 
@@ -141,28 +141,28 @@ window.MathJax = { tex: { inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]
 <tr><td>reflections through edge midpoints</td><td class="num">2</td><td>\((1\,2)(3\,4)\): 2</td><td>\(5^2\)</td><td class="num">50</td></tr>
 <tr><td>reflections in a diagonal</td><td class="num">2</td><td>\((1)(3)(2\,4)\): 3</td><td>\(5^3\)</td><td class="num">250</td></tr>
 </tbody></table></div>
-<p>\(\#\text{orbits}=\frac18(625+10+25+50+250)=\frac{960}8=120\). With \(k\) colors the same table gives \(\frac18(k^4+2k^3+3k^2+2k)\).</p>
+<p>\(\#\text{orbits}\)​\({}=\frac18(625\)​\({}+10\)​\({}+25\)​\({}+50\)​\({}+250)\)​\({}=\frac{960}8\)​\({}=120\). With \(k\) colors the same table gives \(\frac18(k^4+2k^3+3k^2+2k)\).</p>
 <p><a class="see" href="viz.html#v-burn">Burnside counter</a></p>
 <div class="prob"><p class="q"><span class="tag">Try 5</span> How many ways are there to color the 3 vertices of an equilateral triangle with 3 colors, up to rotations and reflections (\(D_3\))?</p>
-<details><summary>Answer</summary><div class="sol"><p>Identity: \(3^3=27\). Two rotations (\(\pm120^\circ\)), one cycle each: \(3+3=6\). Three reflections, each fixes one vertex and swaps two (2 cycles): \(3\cdot3^2=27\). Total \(\frac16(27+6+27)=10\).</p></div></details></div>
+<details><summary>Answer</summary><div class="sol"><p>Identity: \(3^3=27\). Two rotations (\(\pm120^\circ\)), one cycle each: \(3+3=6\). Three reflections, each fixes one vertex and swaps two (2 cycles): \(3\cdot3^2=27\). Total \(\frac16(27+6+27)\)​\({}=10\).</p></div></details></div>
 <div class="prob"><p class="q"><span class="tag">Try 6</span> A bracelet has 4 beads, each black or white. Two bracelets are the same if one is a <i>rotation</i> of the other (no flipping). How many are there?</p>
-<details><summary>Answer</summary><div class="sol"><p>\(G=C_4\). \(e\): \(2^4=16\). Quarter turns (2 of them): 1 cycle, \(2\) each. Half turn: 2 cycles, \(4\). \(\frac14(16+2+2+4)=6\).</p></div></details></div>
+<details><summary>Answer</summary><div class="sol"><p>\(G=C_4\). \(e\): \(2^4=16\). Quarter turns (2 of them): 1 cycle, \(2\) each. Half turn: 2 cycles, \(4\). \(\frac14(16+2+2+4)\)​\({}=6\).</p></div></details></div>
 
 <!-- ================= L12c ================= -->
 <h2 id="L12c">The class equation (Lectures 12–13)</h2>
 <p class="idea">Chop a set into orbits and count. Do it to the group acting on itself by conjugation and you get an equation that constrains the group's order.</p>
-<div class="thm"><div class="n">thm</div><div class="b"><b>Class equation for any action.</b> Let \(S^G=\{s:g\cdot s=s\text{ for all }g\}\) (points fixed by the whole group, i.e. orbits of size 1). Then \(|S|=|S^G|+\sum_i|O_{s_i}|\), the sum over one representative of each orbit of size \(\gt1\).</div></div>
+<div class="thm"><div class="n">thm</div><div class="b"><b>Class equation for any action.</b> Let \(S^G\)​\({}=\{s:g\cdot s\)​\({}=s\text{ for all }g\}\) (points fixed by the whole group, i.e. orbits of size 1). Then \(|S|\)​\({}=|S^G|+\sum_i|O_{s_i}|\), the sum over one representative of each orbit of size \(\gt1\).</div></div>
 <p>Now let \(G\) act on itself by conjugation. The lecture's announcement put it this way: the class equation is "simply a consequence … when the group action is conjugation."</p>
 <div class="tablebox"><table>
 <thead><tr><th>General action</th><th>Conjugation action of \(G\) on \(G\)</th></tr></thead>
 <tbody>
-<tr><td>orbit of \(x\)</td><td>conjugacy class \(C_x=\{gxg^{-1}:g\in G\}\)</td></tr>
+<tr><td>orbit of \(x\)</td><td>conjugacy class \(C_x\)​\({}=\{gxg^{-1}:g\in G\}\)</td></tr>
 <tr><td>stabilizer of \(x\)</td><td>centralizer \(C(x)=\{g:gx=xg\}\), a subgroup</td></tr>
 <tr><td>points fixed by all of \(G\)</td><td>the center \(Z(G)\)</td></tr>
-<tr><td>orbit–stabilizer</td><td>\(|G|=|C_x|\cdot|C(x)|\)</td></tr>
+<tr><td>orbit–stabilizer</td><td>\(|G|\)​\({}=|C_x|\cdot|C(x)|\)</td></tr>
 </tbody></table></div>
-<div class="thm"><div class="n">thm</div><div class="b"><b>The class equation.</b> \(|G|=|Z(G)|+\displaystyle\sum_{|C_g|\ne1}|C_g|\). Equivalently \(|G|=\sum|C_g|\) over all conjugacy classes, where the classes of size 1 are exactly the elements of the center.</div></div>
-<div class="callout"><p><b>Five facts that do all the work.</b> (1) Every class size divides \(|G|\). (2) \(|C_x|=1\iff x\in Z(G)\). (3) \(\langle x\rangle\le C(x)\), so \(|x|\) divides \(|C(x)|\). (4) \(Z(G)\le C(x)\), so \(|Z(G)|\) divides \(|C(x)|\). (5) The class of \(e\) is \(\{e\}\), so the equation always contains a 1.</p></div>
+<div class="thm"><div class="n">thm</div><div class="b"><b>The class equation.</b> \(|G|\)​\({}=|Z(G)|\)​\({}+\displaystyle\sum_{|C_g|\ne1}|C_g|\). Equivalently \(|G|=\sum|C_g|\) over all conjugacy classes, where the classes of size 1 are exactly the elements of the center.</div></div>
+<div class="callout"><p><b>Five facts that do all the work.</b> (1) Every class size divides \(|G|\). (2) \(|C_x|\)​\({}=1\)​\({}\iff x\in Z(G)\). (3) \(\langle x\rangle\)​\({}\le C(x)\), so \(|x|\) divides \(|C(x)|\). (4) \(Z(G)\le C(x)\), so \(|Z(G)|\) divides \(|C(x)|\). (5) The class of \(e\) is \(\{e\}\), so the equation always contains a 1.</p></div>
 <div class="flag"><p><b>Note.</b> \(C(g)\) is a subgroup of \(G\); a conjugacy class \(C_g\) is <i>not</i> a subgroup (unless it is \(\{e\}\)). The Lecture 12 page lists "\(Z(\Z)=\{1\}\)"; since \(\Z\) is abelian, \(Z(\Z)=\Z\), as the Lecture 13 page has it.</p></div>
 
 <h3>Two examples</h3>
@@ -182,9 +182,9 @@ window.MathJax = { tex: { inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]
 <!-- ================= L13a ================= -->
 <h2 id="L13a">Conjugacy classes of \(S_n\) (Lecture 13, Artin 7.5)</h2>
 <p class="idea">Conjugating a permutation by \(\sigma\) just relabels the numbers inside its cycles by \(\sigma\). So the shape of the cycles never changes, and the shape is all that matters.</p>
-<div class="thm"><div class="n">prop</div><div class="b"><b>Relabeling rule.</b> For \(\sigma\in S_n\) and a cycle \(\tau=(i_1\,i_2\cdots i_k)\): \(\ \sigma\tau\sigma^{-1}=(\sigma(i_1)\,\sigma(i_2)\cdots\sigma(i_k))\). For a product of cycles, relabel every cycle.</div></div>
-<details><summary>Proof</summary><div class="sol"><p>Take \(m\in[n]\). If \(\sigma^{-1}(m)\) is not one of the \(i_j\), then \(\tau\) fixes it, and \(m\mapsto\sigma^{-1}(m)\mapsto\sigma^{-1}(m)\mapsto m\): fixed. If \(\sigma^{-1}(m)=i_j\), i.e. \(m=\sigma(i_j)\), then \(m\mapsto i_j\mapsto i_{j+1}\mapsto\sigma(i_{j+1})\). So \(\sigma\tau\sigma^{-1}\) sends \(\sigma(i_j)\) to \(\sigma(i_{j+1})\) and fixes everything else.</p></div></details>
-<div class="thm"><div class="n">ex</div><div class="b">Lecture: \(\tau=(1\,2)\), \(\sigma=(1\,2\,3)\): \(\sigma\tau\sigma^{-1}=(\sigma(1)\,\sigma(2))=(2\,3)\). Midterm T/F (c): \(\sigma=(1\,6)(3\,5\,4)\), \(\tau=(1\,3\,6)\): \(\sigma\tau\sigma^{-1}=(6\,5\,1)=(1\,6\,5)\).</div></div>
+<div class="thm"><div class="n">prop</div><div class="b"><b>Relabeling rule.</b> For \(\sigma\in S_n\) and a cycle \(\tau\)​\({}=(i_1\,i_2\cdots i_k)\): \(\ \sigma\tau\sigma^{-1}\)​\({}=(\sigma(i_1)\,\sigma(i_2)\cdots\sigma(i_k))\). For a product of cycles, relabel every cycle.</div></div>
+<details><summary>Proof</summary><div class="sol"><p>Take \(m\in[n]\). If \(\sigma^{-1}(m)\) is not one of the \(i_j\), then \(\tau\) fixes it, and \(m\mapsto\sigma^{-1}(m)\mapsto\sigma^{-1}(m)\mapsto m\): fixed. If \(\sigma^{-1}(m)\)​\({}=i_j\), i.e. \(m=\sigma(i_j)\), then \(m\mapsto i_j\mapsto i_{j+1}\mapsto\sigma(i_{j+1})\). So \(\sigma\tau\sigma^{-1}\) sends \(\sigma(i_j)\) to \(\sigma(i_{j+1})\) and fixes everything else.</p></div></details>
+<div class="thm"><div class="n">ex</div><div class="b">Lecture: \(\tau=(1\,2)\), \(\sigma=(1\,2\,3)\): \(\sigma\tau\sigma^{-1}\)​\({}=(\sigma(1)\,\sigma(2))\)​\({}=(2\,3)\). Midterm T/F (c): \(\sigma\)​\({}=(1\,6)(3\,5\,4)\), \(\tau=(1\,3\,6)\): \(\sigma\tau\sigma^{-1}\)​\({}=(6\,5\,1)\)​\({}=(1\,6\,5)\).</div></div>
 <div class="thm"><div class="n">cor</div><div class="b"><b>Two permutations are conjugate in \(S_n\) iff they have the same cycle type.</b> The conjugacy classes of \(S_n\) correspond to the <b>partitions</b> of \(n\) (ways to write \(n\) as a sum of positive integers, order ignored), with one summand for each cycle, <i>including the 1-cycles</i>.</div></div>
 
 <h3>Class sizes</h3>
@@ -193,23 +193,23 @@ window.MathJax = { tex: { inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]
 <thead><tr><th>\(S_4\): partition</th><th>Example</th><th>\(|C(\sigma)|\)</th><th>Class size</th><th>Lecture's count</th></tr></thead>
 <tbody>
 <tr><td>\(1+1+1+1\)</td><td>\(e\)</td><td>\(1^4\cdot4!=24\)</td><td class="num">1</td><td></td></tr>
-<tr><td>\(2+1+1\)</td><td>\((a\,b)\)</td><td>\(2\cdot1^2\cdot2!=4\)</td><td class="num">6</td><td>\(\binom42\)</td></tr>
+<tr><td>\(2+1+1\)</td><td>\((a\,b)\)</td><td>\(2\cdot1^2\cdot2!\)​\({}=4\)</td><td class="num">6</td><td>\(\binom42\)</td></tr>
 <tr><td>\(2+2\)</td><td>\((a\,b)(c\,d)\)</td><td>\(2^2\cdot2!=8\)</td><td class="num">3</td><td>\(\frac12\binom42\)</td></tr>
 <tr><td>\(3+1\)</td><td>\((a\,b\,c)\)</td><td>\(3\cdot1=3\)</td><td class="num">8</td><td>\(4\cdot2!\)</td></tr>
 <tr><td>\(4\)</td><td>\((a\,b\,c\,d)\)</td><td>\(4\)</td><td class="num">6</td><td>\(3!\)</td></tr>
 </tbody></table></div>
-<p>Class equation of \(S_4\): \(24=1+6+3+8+6\). For \(S_5\) (seven partitions): \(120=1+10+15+20+20+30+24\) for the types \(1^5\); \(2\); \(2{+}2\); \(3\); \(3{+}2\); \(4\); \(5\).</p>
+<p>Class equation of \(S_4\): \(24=1+6+3+8+6\). For \(S_5\) (seven partitions): \(120\)​\({}=1+10+15+20+20+30+24\) for the types \(1^5\); \(2\); \(2{+}2\); \(3\); \(3{+}2\); \(4\); \(5\).</p>
 <p><a class="see" href="viz.html#v-cls">class equation of \(S_n\)</a></p>
 <div class="prob"><p class="q"><span class="tag">Try 10</span> In \(S_7\), how many permutations have cycle type \(3+2+2\)? What is the order of the centralizer of one of them?</p>
-<details><summary>Answer</summary><div class="sol"><p>\(m_3=1,m_2=2\): \(|C(\sigma)|=3^1\cdot1!\cdot2^2\cdot2!=24\). Class size \(7!/24=5040/24=210\).</p></div></details></div>
+<details><summary>Answer</summary><div class="sol"><p>\(m_3=1,m_2=2\): \(|C(\sigma)|\)​\({}=3^1\)​\({}\cdot1!\)​\({}\cdot2^2\)​\({}\cdot2!\)​\({}=24\). Class size \(7!/24=5040/24=210\).</p></div></details></div>
 <div class="prob"><p class="q"><span class="tag">Try 11</span> Are \((1\,2\,3)(4\,5)\) and \((1\,4)(2\,3\,5)\) conjugate in \(S_5\)? Find a \(\sigma\) if so.</p>
-<details><summary>Answer</summary><div class="sol"><p>Yes: both have cycle type \(3+2\). Line the cycles up, \((1\,2\,3)(4\,5)\) over \((2\,3\,5)(1\,4)\), and read \(\sigma\) off column by column: \(1\mapsto2,\ 2\mapsto3,\ 3\mapsto5,\ 4\mapsto1,\ 5\mapsto4\), i.e. \(\sigma=(1\,2\,3\,5\,4)\).</p></div></details></div>
+<details><summary>Answer</summary><div class="sol"><p>Yes: both have cycle type \(3+2\). Line the cycles up, \((1\,2\,3)(4\,5)\) over \((2\,3\,5)(1\,4)\), and read \(\sigma\) off column by column: \(1\mapsto2,\)​\(\,\ 2\mapsto3,\)​\(\,\ 3\mapsto5,\)​\(\,\ 4\mapsto1,\)​\(\,\ 5\mapsto4\), i.e. \(\sigma\)​\({}=(1\,2\,3\,5\,4)\).</p></div></details></div>
 
 <!-- ================= L13b ================= -->
 <h2 id="L13b">Cayley's Theorem, transitive actions, simple groups (Lecture 13)</h2>
 <h3>Cayley's Theorem</h3>
 <div class="thm"><div class="n">thm</div><div class="b"><b>Cayley.</b> Every group \(G\) is isomorphic to a subgroup of \(\Sym(G)\). In particular a finite group of order \(n\) is isomorphic to a subgroup of \(S_n\). This is the lecture's answer to "why care about \(S_n\)?".</div></div>
-<details><summary>Proof</summary><div class="sol"><p>Let \(G\) act on itself by left multiplication and let \(\varphi:G\to\Sym(G)\) send \(g\) to the permutation \(x\mapsto gx\). It is a homomorphism because \((gh)x=g(hx)\). Its kernel is \(\{g:gx=x\ \forall x\}=\{e\}\) (take \(x=e\)). By the First Isomorphism Theorem \(G\cong\im\varphi\le\Sym(G)\).</p></div></details>
+<details><summary>Proof</summary><div class="sol"><p>Let \(G\) act on itself by left multiplication and let \(\varphi:G\to\Sym(G)\) send \(g\) to the permutation \(x\mapsto gx\). It is a homomorphism because \((gh)x=g(hx)\). Its kernel is \(\{g:gx\)​\({}=x\ \forall x\}\)​\({}=\{e\}\) (take \(x=e\)). By the First Isomorphism Theorem \(G\)​\({}\cong\im\varphi\)​\({}\le\Sym(G)\).</p></div></details>
 <div class="flag"><p><b>Note.</b> The Lecture 13 sketch writes "group action \(G\) by conjugation". Use <b>left multiplication</b> in a proof: the conjugation action has kernel \(Z(G)\), so it only embeds \(G/Z(G)\), not \(G\).</p></div>
 
 <h3>Transitive actions</h3>
@@ -219,37 +219,37 @@ window.MathJax = { tex: { inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]
 <h3>Simple groups</h3>
 <div class="thm"><div class="n">def</div><div class="b">\(G\) is <b>simple</b> if \(G\ne\{e\}\) and its only normal subgroups are \(\{e\}\) and \(G\).</div></div>
 <div class="thm"><div class="n">ex</div><div class="b">\(C_p\) for \(p\) prime (by Lagrange it has no proper nontrivial subgroups at all). An abelian group is simple only if it is \(C_p\), since every subgroup of an abelian group is normal.</div></div>
-<div class="thm"><div class="n">lemma</div><div class="b">Let \(N\nsg G\). (i) If \(x\in N\) then \(C_x\subseteq N\). (ii) \(N\) is a union of conjugacy classes. (iii) \(|N|=\sum_{C_x\subseteq N}|C_x|\). So the order of a normal subgroup is a sum of class sizes that includes the 1 for \(\{e\}\) and divides \(|G|\).</div></div>
+<div class="thm"><div class="n">lemma</div><div class="b">Let \(N\nsg G\). (i) If \(x\in N\) then \(C_x\subseteq N\). (ii) \(N\) is a union of conjugacy classes. (iii) \(|N|\)​\({}=\sum_{C_x\subseteq N}|C_x|\). So the order of a normal subgroup is a sum of class sizes that includes the 1 for \(\{e\}\) and divides \(|G|\).</div></div>
 <div class="thm"><div class="n">thm</div><div class="b">The <b>icosahedral group</b> \(I\) (rotations of a dodecahedron: 12 pentagonal faces, 30 edges, 20 vertices) is simple. \(A_5\) is simple and \(A_5\cong I\). For all \(n\ge5\), \(A_n\) is simple. (Remark: with Galois theory this is why there is no formula for the roots of a general polynomial of degree 5 or more.)</div></div>
-<details><summary>Why \(A_5\) is simple (Artin's argument; the lecture only stated it)</summary><div class="sol"><p>\(|A_5|=60\) and its class sizes are \(1,15,20,12,12\). A normal subgroup has order a sum of some of these including the 1, and that order must divide 60. The possible sums are \(1,13,16,21,25,28,33,36,40,45,48,60\); only 1 and 60 divide 60. So the only normal subgroups are \(\{e\}\) and \(A_5\).</p></div></details>
+<details><summary>Why \(A_5\) is simple (Artin's argument; the lecture only stated it)</summary><div class="sol"><p>\(|A_5|=60\) and its class sizes are \(1,15,20,12,12\). A normal subgroup has order a sum of some of these including the 1, and that order must divide 60. The possible sums are \(1,\)​\(\,13,\)​\(\,16,\)​\(\,21,\)​\(\,25,\)​\(\,28,\)​\(\,33,\)​\(\,36,\)​\(\,40,\)​\(\,45,\)​\(\,48,\)​\(\,60\); only 1 and 60 divide 60. So the only normal subgroups are \(\{e\}\) and \(A_5\).</p></div></details>
 <div class="prob"><p class="q"><span class="tag">Try 12</span> Use the lemma to explain why \(S_3\) has a normal subgroup of order 3 but none of order 2.</p>
-<details><summary>Answer</summary><div class="sol"><p>Class sizes are \(1,3,2\). A normal subgroup of order 3 would be \(1+2\): that is \(\{e,(1\,2\,3),(1\,3\,2)\}=A_3\), which is indeed a subgroup. Order 2 would need \(1+1\), but there is no second class of size 1.</p></div></details></div>
+<details><summary>Answer</summary><div class="sol"><p>Class sizes are \(1,3,2\). A normal subgroup of order 3 would be \(1+2\): that is \(\{e,(1\,2\,3),(1\,3\,2)\}\)​\({}=A_3\), which is indeed a subgroup. Order 2 would need \(1+1\), but there is no second class of size 1.</p></div></details></div>
 
 <!-- ================= L13c ================= -->
 <h2 id="L13c">\(p\)-groups (Lectures 13–14, Artin 7.3)</h2>
 <p class="idea">When \(|G|\) is a power of a prime, every orbit has size 1 or a multiple of \(p\). Counting mod \(p\) then forces fixed points to exist.</p>
 <div class="thm"><div class="n">def</div><div class="b">A <b>\(p\)-group</b> is a group of order \(p^k\) for a prime \(p\) and some \(k\ge0\).</div></div>
 <div class="thm"><div class="n">prop</div><div class="b"><b>The center of a \(p\)-group is not trivial</b> (for \(k\ge1\)).</div></div>
-<details open><summary>Proof (know this one)</summary><div class="sol"><p>Each class size divides \(|G|=p^k\), so it is 1 or a multiple of \(p\). The class equation reads \(p^k=|Z(G)|+\sum(\text{multiples of }p)\). So \(p\) divides \(|Z(G)|\). Since \(e\in Z(G)\), \(|Z(G)|\ge1\), hence \(|Z(G)|\ge p\).</p></div></details>
-<div class="thm"><div class="n">thm</div><div class="b"><b>Fixed Point Theorem.</b> Let \(G\) be a \(p\)-group acting on a finite set \(S\). If \(p\nmid|S|\), there is a point fixed by every element of \(G\). More precisely \(|S|\equiv|S^G|\pmod p\).</div></div>
-<details><summary>Proof</summary><div class="sol"><p>Orbit sizes divide \(p^k\), so each orbit has size 1 or a multiple of \(p\). \(|S|=|S^G|+\sum(\text{multiples of }p)\), so \(|S|\equiv|S^G|\pmod p\). If \(p\nmid|S|\) then \(|S^G|\ne0\).</p></div></details>
+<details open><summary>Proof (know this one)</summary><div class="sol"><p>Each class size divides \(|G|=p^k\), so it is 1 or a multiple of \(p\). The class equation reads \(p^k\)​\({}=|Z(G)|+\sum(\text{multiples of }p)\). So \(p\) divides \(|Z(G)|\). Since \(e\in Z(G)\), \(|Z(G)|\ge1\), hence \(|Z(G)|\ge p\).</p></div></details>
+<div class="thm"><div class="n">thm</div><div class="b"><b>Fixed Point Theorem.</b> Let \(G\) be a \(p\)-group acting on a finite set \(S\). If \(p\nmid|S|\), there is a point fixed by every element of \(G\). More precisely \(|S|\)​\({}\equiv|S^G|\pmod p\).</div></div>
+<details><summary>Proof</summary><div class="sol"><p>Orbit sizes divide \(p^k\), so each orbit has size 1 or a multiple of \(p\). \(|S|\)​\({}=|S^G|+\sum(\text{multiples of }p)\), so \(|S|\)​\({}\equiv|S^G|\pmod p\). If \(p\nmid|S|\) then \(|S^G|\ne0\).</p></div></details>
 <div class="thm"><div class="n">prop</div><div class="b"><b>Every group of order \(p^2\) is abelian.</b></div></div>
 <details open><summary>Proof (the lecture's)</summary><div class="sol"><p>\(|Z(G)|\) divides \(p^2\) and is not 1, so it is \(p\) or \(p^2\). If \(p^2\), then \(Z(G)=G\) and \(G\) is abelian. Suppose \(|Z(G)|=p\) and pick \(x\notin Z(G)\). The centralizer \(C(x)\) contains \(Z(G)\) and also \(x\), so \(|C(x)|\gt p\); it is a subgroup, so \(|C(x)|\) divides \(p^2\); hence \(|C(x)|=p^2\) and \(C(x)=G\). Then \(x\) commutes with everything, so \(x\in Z(G)\), a contradiction.</p>
 <p><i>Shorter route:</i> if \(|Z(G)|=p\) then \(|G/Z(G)|=p\), so \(G/Z(G)\) is cyclic, so \(G\) is abelian (Final Practice 4), so \(Z(G)=G\), contradiction.</p></div></details>
-<div class="thm"><div class="n">cor</div><div class="b">A group of order \(p^2\) is either cyclic (\(C_{p^2}\)) or \(C_p\times C_p\). If some \(x\) has order \(p^2\), \(G=\langle x\rangle\). Otherwise every \(x\ne e\) has order \(p\); pick \(y\notin\langle x\rangle\); then \(\langle x\rangle\cap\langle y\rangle=\{e\}\), both are normal (\(G\) is abelian), and \(|\langle x\rangle\langle y\rangle|=p^2\), so \(G\cong\langle x\rangle\times\langle y\rangle\).</div></div>
+<div class="thm"><div class="n">cor</div><div class="b">A group of order \(p^2\) is either cyclic (\(C_{p^2}\)) or \(C_p\times C_p\). If some \(x\) has order \(p^2\), \(G\)​\({}=\langle x\rangle\). Otherwise every \(x\ne e\) has order \(p\); pick \(y\notin\langle x\rangle\); then \(\langle x\rangle\cap\langle y\rangle\)​\({}=\{e\}\), both are normal (\(G\) is abelian), and \(|\langle x\rangle\langle y\rangle|\)​\({}=p^2\), so \(G\)​\({}\cong\langle x\rangle\times\langle y\rangle\).</div></div>
 <div class="thm"><div class="n">fact</div><div class="b"><b>A nontrivial \(p\)-group has an element of order \(p\).</b> Take \(g\ne e\); by Lagrange \(|g|=p^j\) with \(j\ge1\); then \(h=g^{p^{j-1}}\) satisfies \(h\ne e\) and \(h^p=e\), so \(|h|=p\). (This is the HW4 #1 comment: do not stop at "\(h^p=e\)".)</div></div>
 <div class="prob"><p class="q"><span class="tag">Try 13</span> A group of order 27 acts on a set with 50 elements. Show at least two points are fixed by the whole group.</p>
-<details><summary>Answer</summary><div class="sol"><p>Orbits have size 1, 3, 9 or 27. So \(50\equiv|S^G|\pmod3\), i.e. \(|S^G|\equiv2\pmod3\), so \(|S^G|\ge2\).</p></div></details></div>
+<details><summary>Answer</summary><div class="sol"><p>Orbits have size 1, 3, 9 or 27. So \(50\)​\({}\equiv|S^G|\pmod3\), i.e. \(|S^G|\)​\({}\equiv2\pmod3\), so \(|S^G|\ge2\).</p></div></details></div>
 <div class="prob"><p class="q"><span class="tag">Try 14</span> Can a group of order 27 have a center of order 9?</p>
 <details><summary>Answer</summary><div class="sol"><p>No. Then \(|G/Z(G)|=3\), so \(G/Z(G)\) is cyclic, so \(G\) is abelian, so \(Z(G)=G\) has order 27. (For a non-abelian group of order \(p^3\) the center has order exactly \(p\).)</p></div></details></div>
 
 <!-- ================= L14a ================= -->
 <h2 id="L14a">Normalizers (Lecture 14, Artin 7.6)</h2>
 <p class="idea">The normalizer measures how far a subgroup is from being normal: it is the largest subgroup in which \(H\) <i>is</i> normal.</p>
-<div class="thm"><div class="n">def</div><div class="b">Let \(G\) act by conjugation on the set of its subgroups. The stabilizer of \(H\) is the <b>normalizer</b> \(N_G(H)=N(H)=\{g\in G:gHg^{-1}=H\}\). The <b>centralizer of \(H\)</b> is \(C_G(H)=\{g\in G:gh=hg\text{ for all }h\in H\}\).</div></div>
+<div class="thm"><div class="n">def</div><div class="b">Let \(G\) act by conjugation on the set of its subgroups. The stabilizer of \(H\) is the <b>normalizer</b> \(N_G(H)\)​\({}=N(H)\)​\({}=\{g\in G:gHg^{-1}\)​\({}=H\}\). The <b>centralizer of \(H\)</b> is \(C_G(H)\)​\({}=\{g\in G:gh\)​\({}=hg\text{ for all }h\in H\}\).</div></div>
 <div class="callout"><p><b>The difference.</b> \(g\in N_G(H)\) may shuffle the elements of \(H\) among themselves; \(g\in C_G(H)\) must fix each one. So \(C_G(H)\le N_G(H)\), and \(H\le N_G(H)\) always.</p></div>
 <div class="thm"><div class="n">prop</div><div class="b">With \(N=N_G(H)\): (i) \(H\nsg N\). (ii) \(H\nsg G\iff N=G\). (iii) \(|H|\) divides \(|N|\) and \(|N|\) divides \(|G|\). (iv) By the counting formula, the number of conjugate subgroups of \(H\) is \([G:N_G(H)]\).</div></div>
-<div class="thm"><div class="n">ex</div><div class="b">\(G=S_3\), \(H=\{e,(1\,2\,3),(1\,3\,2)\}\). \((1\,2)(1\,2\,3)(1\,2)=(1\,3\,2)\ne(1\,2\,3)\), so \((1\,2)\notin C_G(H)\); but \((1\,3\,2)\in H\), so \((1\,2)\in N_G(H)\). Result: \(N_G(H)=G\) (\(H\) has index 2, so it is normal) and \(C_G(H)=H\).</div></div>
+<div class="thm"><div class="n">ex</div><div class="b">\(G=S_3\), \(H\)​\({}=\{e,\)​\(\,(1\,2\,3),\)​\(\,(1\,3\,2)\}\). \((1\,2)(1\,2\,3)(1\,2)\)​\({}=(1\,3\,2)\ne(1\,2\,3)\), so \((1\,2)\notin C_G(H)\); but \((1\,3\,2)\in H\), so \((1\,2)\in N_G(H)\). Result: \(N_G(H)=G\) (\(H\) has index 2, so it is normal) and \(C_G(H)=H\).</div></div>
 <div class="flag"><p><b>Note.</b> The Lecture 14 page ends this example with "(Check!) \(C_G(H)=\{e\}\)". Doing the check gives \(C_G(H)=H\): \(H\) is abelian, so every element of \(H\) commutes with all of \(H\) (that is HW7 #5 and Final Practice 16), and no transposition does.</p></div>
 <div class="prob"><p class="q"><span class="tag">Try 15</span> In \(S_3\) let \(K=\{e,(1\,2)\}\). Find \(N_G(K)\) and the number of conjugates of \(K\).</p>
 <details><summary>Answer</summary><div class="sol"><p>The conjugates of \(K\) are \(\{e,(1\,2)\}\), \(\{e,(1\,3)\}\), \(\{e,(2\,3)\}\): three of them. So \([G:N_G(K)]=3\), \(|N_G(K)|=2\), and \(N_G(K)=K\).</p></div></details></div>
@@ -268,10 +268,10 @@ window.MathJax = { tex: { inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]
 
 <details><summary>How the proofs go (the lecture proved I in class; II and III are in the notes)</summary><div class="sol">
 <p><b>Lemma 1.</b> If \(G\) acts on its subsets by left multiplication and \(U\subseteq G\), then \(|\Stab(U)|\) divides \(|U|\) and \(|G|\): \(H=\Stab(U)\) satisfies \(HU=U\), so \(U\) is a union of right cosets \(Hu\), each of size \(|H|\).</p>
-<p><b>Lemma 2.</b> If \(n=p^km\), \(p\nmid m\), then \(N=\binom n{p^k}\) is not divisible by \(p\): \(N=m\prod_{j=1}^{p^k-1}\frac{n-j}{j}\), and \(n-j\) and \(j\) are divisible by the same power of \(p\) for \(0\lt j\lt p^k\).</p>
-<p><b>Sylow I.</b> Let \(G\) act by left multiplication on \(\mathcal S=\{U\subseteq G:|U|=p^k\}\). \(|\mathcal S|=N\) is not divisible by \(p\), so some orbit \(O_U\) has size not divisible by \(p\). Let \(H=\Stab(U)\). By Lemma 1, \(|H|\) divides \(p^k\). By orbit–stabilizer \(|H|\cdot|O_U|=p^km\) with \(p\nmid|O_U|\), so \(p^k\) divides \(|H|\). Hence \(|H|=p^k\).</p>
-<p><b>Sylow II.</b> Let \(H\) be a Sylow \(p\)-subgroup and \(K\) any \(p\)-subgroup. \(K\) acts on the left cosets \(G/H\) (there are \(m\) of them, \(p\nmid m\)), so by the Fixed Point Theorem \(K\) fixes some coset \(gH\). \(\Stab_G(gH)=gHg^{-1}\), so \(K\le gHg^{-1}\), a Sylow \(p\)-subgroup. If \(K\) is itself Sylow, the orders match and \(K=gHg^{-1}\).</p>
-<p><b>Sylow III.</b> \(G\) acts transitively on the set \(\mathcal S\) of Sylow \(p\)-subgroups by conjugation; the stabilizer of \(H\) is \(N=N_G(H)\supseteq H\), so \(n_p=[G:N]\) divides \([G:H]=m\). Now let \(H\) act on \(\mathcal S\) by conjugation. \(H\) fixes \(H\). If \(H\) fixes \(H'\), then \(H\le N_G(H')\), so \(H\) and \(H'\) are both Sylow \(p\)-subgroups of \(N_G(H')\), hence conjugate in it; but \(H'\) is normal there, so \(H=H'\). So exactly one orbit has size 1 and the rest have size a multiple of \(p\): \(n_p\equiv1\pmod p\).</p></div></details>
+<p><b>Lemma 2.</b> If \(n=p^km\), \(p\nmid m\), then \(N=\binom n{p^k}\) is not divisible by \(p\): \(N\)​\({}=m\prod_{j=1}^{p^k-1}\frac{n-j}{j}\), and \(n-j\) and \(j\) are divisible by the same power of \(p\) for \(0\lt j\lt p^k\).</p>
+<p><b>Sylow I.</b> Let \(G\) act by left multiplication on \(\mathcal S\)​\({}=\{U\subseteq G:|U|\)​\({}=p^k\}\). \(|\mathcal S|=N\) is not divisible by \(p\), so some orbit \(O_U\) has size not divisible by \(p\). Let \(H=\Stab(U)\). By Lemma 1, \(|H|\) divides \(p^k\). By orbit–stabilizer \(|H|\cdot|O_U|\)​\({}=p^km\) with \(p\nmid|O_U|\), so \(p^k\) divides \(|H|\). Hence \(|H|=p^k\).</p>
+<p><b>Sylow II.</b> Let \(H\) be a Sylow \(p\)-subgroup and \(K\) any \(p\)-subgroup. \(K\) acts on the left cosets \(G/H\) (there are \(m\) of them, \(p\nmid m\)), so by the Fixed Point Theorem \(K\) fixes some coset \(gH\). \(\Stab_G(gH)\)​\({}=gHg^{-1}\), so \(K\le gHg^{-1}\), a Sylow \(p\)-subgroup. If \(K\) is itself Sylow, the orders match and \(K=gHg^{-1}\).</p>
+<p><b>Sylow III.</b> \(G\) acts transitively on the set \(\mathcal S\) of Sylow \(p\)-subgroups by conjugation; the stabilizer of \(H\) is \(N\)​\({}=N_G(H)\supseteq H\), so \(n_p=[G:N]\) divides \([G:H]=m\). Now let \(H\) act on \(\mathcal S\) by conjugation. \(H\) fixes \(H\). If \(H\) fixes \(H'\), then \(H\le N_G(H')\), so \(H\) and \(H'\) are both Sylow \(p\)-subgroups of \(N_G(H')\), hence conjugate in it; but \(H'\) is normal there, so \(H=H'\). So exactly one orbit has size 1 and the rest have size a multiple of \(p\): \(n_p\equiv1\pmod p\).</p></div></details>
 
 <!-- ================= L14c ================= -->
 <h2 id="L14c">Using the Sylow theorems (Lecture 14, Artin 7.8)</h2>
@@ -285,23 +285,23 @@ window.MathJax = { tex: { inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]
 
 <h3>Lecture examples</h3>
 <div class="thm"><div class="n">\(50\)</div><div class="b">\(50=2\cdot5^2\). Sylow 2: order 2, \(n_2\mid25\) and \(n_2\) odd: \(n_2\in\{1,5,25\}\). Sylow 5: order 25, \(n_5\mid2\) and \(n_5\equiv1\ (5)\): \(n_5=1\). So every group of order 50 has a normal subgroup of order 25.</div></div>
-<div class="thm"><div class="n">\(30\)</div><div class="b">\(30=2\cdot3\cdot5\). \(n_2\mid15\), odd: \(\{1,3,5,15\}\). \(n_3\mid10\), \(\equiv1\ (3)\): \(\{1,10\}\). \(n_5\mid6\), \(\equiv1\ (5)\): \(\{1,6\}\). "By cases" one more step: \(n_3=10\) and \(n_5=6\) cannot both happen, since that needs \(10\cdot2+6\cdot4=44\) elements of orders 3 and 5 in a group of 30. So \(n_3=1\) or \(n_5=1\), and no group of order 30 is simple.</div></div>
+<div class="thm"><div class="n">\(30\)</div><div class="b">\(30=2\cdot3\cdot5\). \(n_2\mid15\), odd: \(\{1,3,5,15\}\). \(n_3\mid10\), \(\equiv1\ (3)\): \(\{1,10\}\). \(n_5\mid6\), \(\equiv1\ (5)\): \(\{1,6\}\). "By cases" one more step: \(n_3=10\) and \(n_5=6\) cannot both happen, since that needs \(10\cdot2+6\cdot4\)​\({}=44\) elements of orders 3 and 5 in a group of 30. So \(n_3=1\) or \(n_5=1\), and no group of order 30 is simple.</div></div>
 
 <h3>The lecture's theorem: groups of order 6</h3>
 <div class="thm"><div class="n">prop</div><div class="b">There are exactly two isomorphism classes of groups of order 6: \(C_6\) and \(S_3\).</div></div>
 <details open><summary>Proof</summary><div class="sol">
 <p>\(|G|=2\cdot3\). By Sylow I there are \(H\) with \(|H|=2\) (\(H\cong C_2\)) and \(K\) with \(|K|=3\) (\(K\cong C_3\)). By Sylow III, \(n_2\mid3\) and \(n_2\) is odd, so \(n_2\in\{1,3\}\); \(n_3\mid2\) and \(n_3\equiv1\ (3)\), so \(n_3=1\) and \(K\nsg G\).</p>
-<p><b>Case \(n_2=1\).</b> Both \(H\) and \(K\) are normal. \(H\cap K=\{e\}\) because \(\gcd(2,3)=1\) (Lagrange), and \(|HK|=6\), so \(HK=G\). Hence \(G\cong H\times K\cong C_2\times C_3\cong C_6\).</p>
-<p><b>Case \(n_2=3\).</b> \(G\) acts by conjugation on the set \(\mathcal S=\{H_1,H_2,H_3\}\) of its Sylow 2-subgroups, giving a homomorphism \(\varphi:G\to S_3\). The action is transitive (Sylow II), so \(|\Stab(H_i)|=|N_G(H_i)|=6/3=2\) and \(N_G(H_i)=H_i\). An element in the kernel lies in \(H_1\cap H_2\cap H_3=\{e\}\). So \(\varphi\) is injective, and since \(|G|=|S_3|=6\) it is an isomorphism: \(G\cong S_3\).</p></div></details>
+<p><b>Case \(n_2=1\).</b> Both \(H\) and \(K\) are normal. \(H\cap K=\{e\}\) because \(\gcd(2,3)=1\) (Lagrange), and \(|HK|=6\), so \(HK=G\). Hence \(G\)​\({}\cong H\times K\)​\({}\cong C_2\times C_3\)​\({}\cong C_6\).</p>
+<p><b>Case \(n_2=3\).</b> \(G\) acts by conjugation on the set \(\mathcal S\)​\({}=\{H_1,H_2,H_3\}\) of its Sylow 2-subgroups, giving a homomorphism \(\varphi:G\to S_3\). The action is transitive (Sylow II), so \(|\Stab(H_i)|\)​\({}=|N_G(H_i)|\)​\({}=6/3\)​\({}=2\) and \(N_G(H_i)=H_i\). An element in the kernel lies in \(H_1\cap H_2\cap H_3\)​\({}=\{e\}\). So \(\varphi\) is injective, and since \(|G|=|S_3|=6\) it is an isomorphism: \(G\cong S_3\).</p></div></details>
 
 <h3>More patterns worth having</h3>
 <div class="thm"><div class="n">\(20\)</div><div class="b">\(20=2^2\cdot5\). \(n_5\mid4\) and \(n_5\equiv1\ (5)\): only 1. The Sylow 5-subgroup is normal, of order 5: not simple. (Final Practice 23.)</div></div>
-<div class="thm"><div class="n">\(15\)</div><div class="b">\(n_3\mid5\), \(\equiv1\ (3)\): 1. \(n_5\mid3\), \(\equiv1\ (5)\): 1. Both Sylow subgroups \(P_3,P_5\) are normal, they meet in \(\{e\}\), and \(|P_3P_5|=15\). So \(G\cong C_3\times C_5\cong C_{15}\): every group of order 15 is cyclic.</div></div>
+<div class="thm"><div class="n">\(15\)</div><div class="b">\(n_3\mid5\), \(\equiv1\ (3)\): 1. \(n_5\mid3\), \(\equiv1\ (5)\): 1. Both Sylow subgroups \(P_3,P_5\) are normal, they meet in \(\{e\}\), and \(|P_3P_5|=15\). So \(G\)​\({}\cong C_3\times C_5\)​\({}\cong C_{15}\): every group of order 15 is cyclic.</div></div>
 <div class="thm"><div class="n">\(pq\)</div><div class="b">Primes \(p\lt q\). \(n_q\mid p\) and \(n_q\equiv1\ (q)\); since \(1\lt p\lt q\), \(p\not\equiv1\ (q)\), so \(n_q=1\): the Sylow \(q\)-subgroup is always normal. If also \(p\nmid q-1\), then \(n_p=1\) too and \(G\cong C_{pq}\).</div></div>
 <div class="thm"><div class="n">\(12\)</div><div class="b">\(n_3\in\{1,4\}\). If \(n_3=4\), the four subgroups of order 3 contain \(4\cdot2=8\) elements of order 3, leaving \(12-8=4\) elements; a Sylow 2-subgroup has order 4 and no element of order 3, so it is exactly those 4 elements and \(n_2=1\). Either way some Sylow subgroup is normal.</div></div>
 
 <div class="prob"><p class="q"><span class="tag">Try 16</span> \(|G|=33\). Find \(n_3\) and \(n_{11}\). What can you conclude?</p>
-<details><summary>Answer</summary><div class="sol"><p>\(n_3\mid11\), \(\equiv1\ (3)\): 1 (since \(11\equiv2\)). \(n_{11}\mid3\), \(\equiv1\ (11)\): 1. Both normal, trivial intersection, product of order 33: \(G\cong C_3\times C_{11}\cong C_{33}\).</p></div></details></div>
+<details><summary>Answer</summary><div class="sol"><p>\(n_3\mid11\), \(\equiv1\ (3)\): 1 (since \(11\equiv2\)). \(n_{11}\mid3\), \(\equiv1\ (11)\): 1. Both normal, trivial intersection, product of order 33: \(G\)​\({}\cong C_3\times C_{11}\)​\({}\cong C_{33}\).</p></div></details></div>
 <div class="prob"><p class="q"><span class="tag">Try 17</span> \(|G|=28\). Show \(G\) is not simple.</p>
 <details><summary>Answer</summary><div class="sol"><p>\(28=2^2\cdot7\). \(n_7\mid4\) and \(n_7\equiv1\ (7)\): \(n_7=1\). The Sylow 7-subgroup is normal, of order 7, so it is a proper nontrivial normal subgroup.</p></div></details></div>
 <div class="prob"><p class="q"><span class="tag">Try 18</span> \(|G|=45\). Show \(G\) is abelian.</p>
