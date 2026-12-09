@@ -1,6 +1,8 @@
-# Tier 1 · Do these first | On the Final Practice sheet and from the last lectures, or the exact problems that lost points on the midterm. If time is short, stop after this tier.
+# Tier 1 · Do these first | On the Final Practice sheet, worked at the review session, from the last lectures, or the exact problems that lost points on the midterm. If time is short, stop after this tier.
 fp22 | Sylow orders and the possible number of Sylow subgroups, six orders | Final Practice 22 | S1 | 12 | Six parts on the practice sheet, never on a homework, and every other Sylow problem starts with this table.
 fp23 | No group of order 20 is simple | Final Practice 23 | S2 | 5 | The shortest complete Sylow proof. Its three sentences (count, unique so normal, proper) are reused in every "not simple" problem.
+rs-35 | Order 35: count the Sylow subgroups; not simple | Review session | S2 | 4 | Worked by the instructor at the review session. The same three sentences as order 20, used twice.
+rs-75 | Order 75: Sylow counts and the possible groups | Review session | S2 | 8 | The instructor's own model for "possible isomorphism classes", which is the wording of problem 25.
 fp14 | Class equation of a non-abelian group of order 21 | Final Practice 14 | C1 | 8 | Combines the center, \(G/Z\) cyclic and class sizes in one problem.
 fp21 | Order 18, a class of size 6: find the order of \(x\) | Final Practice 21 | C2 | 4 | HW6 #4 with new numbers; the midterm reused homework this way four times out of four.
 fp18 | Colorings of a cube's faces with 2 colors | Final Practice 18 | B1 | 10 | The one Burnside problem on the sheet; the table of cube rotations must be known in advance.
@@ -21,7 +23,7 @@ mt-w3 | Midterm written 3: \(|G|=21\), \(|H|=15\), order of the kernel | Midterm
 mt-w4 | Midterm written 4: \(x\mapsto x^2\) is a homomorphism iff \(G\) is abelian | Midterm | P2 | 6 | Lost points on the midterm; an "iff" needs both directions.
 mt-w2 | Midterm written 2: a line in \(\R\times\R\) is a normal subgroup; describe the quotient | Midterm | P1 | 10 | Part (c) was left blank on the midterm; the recipe is short.
 fp24 | Order 231: the Sylow 11-subgroup is central | Final Practice 24 | S3 | 10 | The hardest problem on the sheet; worth knowing the outline even if you cannot finish it.
-fp25 | How many possible isomorphism classes for orders 40, 90, 17 | Final Practice 25 | S2 | 8 | Ambiguous as worded; be ready with the Sylow case list.
+fp25 | How many possible isomorphism classes for orders 40, 90, 17 | Final Practice 25 | S2 | 8 | Ambiguous as worded; the review session's order-75 example shows the write-up to expect.
 pf-os | Prove the Orbit-Stabilizer Theorem | Lecture 12 | proof | 8 | Proved twice in lecture, and everything after it depends on it.
 pf-pcenter | Prove: center of a \(p\)-group is nontrivial; order \(p^2\) is abelian | Lectures 13-14 | proof | 8 | Short proofs from the last two lectures; natural exam questions.
 pf-ord6 | Prove: a group of order 6 is \(C_6\) or \(S_3\) | Lecture 14 | proof | 10 | The only complete classification proved in class; it uses all three Sylow theorems.

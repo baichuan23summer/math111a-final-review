@@ -28,7 +28,7 @@ PAGES = {
         ("map", "Coverage map"), ("I", "I Isometries"), ("A", "A Actions"), ("C", "C Classes"),
         ("B", "B Burnside"), ("S", "S Sylow"), ("P", "P Pre-midterm"), ("F", "F Format")]),
     "practice.html": dict(title="Math 111A Practice and Solutions", wrap="wrap", anchors=[
-        ("fp", "Final practice 1-25"), ("hw", "HW 5-7"), ("mt", "Midterm"), ("tf", "True/false"),
+        ("fp", "Final practice 1-25"), ("rs", "Review session"), ("hw", "HW 5-7"), ("mt", "Midterm"), ("tf", "True/false"),
         ("mc", "Multiple choice"), ("mock", "Mock final"), ("check", "Checklist")]),
     "bank.html": dict(title="Math 111A Question Bank", wrap="wrap", anchors=[
         ("how", "How it is ranked"), ("list", "Ranked list"), ("t1", "Tier 1"), ("t2", "Tier 2"), ("t3", "Tier 3")]),
@@ -311,7 +311,7 @@ def bank_body():
     table = ('<div class="tablebox"><table class="covmap"><thead><tr><th>Rank</th><th>Question</th><th>Source</th>'
              '<th>Type</th><th>Min</th></tr></thead><tbody>\n' + "\n".join(rows) + "\n</tbody></table></div>")
     head = (SRC / "bank.head.html").read_text(encoding="utf-8").replace("{N}", str(rank)).replace("{TABLE}", table)
-    foot = ('<footer><p>Problem statements: Final Practice Problems, Homework 1–7, Midterm and Midterm Practice Problems, '
+    foot = ('<footer><p>Problem statements: Final Practice Problems, the review-session notes, Homework 1–7, Midterm and Midterm Practice Problems, '
             'MATH 111A Fall 2026. The ranking and the solutions are this site\'s, not the instructor\'s.</p></footer>')
     unused = sorted(set(probs) - used)
     return head + "\n" + body + "\n" + foot, rank, unused

@@ -38,4 +38,4 @@ Simple groups | | T22 T27
 \(p\)-groups | pf-pcenter | T21 T28
 Normalizers | fp15 fp16 | N11 N12
 The Sylow theorems | fp22 pf-sylow | T23 T24 M5 M6
-Using the Sylow theorems | fp23 fp24 fp25 pf-ord6 | T25 T26 M12
+Using the Sylow theorems | fp23 rs-35 rs-75 fp24 fp25 pf-ord6 | T25 T26 M12
